@@ -1,0 +1,922 @@
+Request ID,PO Number,PO Date,Title,Vendor,Centre,Cost,Payment Terms,Requester,Status,Created Date,Outstanding,Last Sync,Created Month,PO Month,Type Filter (ATL/BTL),Clean Date,Clean PO DATE
+#req-9998,-,-,"Hoarding | Reprinted + Mounting | ATL | Vijayawada | May,2026",-,VLC041|VLC - Vijayawada Residential,"₹27,612",-,Aashid Parwez,pending,22-May-2026,"₹27,612",22-May-2026 4:56 PM,May-2026,-,ATL,22-May-2026,-
+#req-6557,-,-,"Hoarding | Reprinted + Mounting | ATL | Vijayawada | May,2026",-,VLC041|VLC - Vijayawada Residential,₹0,-,Aashid Parwez,rejected,22-May-2026,₹0,22-May-2026 4:56 PM,May-2026,-,ATL,22-May-2026,-
+#req-8134,-,-,Additional Km | Canter van Campaign | ATL | Madurai | May 2026 ,-,VLC005|VLC - Chinna Chokkikulam,"₹21,970",-,Aashid Parwez,pending,22-May-2026,"₹21,970",22-May-2026 4:56 PM,May-2026,-,ATL,22-May-2026,-
+#req-9909,-,-,No Parking | Tirupati-Feeder | ATL | May 2026,-,VLC042|VLC - Tirupati,"₹147,500",-,Aashid Parwez,pending,21-May-2026,"₹147,500",22-May-2026 4:56 PM,May-2026,-,ATL,21-May-2026,-
+#req-4850,-,-,Feeder Newspaper Insertion | Tirupati | ATL | May 2026,-,VLC042|VLC - Tirupati,"₹88,500",-,Mohammed Anas,pending,21-May-2026,"₹88,500",22-May-2026 4:56 PM,May-2026,-,ATL,21-May-2026,-
+#req-7251,-,-,Promoter Procurement | BTL | Lucknow | May 2026,-,VLC063|Franchise - Lucknow,"₹109,740",-,Shubham,pending,21-May-2026,"₹109,740",22-May-2026 4:56 PM,May-2026,-,BTL,21-May-2026,-
+#req-4503,-,-,Auto Branding |Tirupati| ATL | May 2026,-,VLC042|VLC - Tirupati,"₹417,720",-,Aashid Parwez,pending,20-May-2026,"₹417,720",22-May-2026 4:56 PM,May-2026,-,ATL,20-May-2026,-
+#req-314,-,-,Auto Branding |Nellore| ATL | May 2026,-,VLC057|VLC - Nellore,"₹279,070",-,Aashid Parwez,pending,20-May-2026,"₹279,070",22-May-2026 4:56 PM,May-2026,-,ATL,20-May-2026,-
+#req-2576,-,-,Auto Branding |Vijayawada| ATL | May 2026,-,VLC041|VLC - Vijayawada Residential,"₹307,390",-,Aashid Parwez,pending,20-May-2026,"₹307,390",22-May-2026 4:56 PM,May-2026,-,ATL,20-May-2026,-
+#req-3620,-,-,Auto Branding |Kadappa| ATL | May 2026,-,VLC035|VLC - Asilmetta,"₹132,750",-,Aashid Parwez,pending,20-May-2026,"₹132,750",22-May-2026 4:56 PM,May-2026,-,ATL,20-May-2026,-
+#req-4181,-,-,Auto Branding |Dwarkanagar| ATL | May 2026,-,VLC011|VLC - Dwarka Nagar,"₹209,744",-,Aashid Parwez,pending,20-May-2026,"₹209,744",22-May-2026 4:56 PM,May-2026,-,ATL,20-May-2026,-
+#req-2379,-,-,Auto Branding |Kurnool| ATL | May 2026,-,VLC060|VLC - Kurnool,"₹132,750",-,Aashid Parwez,pending,20-May-2026,"₹132,750",22-May-2026 4:56 PM,May-2026,-,ATL,20-May-2026,-
+#req-2969,-,-,Auto Branding |Asilmetta| ATL | May  2026,-,VLC035|VLC - Asilmetta,"₹209,745",-,Aashid Parwez,pending,20-May-2026,"₹209,745",22-May-2026 4:56 PM,May-2026,-,ATL,20-May-2026,-
+#req-2985,-,-,"Hoarding | Reprinted + Mounting | ATL | Kurnool  | May,2026",-,VLC060|VLC - Kurnool,"₹194,464",-,Aashid Parwez,pending,20-May-2026,"₹194,464",22-May-2026 4:56 PM,May-2026,-,ATL,20-May-2026,-
+#req-7264,-,-,Zip Team Sales Audit | Offline Central | May 2026 | Bangalore ,-,Admin|Offline - Central,"₹236,000",-,Aashid Parwez,pending,20-May-2026,"₹236,000",22-May-2026 4:56 PM,May-2026,-,OTHER,20-May-2026,-
+#req-7785,-,-,Mobile Van | Feeder | ATL | Tirunalveli | May 2026,-,VLC051|VLC - Tirunelveli,"₹348,099",-,Aashid Parwez,pending,20-May-2026,"₹348,099",22-May-2026 4:56 PM,May-2026,-,ATL,20-May-2026,-
+#req-4565,-,-,Banner printing | Event BTL | Nizampet |May 2026 ,-,VLC008|VLC - Nizampet,"₹1,208",-,Mohammed Anas,pending,20-May-2026,"₹1,208",22-May-2026 4:56 PM,May-2026,-,BTL,20-May-2026,-
+#req-2144,-,-,Booklet printing | Event BTL | Dilsukhnagar |May 2026 ,-,VLC010|VLC - Dilsukhnagar,"₹9,912",-,Mohammed Anas,pending,20-May-2026,"₹9,912",22-May-2026 4:56 PM,May-2026,-,BTL,20-May-2026,-
+#req-6181,-,-,Booklet printing | Event BTL | Madhapur |May 2026 ,-,VLC038|VLC - Madhapur,"₹9,114",-,Mohammed Anas,pending,20-May-2026,"₹9,114",22-May-2026 4:56 PM,May-2026,-,BTL,20-May-2026,-
+#req-5212,-,-,Banner Deployment | Event BTL | Pondicherry | May 2026,-,VLC059|VLC - Pondicherry,"₹1,534",-,Aashid Parwez,pending,19-May-2026,"₹1,534",22-May-2026 4:56 PM,May-2026,-,BTL,19-May-2026,-
+#req-4648,-,-,Banner Deployment | Event BTL | Erode | May 2026,-,VLC048|VLC - Erode,"₹1,534",-,Aashid Parwez,pending,19-May-2026,"₹1,534",22-May-2026 4:56 PM,May-2026,-,BTL,19-May-2026,-
+#req-2211,-,-,Banner Deployment | Event BTL | Salem| May 2026,-,VLC047|VLC - Salem,"₹1,534",-,Aashid Parwez,pending,19-May-2026,"₹1,534",22-May-2026 4:56 PM,May-2026,-,BTL,19-May-2026,-
+#req-4509,-,-,Bus Branding-Phase 2 | Swargatte | ATL | April 2026,-,VLC015|VLC - Swargate,"₹637,200",-,Aashid Parwez,pending,19-May-2026,"₹637,200",22-May-2026 4:56 PM,May-2026,-,ATL,19-May-2026,-
+#req-7347,-,-,"Hoarding | Reprinted + Mounting | ATL | adilabad | May,2026",-,VLC039|VLC - Adilabad,"₹35,400",-,Aashid Parwez,pending,19-May-2026,"₹35,400",22-May-2026 4:56 PM,May-2026,-,ATL,19-May-2026,-
+#req-3871,-,-,"Hoarding | Reprinted + Mounting | ATL | Jalgaon | May,2026",-,VLC075|VLC - Jalgaon,"₹41,300",-,Aashid Parwez,pending,19-May-2026,"₹41,300",22-May-2026 4:56 PM,May-2026,-,ATL,19-May-2026,-
+#req-8190,-,-,Feeder Activity | BTL| Jalgaon | May 2026,-,VLC075|VLC - Jalgaon,"₹12,980",-,Aashid Parwez,pending,19-May-2026,"₹12,980",22-May-2026 4:56 PM,May-2026,-,BTL,19-May-2026,-
+#req-3289,-,-,Bus Branding-Phase 2  | Swargatte | ATL | April 2026,-,VLC015|VLC - Swargate,₹0,-,Aashid Parwez,rejected,19-May-2026,₹0,22-May-2026 4:56 PM,May-2026,-,ATL,19-May-2026,-
+#req-192,-,-,Supply of Manpower for BTL Activities for 30 days,-,VLC063|Franchise - Lucknow,₹0,-,Shubham,rejected,19-May-2026,₹0,22-May-2026 4:56 PM,May-2026,-,BTL,19-May-2026,-
+#req-3400,-,-,Feeder Activity | BTL| Ahilyanagar | May 2026,-,VLC074|VLC - Ahilyanagar,"₹194,345",-,Aashid Parwez,pending,19-May-2026,"₹194,345",22-May-2026 4:56 PM,May-2026,-,BTL,19-May-2026,-
+#req-8758,-,-,"Hoarding | Reprinted + Mounting | ATL | NELLORE | May,2026",-,VLC057|VLC - Nellore,"₹47,200",-,Mohammed Anas,pending,19-May-2026,"₹47,200",22-May-2026 4:56 PM,May-2026,-,ATL,19-May-2026,-
+#req-4035,-,-,Banner Procurement | Event BTL | Tambaram | May 2026,-,VLC003|VLC - Tambaram,"₹1,427",-,Mohammed Anas,pending,19-May-2026,"₹1,427",22-May-2026 4:56 PM,May-2026,-,BTL,19-May-2026,-
+#req-9612,-,-,Banner Procurement | Event BTL | Velachery | May 2026,-,VLC002|VLC - Velachery,"₹1,427",-,Mohammed Anas,pending,19-May-2026,"₹1,427",22-May-2026 4:56 PM,May-2026,-,BTL,19-May-2026,-
+#req-295,-,-,Banner Procurement | Event BTL | Avadi | May 2026,-,VLC004|VLC - Avadi,"₹1,427",-,Mohammed Anas,pending,19-May-2026,"₹1,427",22-May-2026 4:56 PM,May-2026,-,BTL,19-May-2026,-
+#req-6762,-,-,Banner Procurement | Event BTL | Center Name | May 2026,-,VLC004|VLC - Avadi,₹0,-,Mohammed Anas,rejected,19-May-2026,₹0,22-May-2026 4:56 PM,May-2026,-,BTL,19-May-2026,-
+#req-1127,-,-,Banner Procurement | Event BTL | Anna Nagar | May 2026,-,VLC001|VLC - Anna Nagar,"₹1,427",-,Mohammed Anas,pending,19-May-2026,"₹1,427",22-May-2026 4:56 PM,May-2026,-,BTL,19-May-2026,-
+#req-3334,-,-,"Hoarding | Reprinted + Mounting | ATL | Asilmetta | May,2026",-,VLC035|VLC - Asilmetta,"₹56,640",-,Mohammed Anas,pending,18-May-2026,"₹56,640",22-May-2026 4:56 PM,May-2026,-,ATL,18-May-2026,-
+#req-9508,-,-,"Hoarding | Reprinted + Mounting | ATL | Adilabad | May,2026",-,VLC039|VLC - Adilabad,₹0,-,Mohammed Anas,rejected,18-May-2026,₹0,22-May-2026 4:56 PM,May-2026,-,ATL,18-May-2026,-
+#req-2994,-,-,"Hoarding | Reprinted + Mounting | ATL | Jalgaon | May,2026",-,VLC075|VLC - Jalgaon,₹0,-,Mohammed Anas,rejected,18-May-2026,₹0,22-May-2026 4:56 PM,May-2026,-,ATL,18-May-2026,-
+#req-1940,-,-,"Hoarding | Reprinted + Mounting | ATL | Jalgaon | May,2026",-,VLC075|VLC - Jalgaon,₹0,-,Mohammed Anas,rejected,18-May-2026,₹0,22-May-2026 4:56 PM,May-2026,-,ATL,18-May-2026,-
+#req-8959,-,-,"Hoarding | Reprinted + Mounting | ATL | Kurnool | May,2026",-,VLC060|VLC - Kurnool,₹0,-,Mohammed Anas,rejected,18-May-2026,₹0,22-May-2026 4:56 PM,May-2026,-,ATL,18-May-2026,-
+#req-3442,-,-,"Hoarding | Reprinted + Mounting | ATL | Adilabad | May,2026",-,VLC039|VLC - Adilabad,₹0,-,Mohammed Anas,rejected,18-May-2026,₹0,22-May-2026 4:56 PM,May-2026,-,ATL,18-May-2026,-
+#req-2047,-,-,"Hoarding | Reprinted + Mounting | ATL | Kurnool | May,2026",-,VLC060|VLC - Kurnool,₹0,-,Mohammed Anas,rejected,18-May-2026,₹0,22-May-2026 4:56 PM,May-2026,-,ATL,18-May-2026,-
+#req-1846,-,-,"Hoarding | Reprinted + Mounting | ATL | May,2026",-,Admin|Offline - Central,"₹182,959",-,Mohammed Anas,pending,18-May-2026,"₹182,959",22-May-2026 4:56 PM,May-2026,-,ATL,18-May-2026,-
+#req-9874,-,-,Hoarding | Vijayawada | ATL |  May 2026 ,-,VLC013|VLC - Benz Circle,"₹337,834",-,Mohammed Anas,pending,18-May-2026,"₹337,834",22-May-2026 4:56 PM,May-2026,-,ATL,18-May-2026,-
+#req-7601,-,-,Feedback form Procurement |BTL| Swargatte | May 2026 ,-,VLC015|VLC - Swargate,"₹3,894",-,Aashid Parwez,pending,18-May-2026,"₹3,894",22-May-2026 4:56 PM,May-2026,-,BTL,18-May-2026,-
+#req-9572,-,-,Medals & Certficates Procurement | Event BTL | Madhapur| May 2026 ,-,VLC038|VLC - Madhapur,"₹6,962",-,Aashid Parwez,pending,18-May-2026,"₹6,962",22-May-2026 4:56 PM,May-2026,-,BTL,18-May-2026,-
+#req-552,-,-,Counselling Brochure | Salem | May 2026,-,VLC047|VLC - Salem,"₹55,224",-,Aashid Parwez,pending,18-May-2026,"₹55,224",22-May-2026 4:56 PM,May-2026,-,OTHER,18-May-2026,-
+#req-3645,-,-,Marcom Elements Procurement | Event BTL |Coimbatore  | May 2026,-,VLC006|VLC - RS Puram,₹861,-,Aashid Parwez,pending,16-May-2026,₹861,22-May-2026 4:56 PM,May-2026,-,BTL,16-May-2026,-
+#req-6039,-,-,Marcom Elements Procurement | Event BTL | Madurai | May 2026,-,VLC005|VLC - Chinna Chokkikulam,"₹1,427",-,Aashid Parwez,pending,16-May-2026,"₹1,427",22-May-2026 4:56 PM,May-2026,-,BTL,16-May-2026,-
+#req-8420,-,-,Marcom Elements Procurement | Event BTL | Trichy | May 2026,-,VLC076|VLC - Trichy 2,"₹1,427",-,Aashid Parwez,pending,16-May-2026,"₹1,427",22-May-2026 4:56 PM,May-2026,-,BTL,16-May-2026,-
+#req-4233,-,-,Marcom Elements Procurement | Event BTL | Velacherry  | May 2026,-,VLC002|VLC - Velachery,"₹1,427",-,Aashid Parwez,pending,16-May-2026,"₹1,427",22-May-2026 4:56 PM,May-2026,-,BTL,16-May-2026,-
+#req-3154,-,-,Marcom Elements Procurement | Event BTL | Perambur | May 2026,-,VLC036|VLC - Perambur,"₹1,427",-,Aashid Parwez,pending,16-May-2026,"₹1,427",22-May-2026 4:56 PM,May-2026,-,BTL,16-May-2026,-
+#req-5133,-,-,Influencer Marketing | Ahilyanagar | BTL | May 2026,-,VLC074|VLC - Ahilyanagar,"₹22,000",-,Mohammed Anas,pending,16-May-2026,"₹22,000",22-May-2026 4:56 PM,May-2026,-,BTL,16-May-2026,-
+#req-4537,-,-,Directional signages Procurement | BTL | Moggapair | May 2026,-,VLC053|VLC - Mogappair,"₹4,690",-,Aashid Parwez,pending,16-May-2026,"₹4,690",22-May-2026 4:56 PM,May-2026,-,BTL,16-May-2026,-
+#req-4828,VIPL-ADM/2026-27/PO-293,21-May-2026,Metro Portals | ATL | Kukattpally  | May 2026,Krushi Advertising,VLC065|VLC - Kukatpally,"₹507,400",-,Aashid Parwez,po_raised,15-May-2026,"₹507,400",22-May-2026 4:56 PM,May-2026,May-2026,ATL,15-May-2026,46163
+#req-2281,VIPL-ADM/2026-27/PO-292,21-May-2026,Metro Portals | ATL | Dilsukhnagar | May 2026,Krushi Advertising,VLC010|VLC - Dilsukhnagar,"₹336,300",-,Aashid Parwez,po_raised,15-May-2026,"₹336,300",22-May-2026 4:56 PM,May-2026,May-2026,ATL,15-May-2026,46163
+#req-8153,-,-,Bus Shelter Extension | Aundh |ATL |May 2026,-,VLC073|VLC - Aundh,"₹35,400",-,Aashid Parwez,approved,15-May-2026,"₹35,400",22-May-2026 4:56 PM,May-2026,-,ATL,15-May-2026,-
+#req-6748,-,-,Booklet Printing | Event Give Away | BTL | Warangal | May 2026,-,VLC040|VLC - Warangal,"₹8,142",-,Aashid Parwez,pending,14-May-2026,"₹8,142",22-May-2026 4:56 PM,May-2026,-,BTL,14-May-2026,-
+#req-907,-,-,Booklet Printing | Event Give Away | BTL | Nizampet | May 2026,-,VLC008|VLC - Nizampet,"₹7,965",-,Aashid Parwez,pending,14-May-2026,"₹7,965",22-May-2026 4:56 PM,May-2026,-,BTL,14-May-2026,-
+#req-1032,-,-,Booklet Printing | Event Give Away | BTL | Madhapur | May 2026,-,VLC038|VLC - Madhapur,"₹7,965",-,Aashid Parwez,pending,14-May-2026,"₹7,965",22-May-2026 4:56 PM,May-2026,-,BTL,14-May-2026,-
+#req-3528,-,-,Booklet Printing | Event Give Away | BTL | Khammam | May 2026,-,VLC068|VLC - Khammam,"₹8,142",-,Aashid Parwez,pending,14-May-2026,"₹8,142",22-May-2026 4:56 PM,May-2026,-,BTL,14-May-2026,-
+#req-4296,-,-,Booklet Printing | Event Give Away | BTL | As Rao Nagar | May 2026 ,-,VLC009|VLC - AS Rao Nagar,"₹7,965",-,Aashid Parwez,pending,14-May-2026,"₹7,965",22-May-2026 4:56 PM,May-2026,-,BTL,14-May-2026,-
+#req-137,-,-,Hoarding Extension | PCMC |ATL |May 2026,-,VLC014|VLC - Pimpri Chinchwad,"₹359,900",-,Aashid Parwez,approved,14-May-2026,"₹359,900",22-May-2026 4:56 PM,May-2026,-,ATL,14-May-2026,-
+#req-1096,-,-,Hoarding Extension |Nagpur|ATL |May 2026,-,VLC071|VLC - Nagpur,"₹184,375",-,Aashid Parwez,approved,14-May-2026,"₹184,375",22-May-2026 4:56 PM,May-2026,-,ATL,14-May-2026,-
+#req-3003,-,-,Leaflet Procurement |BTL| Nagpur | May 2026,-,VLC071|VLC - Nagpur,"₹36,993",-,Mohammed Anas,pending,14-May-2026,"₹36,993",22-May-2026 4:56 PM,May-2026,-,BTL,14-May-2026,-
+#req-3296,-,-,	Banner Procurement | Event BTL | Kurnool |May 2026,-,VLC060|VLC - Kurnool,₹885,-,Aashid Parwez,pending,14-May-2026,₹885,22-May-2026 4:56 PM,May-2026,-,BTL,14-May-2026,-
+#req-8479,-,-,MHT-CET Result Felicitation | BTL| PCMC | May 2026,-,VLC014|VLC - Pimpri Chinchwad,"₹5,074",-,Aashid Parwez,pending,14-May-2026,"₹5,074",22-May-2026 4:56 PM,May-2026,-,BTL,14-May-2026,-
+#req-479,-,-,MHT-CET Result Felicitation | BTL| Jalgaon | May 2026,-,VLC075|VLC - Jalgaon,"₹13,688",-,Aashid Parwez,pending,14-May-2026,"₹13,688",22-May-2026 4:56 PM,May-2026,-,BTL,14-May-2026,-
+#req-9115,-,-,MHT-CET Result Felicitation | BTL| Ahilyanagar  | May 2026,-,VLC074|VLC - Ahilyanagar,"₹13,688",-,Aashid Parwez,pending,14-May-2026,"₹13,688",22-May-2026 4:56 PM,May-2026,-,BTL,14-May-2026,-
+#req-7059,-,-,MHT-CET Result Felicitation | BTL| Nagpur | May 2026,-,VLC071|VLC - Nagpur,"₹13,688",-,Aashid Parwez,pending,14-May-2026,"₹13,688",22-May-2026 4:56 PM,May-2026,-,BTL,14-May-2026,-
+#req-1534,-,-,Leaflet Procurement |BTL| Ahilyanagar | May 2026,-,VLC074|VLC - Ahilyanagar,"₹36,993",-,Aashid Parwez,pending,14-May-2026,"₹36,993",22-May-2026 4:56 PM,May-2026,-,BTL,14-May-2026,-
+#req-7899,-,-,Leaflet Procurement |BTL| Nagour | May 2026,-,VLC071|VLC - Nagpur,₹0,-,Aashid Parwez,rejected,14-May-2026,₹0,22-May-2026 4:56 PM,May-2026,-,BTL,14-May-2026,-
+#req-4237,-,-,Leaflet Procurement |BTL| Jalgaon| May 2026,-,VLC075|VLC - Jalgaon,"₹66,375",-,Aashid Parwez,pending,14-May-2026,"₹66,375",22-May-2026 4:56 PM,May-2026,-,BTL,14-May-2026,-
+#req-8074,-,-,Leaflet Procurement |BTL| Swargatte| May 2026,-,VLC015|VLC - Swargate,"₹36,993",-,Aashid Parwez,pending,14-May-2026,"₹36,993",22-May-2026 4:56 PM,May-2026,-,BTL,14-May-2026,-
+#req-113,-,-,Leaflet Procurement |BTL| Aundh| May 2026,-,VLC073|VLC - Aundh,"₹36,993",-,Aashid Parwez,pending,14-May-2026,"₹36,993",22-May-2026 4:56 PM,May-2026,-,BTL,14-May-2026,-
+#req-2154,-,-,Leaflet Procurement |BTL| PCMC| May 2026,-,VLC014|VLC - Pimpri Chinchwad,"₹36,993",-,Aashid Parwez,pending,14-May-2026,"₹36,993",22-May-2026 4:56 PM,May-2026,-,BTL,14-May-2026,-
+#req-1438,-,-,Praveen Sir Cutout Procurement | BTL | Ahilyanagar | May 2026,-,VLC074|VLC - Ahilyanagar,"₹4,779",-,Aashid Parwez,pending,14-May-2026,"₹4,779",22-May-2026 4:56 PM,May-2026,-,BTL,14-May-2026,-
+#req-7452,-,-,Praveen Sir Cutout Procurement | BTL | Jalgaon | May 2026,-,VLC075|VLC - Jalgaon,"₹4,779",-,Aashid Parwez,pending,14-May-2026,"₹4,779",22-May-2026 4:56 PM,May-2026,-,BTL,14-May-2026,-
+#req-756,-,-,Praveen Sir Cutout Procurement | BTL | Nagpur | May 2026,-,-,"₹4,779",-,Aashid Parwez,pending,14-May-2026,"₹4,779",22-May-2026 4:56 PM,May-2026,-,BTL,14-May-2026,-
+#req-1186,-,-,Praveen Sir Cutout Procurement | BTL | Aundh | May 2026,-,VLC073|VLC - Aundh,"₹4,779",-,Aashid Parwez,pending,14-May-2026,"₹4,779",22-May-2026 4:56 PM,May-2026,-,BTL,14-May-2026,-
+#req-8136,-,-,Praveen Sir Cutout Procurement | BTL | Swargatte | May 2026,-,VLC015|VLC - Swargate,"₹4,778",-,Aashid Parwez,pending,14-May-2026,"₹4,778",22-May-2026 4:56 PM,May-2026,-,BTL,14-May-2026,-
+#req-8033,-,-,Influencer Marketing | Jalgaon | BTL | May 2026,-,VLC075|VLC - Jalgaon,"₹7,080",-,Mohammed Anas,pending,14-May-2026,"₹7,080",22-May-2026 4:56 PM,May-2026,-,BTL,14-May-2026,-
+#req-4346,-,-,Banner Procurement | Event BTL | Madurai |May 2026,-,VLC005|VLC - Chinna Chokkikulam,"₹1,533",-,Aashid Parwez,pending,14-May-2026,"₹1,533",22-May-2026 4:56 PM,May-2026,-,BTL,14-May-2026,-
+#req-1707,-,-,Influencer Marketing | Jalgaon | BTL | May 2026,-,VLC075|VLC - Jalgaon,₹0,-,Mohammed Anas,rejected,14-May-2026,₹0,22-May-2026 4:56 PM,May-2026,-,BTL,14-May-2026,-
+#req-9731,-,-, Praveen Sir Cutout Procurement | BTL | PCMC  | May 2026,-,VLC014|VLC - Pimpri Chinchwad,"₹4,779",-,Aashid Parwez,pending,14-May-2026,"₹4,779",22-May-2026 4:56 PM,May-2026,-,BTL,14-May-2026,-
+#req-8642,-,-,Banner & Direction Board Deployment | Center branding Collaterals | May 2026 ,-,VLC071|VLC - Nagpur,"₹2,053",-,Aashid Parwez,pending,13-May-2026,"₹2,053",22-May-2026 4:56 PM,May-2026,-,OTHER,13-May-2026,-
+#req-8875,-,-,Feeder Activity | BTL| Nagpur |May 2026,-,VLC071|VLC - Nagpur,"₹86,730",-,Aashid Parwez,pending,13-May-2026,"₹86,730",22-May-2026 4:56 PM,May-2026,-,BTL,13-May-2026,-
+#req-2359,-,-,Hoarding Extension | Vijayawada|ATL |May 2026,-,VLC013|VLC - Benz Circle,"₹441,320",-,Mohammed Anas,approved,12-May-2026,"₹441,320",22-May-2026 4:56 PM,May-2026,-,ATL,12-May-2026,-
+#req-9826,-,-,Banners & Placcart Procurement| Swargatte|BTL|May 2026,-,VLC015|VLC - Swargate,"₹11,800",-,Aashid Parwez,pending,12-May-2026,"₹11,800",22-May-2026 4:56 PM,May-2026,-,BTL,12-May-2026,-
+#req-9398,-,-,Hoarding & Bus Shelter | ATL | Nagpur | May 2026,-,VLC071|VLC - Nagpur,"₹316,240",-,Aashid Parwez,approved,12-May-2026,"₹316,240",22-May-2026 4:56 PM,May-2026,-,ATL,12-May-2026,-
+#req-9585,-,-,Print PR | JEE Session 2 | May 2026,-,Admin|Offline - Central,"₹51,920",-,Mohammed Anas,pending,12-May-2026,"₹51,920",22-May-2026 4:56 PM,May-2026,-,OTHER,12-May-2026,-
+#req-2160,-,-,Hoarding | ATL | Porur | May 2026,-,VLC043|VLC - Porur,"₹121,540",-,Mohammed Anas,approved,12-May-2026,"₹121,540",22-May-2026 4:56 PM,May-2026,-,ATL,12-May-2026,-
+#req-9313,-,-,Hoarding Extension | ATL | Kurnool | May 2026 . ,-,VLC060|VLC - Kurnool,"₹410,050",-,Mohammed Anas,approved,12-May-2026,"₹410,050",22-May-2026 4:56 PM,May-2026,-,ATL,12-May-2026,-
+#req-3247,-,-,Hoarding Extension | ATL | Nellore | May 2026 . ,-,VLC057|VLC - Nellore,"₹360,637",-,Mohammed Anas,approved,12-May-2026,"₹360,637",22-May-2026 4:56 PM,May-2026,-,ATL,12-May-2026,-
+#req-5974,-,-,Hoarding Extension | ATL | Kadapa | May 2026 . ,-,VLC062|VLC - Kadapa,"₹224,200",-,Mohammed Anas,approved,12-May-2026,"₹224,200",22-May-2026 4:56 PM,May-2026,-,ATL,12-May-2026,-
+#req-3748,-,-,Extension Bus Shelter | ATL | Dilsukhnagar | may 2026 ,-,VLC010|VLC - Dilsukhnagar,"₹377,600",-,Mohammed Anas,approved,12-May-2026,"₹377,600",22-May-2026 4:56 PM,May-2026,-,ATL,12-May-2026,-
+#req-7864,-,-,Extension Bus Shelter | ATL | Nizampet | may 2026 ,-,VLC010|VLC - Dilsukhnagar,₹0,-,Mohammed Anas,rejected,12-May-2026,₹0,22-May-2026 4:56 PM,May-2026,-,ATL,12-May-2026,-
+#req-6078,-,-,Extension Bus Shelter | ATL | As Rao Nagar | may 2026 ,-,VLC009|VLC - AS Rao Nagar,"₹324,500",-,Mohammed Anas,approved,12-May-2026,"₹324,500",22-May-2026 4:56 PM,May-2026,-,ATL,12-May-2026,-
+#req-4915,-,-,Extension Bus Shelter | ATL | Nizampet | may 2026 ,-,VLC008|VLC - Nizampet,"₹489,700",-,Mohammed Anas,approved,12-May-2026,"₹489,700",22-May-2026 4:56 PM,May-2026,-,ATL,12-May-2026,-
+#req-7516,-,-,Traffic kiosk | ATL | Warangal  | May 2026,-,VLC040|VLC - Warangal,"₹77,880",-,Mohammed Anas,approved,12-May-2026,"₹77,880",22-May-2026 4:56 PM,May-2026,-,ATL,12-May-2026,-
+#req-2076,-,-,Banner & Directional Signage Procurement | BTL | As Rao Nagar | May 2026,-,VLC009|VLC - AS Rao Nagar,"₹12,272",-,Mohammed Anas,pending,12-May-2026,"₹12,272",22-May-2026 2:56 PM,May-2026,-,BTL,12-May-2026,-
+#req-6996,VIPL-ADM/2026-27/PO-301,22-May-2026,Auto branding Feeder | ATL | Adilabad | May 2026,VIJAY ART PRINTERS,VLC039|VLC - Adilabad,"₹97,940",-,Mohammed Anas,po_raised,12-May-2026,"₹97,940",22-May-2026 2:56 PM,May-2026,May-2026,ATL,12-May-2026,46164
+#req-6669,VIPL-ADM/2026-27/PO-302,22-May-2026,Auto branding Feeder | ATL | Khammam | May 2026,VIJAY ART PRINTERS,VLC068|VLC - Khammam,"₹97,940",-,Mohammed Anas,po_raised,12-May-2026,"₹97,940",22-May-2026 2:51 PM,May-2026,May-2026,ATL,12-May-2026,46164
+#req-6688,-,-,Auto branding Feeder | ATL | Nizampet | May 2026,-,VLC008|VLC - Nizampet,"₹95,580",-,Mohammed Anas,approved,12-May-2026,"₹95,580",21-May-2026 6:06 PM,May-2026,-,ATL,12-May-2026,-
+#req-3013,-,-,Auto branding Feeder | ATL | As Rao Nagar | May 2026,-,VLC009|VLC - AS Rao Nagar,"₹95,580",-,Mohammed Anas,approved,12-May-2026,"₹95,580",21-May-2026 3:06 PM,May-2026,-,ATL,12-May-2026,-
+#req-555,-,-,Auto branding Feeder | ATL | Warangal | May 2026,-,VLC040|VLC - Warangal,"₹97,940",-,Mohammed Anas,approved,12-May-2026,"₹97,940",21-May-2026 12:56 PM,May-2026,-,ATL,12-May-2026,-
+#req-607,-,-,Auto branding Feeder | ATL | Madhapur | May 2026,-,VLC038|VLC - Madhapur,"₹95,580",-,Mohammed Anas,pending,12-May-2026,"₹95,580",20-May-2026 10:01 PM,May-2026,-,ATL,12-May-2026,-
+#req-1385,-,-,Auto branding Feeder | ATL | Dilsukh Nagar | May 2026,-,VLC010|VLC - Dilsukhnagar,"₹95,580",-,Mohammed Anas,pending,12-May-2026,"₹95,580",20-May-2026 10:01 PM,May-2026,-,ATL,12-May-2026,-
+#req-6656,-,-,Hoarding Extension | Jalgaon |ATL |May 2026,-,VLC075|VLC - Jalgaon,"₹92,512",-,Aashid Parwez,pending,12-May-2026,"₹92,512",20-May-2026 9:56 PM,May-2026,-,ATL,12-May-2026,-
+#req-9419,-,-,Center -Hoarding | Swaragtte | ATL | May 2026,-,VLC015|VLC - Swargate,"₹232,637",-,Aashid Parwez,pending,12-May-2026,"₹232,637",20-May-2026 9:56 PM,May-2026,-,ATL,12-May-2026,-
+#req-1539,-,-,Hoarding Extension | Vizag |ATL |May 2026,-,VLC035|VLC - Asilmetta,"₹363,440",-,Aashid Parwez,pending,12-May-2026,"₹363,440",20-May-2026 9:51 PM,May-2026,-,ATL,12-May-2026,-
+#req-8872,-,-,Hoarding Extension | Vijayawada|ATL |May 2026,-,VLC041|VLC - Vijayawada Residential,₹0,-,Aashid Parwez,rejected,12-May-2026,₹0,20-May-2026 9:51 PM,May-2026,-,ATL,12-May-2026,-
+#req-1427,-,-,No Parking Feeder |Khammam| ATL|May 2026 ,-,VLC068|VLC - Khammam,"₹29,499",-,Aashid Parwez,pending,12-May-2026,"₹29,499",20-May-2026 9:51 PM,May-2026,-,ATL,12-May-2026,-
+#req-5454,-,-,Feedback form Procurement | BTL| Swargate | MAY 2026,-,VLC015|VLC - Swargate,"₹2,360",-,Mohammed Anas,pending,11-May-2026,"₹2,360",20-May-2026 8:26 PM,May-2026,-,BTL,11-May-2026,-
+#req-3789,-,-,Medals & Certificates | Swargate | BTL | May 2026,-,VLC015|VLC - Swargate,"₹17,346",-,Mohammed Anas,pending,11-May-2026,"₹17,346",20-May-2026 6:01 PM,May-2026,-,BTL,11-May-2026,-
+#req-6183,-,-,Medals & Certificates | Aundh | BTL | May 2026,-,VLC073|VLC - Aundh,"₹10,266",-,Mohammed Anas,pending,11-May-2026,"₹10,266",20-May-2026 2:16 PM,May-2026,-,BTL,11-May-2026,-
+#req-3293,-,-,"Vedantu T-shirts Board BTL for promoters | Madhapur | May,2026",-,VLC038|VLC - Madhapur,"₹4,785",-,Mohammed Anas,pending,11-May-2026,"₹4,785",20-May-2026 2:06 PM,May-2026,-,BTL,11-May-2026,-
+#req-6208,-,-,"Vedantu T-shirts Board BTL for promoters | Perambur | May,2026",-,VLC036|VLC - Perambur,"₹3,634",-,Mohammed Anas,pending,11-May-2026,"₹3,634",20-May-2026 2:06 PM,May-2026,-,BTL,11-May-2026,-
+#req-6567,-,-,"Vedantu T-shirts Board BTL for promoters | Ambattur | May,2026",-,VLC054|VLC - Ambattur,"₹3,865",-,Mohammed Anas,pending,11-May-2026,"₹3,865",20-May-2026 2:01 PM,May-2026,-,BTL,11-May-2026,-
+#req-2075,-,-,"Vedantu T-shirts Board BTL for promoters | Madurai | May,2026",-,VLC005|VLC - Chinna Chokkikulam,"₹7,546",-,Mohammed Anas,pending,11-May-2026,"₹7,546",19-May-2026 7:21 PM,May-2026,-,BTL,11-May-2026,-
+#req-3095,-,-,Formula Book Procurement | BTL | Kiran sir event | Madhapur | May 2026,-,VLC038|VLC - Madhapur,"₹10,294",-,Mohammed Anas,pending,11-May-2026,"₹10,294",19-May-2026 6:46 PM,May-2026,-,BTL,11-May-2026,-
+#req-5770,-,-,Booklet & Leaflet Procurement |Feeder| BTL | Khammam | May 2026,-,VLC068|VLC - Khammam,"₹20,744",-,Mohammed Anas,pending,11-May-2026,"₹20,744",19-May-2026 6:46 PM,May-2026,-,BTL,11-May-2026,-
+#req-4414,-,-,Booklet & Leaflet Procurement |Feeder| BTL | Warangal | May 2026,-,VLC040|VLC - Warangal,"₹20,744",-,Mohammed Anas,pending,11-May-2026,"₹20,744",19-May-2026 6:41 PM,May-2026,-,BTL,11-May-2026,-
+#req-5393,-,-,Booklet & Leaflet Procurement |Feeder| BTL | Adilabad | May 2026,-,VLC039|VLC - Adilabad,"₹15,729",-,Mohammed Anas,pending,11-May-2026,"₹15,729",19-May-2026 5:21 PM,May-2026,-,BTL,11-May-2026,-
+#req-3271,-,-,Booklet & Leaflet Procurement |Feeder| BTL | Madhapur | May 2026,-,VLC038|VLC - Madhapur,"₹20,508",-,Mohammed Anas,pending,11-May-2026,"₹20,508",19-May-2026 5:16 PM,May-2026,-,BTL,11-May-2026,-
+#req-1513,-,-,Booklet & Leaflet Procurement |Feeder| BTL | Dilsuknagar | May 2026,-,VLC010|VLC - Dilsukhnagar,"₹10,384",-,Mohammed Anas,pending,11-May-2026,"₹10,384",19-May-2026 5:06 PM,May-2026,-,BTL,11-May-2026,-
+#req-5007,-,-,Booklet & Leaflet Procurement |Feeder| BTL | As Rao Nagar | May 2026,-,VLC009|VLC - AS Rao Nagar,"₹22,148",-,Mohammed Anas,pending,11-May-2026,"₹22,148",19-May-2026 4:41 PM,May-2026,-,BTL,11-May-2026,-
+#req-3085,-,-,Booklet & Leaflet Procurement | Feeder | BTL | Nizampet | May 2026,-,VLC008|VLC - Nizampet,"₹20,508",-,Mohammed Anas,pending,11-May-2026,"₹20,508",19-May-2026 2:46 PM,May-2026,-,BTL,11-May-2026,-
+#req-3231,-,-,Mall Adds - Extension | Kadapa  | ATL | May 2026,-,VLC062|VLC - Kadapa,"₹37,760",-,Mohammed Anas,pending,11-May-2026,"₹37,760",19-May-2026 2:11 PM,May-2026,-,ATL,11-May-2026,-
+#req-9896,-,-,Mall Adds - Extension | Vijayawada  | ATL | May 2026,-,VLC013|VLC - Benz Circle,"₹84,960",-,Mohammed Anas,pending,11-May-2026,"₹84,960",19-May-2026 12:56 PM,May-2026,-,ATL,11-May-2026,-
+#req-9560,-,-,Mall Adds - Extension | Nellore  | ATL | May 2026,-,VLC057|VLC - Nellore,"₹21,240",-,Mohammed Anas,pending,11-May-2026,"₹21,240",19-May-2026 12:11 AM,May-2026,-,ATL,11-May-2026,-
+#req-6796,-,-,Mall Adds - Extension | DWARKA NAGAR  | ATL | May 2026,-,VLC011|VLC - Dwarka Nagar,"₹29,500",-,Mohammed Anas,pending,11-May-2026,"₹29,500",19-May-2026 12:11 AM,May-2026,-,ATL,11-May-2026,-
+#req-5617,-,-,Mall Adds - Extension | Kurnool | ATL | May 2026,-,VLC060|VLC - Kurnool,"₹23,600",-,Mohammed Anas,pending,11-May-2026,"₹23,600",19-May-2026 12:11 AM,May-2026,-,ATL,11-May-2026,-
+#req-6937,-,-,Standee Procurement  | BTL | Ahilyanagar  | May 2026 ,-,VLC074|VLC - Ahilyanagar,"₹2,242",-,Mohammed Anas,pending,11-May-2026,"₹2,242",19-May-2026 12:06 AM,May-2026,-,BTL,11-May-2026,-
+#req-2179,-,-,Standee Procurement  | BTL | Jalgaon | May 2026 ,-,VLC075|VLC - Jalgaon,"₹4,248",-,Mohammed Anas,pending,11-May-2026,"₹4,248",19-May-2026 12:01 AM,May-2026,-,BTL,11-May-2026,-
+#req-6839,-,-,T- shirt Procurement | BTL | Swargate | May 2026 ,-,VLC015|VLC - Swargate,"₹7,316",-,Mohammed Anas,pending,11-May-2026,"₹7,316",18-May-2026 5:51 PM,May-2026,-,BTL,11-May-2026,-
+#req-4993,-,-,T- shirt Procurement | BTL | Nagpur | May 2026 ,-,VLC071|VLC - Nagpur,"₹7,316",-,Mohammed Anas,pending,11-May-2026,"₹7,316",18-May-2026 5:41 PM,May-2026,-,BTL,11-May-2026,-
+#req-1669,-,-,T- shirt Procurement | BTL | AHILYANAGAR | May 2026 ,-,VLC074|VLC - Ahilyanagar,"₹7,316",-,Mohammed Anas,pending,11-May-2026,"₹7,316",18-May-2026 5:36 PM,May-2026,-,BTL,11-May-2026,-
+#req-1192,-,-,T- shirt Procurement | BTL | PCMC | May 2026 ,-,VLC014|VLC - Pimpri Chinchwad,"₹7,316",-,Mohammed Anas,pending,11-May-2026,"₹7,316",18-May-2026 5:31 PM,May-2026,-,BTL,11-May-2026,-
+#req-3526,-,-,T- shirt Procurement | BTL | Jalgaon | May 2026 ,-,VLC075|VLC - Jalgaon,"₹7,316",-,Mohammed Anas,pending,11-May-2026,"₹7,316",18-May-2026 5:16 PM,May-2026,-,BTL,11-May-2026,-
+#req-5425,-,-,T- shirt Procurement | BTL | Aundh | May 2026 ,-,VLC073|VLC - Aundh,"₹7,316",-,Mohammed Anas,pending,11-May-2026,"₹7,316",18-May-2026 5:06 PM,May-2026,-,BTL,11-May-2026,-
+#req-4983,-,-,Result Felicitation | BTL | Tirupati |May 2026,-,VLC042|VLC - Tirupati,"₹7,729",-,Mohammed Anas,pending,11-May-2026,"₹7,729",18-May-2026 4:57 PM,May-2026,-,BTL,11-May-2026,
+#req-7278,-,-,Temporary Hoarding | ATL|  Ahilyanagar | May 2026,-,VLC074|VLC - Ahilyanagar,"₹118,000",-,Mohammed Anas,pending,11-May-2026,"₹118,000",18-May-2026 4:51 PM,May-2026,-,ATL,11-May-2026,-
+#req-6693,-,-,LEAFLET ACTIVITY | NEET ACTIVITY | BTL | LUCKNOW | 2026,-,VLC063|Franchise - Lucknow,"₹25,783",-,Shubham,pending,08-May-2026,"₹25,783",18-May-2026 4:16 PM,May-2026,-,BTL,8-May-2026,-
+#req-8916,-,-,Promoter Activity | NEET BTL | LUCKNOW | MAY 2026,-,VLC063|Franchise - Lucknow,"₹59,885",-,Shubham,pending,08-May-2026,"₹59,885",18-May-2026 1:46 PM,May-2026,-,BTL,8-May-2026,-
+#req-7232,-,-,Metro Advertising | ATL | Nagpur | May 2026,-,VLC071|VLC - Nagpur,"₹118,000",-,Mohammed Anas,pending,08-May-2026,"₹118,000",18-May-2026 1:46 PM,May-2026,-,ATL,8-May-2026,-
+#req-3997,-,-,Hoarding-Extension | ATL | Khammam | May 2026,-,VLC068|VLC - Khammam,"₹53,100",-,Aashid Parwez,pending,08-May-2026,"₹53,100",18-May-2026 12:46 PM,May-2026,-,ATL,8-May-2026,-
+#req-3323,-,-,Hoarding-Extension  | ATL | Adilabad | May 2026,-,VLC039|VLC - Adilabad,"₹42,716",-,Aashid Parwez,pending,08-May-2026,"₹42,716",16-May-2026 4:32 PM,May-2026,-,ATL,8-May-2026,-
+#req-9937,-,-,Feeder Activity | BTL| Vijayawada| May 2026,-,VLC041|VLC - Vijayawada Residential,₹0,-,Aashid Parwez,rejected,08-May-2026,₹0,16-May-2026 4:32 PM,May-2026,-,BTL,8-May-2026,-
+#req-464,-,-,Feeder Activity | BTL| Swargatte | May 2026 ,-,VLC015|VLC - Swargate,"₹194,346",-,Aashid Parwez,pending,07-May-2026,"₹194,346",16-May-2026 4:32 PM,May-2026,-,BTL,7-May-2026,-
+#req-2331,-,-,Booklet procurement| Kiran sir event | BTL | Dilsukhnagar | May 2026,-,VLC010|VLC - Dilsukhnagar,"₹8,555",-,Aashid Parwez,pending,07-May-2026,"₹8,555",16-May-2026 4:26 PM,May-2026,-,BTL,7-May-2026,-
+#req-7021,-,-,Booklet & Banner Procurement| Kiran sir event | BTL | Madhapur  | May 2026,-,VLC038|VLC - Madhapur,"₹10,294",-,Aashid Parwez,pending,07-May-2026,"₹10,294",16-May-2026 4:26 PM,May-2026,-,BTL,7-May-2026,-
+#req-6848,-,-,Booklet procurement| Kiran sir event | BTL | Dilsukhnagar | May 2026,-,VLC010|VLC - Dilsukhnagar,₹0,-,Aashid Parwez,rejected,07-May-2026,₹0,16-May-2026 4:21 PM,May-2026,-,BTL,7-May-2026,-
+#req-7255,-,-,Booklet procurement| Kiran sir event | BTL | Nizampet | May 2026,-,VLC008|VLC - Nizampet,"₹8,555",-,Aashid Parwez,pending,07-May-2026,"₹8,555",16-May-2026 4:21 PM,May-2026,-,BTL,7-May-2026,-
+#req-5095,-,-,Hoarding | ATL | Warangal | May 2026,-,VLC040|VLC - Warangal,"₹263,317",-,Aashid Parwez,pending,07-May-2026,"₹263,317",15-May-2026 12:26 PM,May-2026,-,ATL,7-May-2026,-
+#req-5244,-,-,Banner Procurement | Event | BTL | Vizag | May 2026,-,VLC011|VLC - Dwarka Nagar,₹590,-,Mohammed Anas,pending,07-May-2026,₹590,15-May-2026 12:26 PM,May-2026,-,BTL,7-May-2026,-
+#req-8736,-,-,Booklet procurement| Kiran sir event | BTL | vijayawda | May 2026,-,VLC013|VLC - Benz Circle,"₹18,585",-,Mohammed Anas,pending,07-May-2026,"₹18,585",15-May-2026 12:26 PM,May-2026,-,BTL,7-May-2026,-
+#req-4422,-,-,Hoarding | ATL | Adilabad | May 2026,-,VLC039|VLC - Adilabad,"₹60,416",-,Aashid Parwez,pending,07-May-2026,"₹60,416",14-May-2026 7:57 PM,May-2026,-,ATL,7-May-2026,-
+#req-7158,-,-,NEET BTL | PCMC | May 2026 ,-,VLC014|VLC - Pimpri Chinchwad,"₹29,763",-,Mohammed Anas,pending,7-May-2026,"₹29,763",14-May-2026 7:51 PM,May-2026,-,BTL,7-May-2026,-
+#req-2453,-,-,NEET BTL | Jalgaon | May 2026 ,-,VLC075|VLC - Jalgaon,"₹31,270",-,Mohammed Anas,pending,7-May-2026,"₹31,270",14-May-2026 7:51 PM,May-2026,-,BTL,7-May-2026,-
+#req-3633,-,-,Traffic kiosk Extension | ATL | Nizampet | May 2026,-,VLC008|VLC - Nizampet,"₹398,250",-,Aashid Parwez,pending,7-May-2026,"₹398,250",14-May-2026 7:51 PM,May-2026,-,ATL,7-May-2026,-
+#req-7061,-,-,NEET BTL | Nagpur | May 2026 ,-,VLC071|VLC - Nagpur,"₹31,270",-,Mohammed Anas,pending,7-May-2026,"₹31,270",14-May-2026 7:51 PM,May-2026,-,BTL,7-May-2026,-
+#req-8827,-,-,Traffic kiosk Extension | ATL | Dilsukhnagar  | May 2026,-,VLC010|VLC - Dilsukhnagar,"₹224,200",-,Aashid Parwez,pending,7-May-2026,"₹224,200",14-May-2026 5:11 PM,May-2026,-,ATL,7-May-2026,-
+#req-5328,-,-,NEET BTL | Ahilya Nagar | May 2026 ,-,VLC074|VLC - Ahilyanagar,"₹26,786",-,Mohammed Anas,pending,7-May-2026,"₹26,786",14-May-2026 5:01 PM,May-2026,-,BTL,7-May-2026,-
+#req-2360,-,-,NEET BTL | Swargate | May 2026 ,-,VLC015|VLC - Swargate,"₹70,328",-,Mohammed Anas,pending,7-May-2026,"₹70,328",14-May-2026 4:21 PM,May-2026,-,BTL,7-May-2026,-
+#req-4595,-,-,Traffic kiosk  Extension | ATL | Madhapur | May 2026,-,VLC038|VLC - Madhapur,"₹438,370",-,Aashid Parwez,pending,7-May-2026,"₹438,370",14-May-2026 3:31 PM,May-2026,-,ATL,7-May-2026,-
+#req-2389,-,-, PERIODIC TABLE PRINTING | BTL | Vijayawada | MAY 2026 ,-,VLC013|VLC - Benz Circle,"₹3,209",-,Mohammed Anas,pending,7-May-2026,"₹3,209",14-May-2026 2:26 PM,May-2026,-,BTL,7-May-2026,-
+#req-8265,-,-, PERIODIC TABLE PRINTING | BTL | Tirupati | MAY 2026 ,-,VLC042|VLC - Tirupati,"₹1,604",-,Mohammed Anas,pending,7-May-2026,"₹1,604",14-May-2026 1:41 PM,May-2026,-,BTL,7-May-2026,-
+#req-1586,-,-, PERIODIC TABLE PRINTING | BTL | Kurnool | MAY 2026 ,-,VLC060|VLC - Kurnool,"₹1,604",-,Mohammed Anas,pending,7-May-2026,"₹1,604",14-May-2026 1:41 PM,May-2026,-,BTL,7-May-2026,-
+#req-6876,-,-, PERIODIC TABLE PRINTING | BTL | Nellore | MAY 2026 ,-,VLC057|VLC - Nellore,"₹1,604",-,Mohammed Anas,pending,7-May-2026,"₹1,604",14-May-2026 1:41 PM,May-2026,-,BTL,7-May-2026,-
+#req-9193,-,-, PERIODIC TABLE PRINTING | BTL | Kadapa | MAY 2026 ,-,VLC062|VLC - Kadapa,"₹1,604",-,Mohammed Anas,pending,7-May-2026,"₹1,604",14-May-2026 1:36 PM,May-2026,-,BTL,7-May-2026,-
+#req-1092,-,-, PERIODIC TABLE PRINTING | BTL | Asilmetta | MAY 2026 ,-,VLC035|VLC - Asilmetta,"₹1,604",-,Mohammed Anas,pending,7-May-2026,"₹1,604",14-May-2026 1:36 PM,May-2026,-,BTL,7-May-2026,-
+#req-1175,-,-, PERIODIC TABLE PRINTING | BTL | Dwarka Nagar | MAY 2026 ,-,VLC011|VLC - Dwarka Nagar,"₹2,406",-,Mohammed Anas,pending,7-May-2026,"₹2,406",14-May-2026 1:31 PM,May-2026,-,BTL,7-May-2026,-
+#req-1062,-,-, PERIODIC TABLE PRINTING | BTL | Salem | MAY 2026 ,-,VLC047|VLC - Salem,"₹1,604",-,Mohammed Anas,pending,7-May-2026,"₹1,604",14-May-2026 1:31 PM,May-2026,-,BTL,7-May-2026,-
+#req-709,-,-, PERIODIC TABLE PRINTING | BTL | Tirunvelli | MAY 2026 ,-,VLC051|VLC - Tirunelveli,"₹2,407",-,Mohammed Anas,pending,7-May-2026,"₹2,407",14-May-2026 1:31 PM,May-2026,-,BTL,7-May-2026,-
+#req-3980,-,-, PERIODIC TABLE PRINTING | BTL | Ambattur | MAY 2026 ,-,VLC054|VLC - Ambattur,"₹2,407",-,Mohammed Anas,pending,7-May-2026,"₹2,407",14-May-2026 1:26 PM,May-2026,-,BTL,7-May-2026,-
+#req-3655,-,-, PERIODIC TABLE PRINTING | BTL | Pondicherry | MAY 2026 ,-,VLC059|VLC - Pondicherry,"₹1,604",-,Mohammed Anas,pending,7-May-2026,"₹1,604",14-May-2026 1:21 PM,May-2026,-,BTL,7-May-2026,-
+#req-6496,-,-, PERIODIC TABLE PRINTING | BTL | Trichy 2 | MAY 2026 ,-,VLC076|VLC - Trichy 2,₹802,-,Mohammed Anas,pending,7-May-2026,₹802,14-May-2026 1:21 PM,May-2026,-,BTL,7-May-2026,-
+#req-7846,-,-, PERIODIC TABLE PRINTING | BTL | Mogappair | MAY 2026 ,-,VLC053|VLC - Mogappair,"₹1,604",-,Mohammed Anas,pending,7-May-2026,"₹1,604",14-May-2026 1:21 PM,May-2026,-,BTL,7-May-2026,-
+#req-55,-,-, PERIODIC TABLE PRINTING | BTL | Perambur | MAY 2026 ,-,VLC036|VLC - Perambur,"₹1,604",-,Mohammed Anas,pending,7-May-2026,"₹1,604",14-May-2026 1:16 PM,May-2026,-,BTL,7-May-2026,-
+#req-9328,-,-, PERIODIC TABLE PRINTING | BTL | Porur | MAY 2026 ,-,VLC043|VLC - Porur,"₹1,604",-,Mohammed Anas,pending,7-May-2026,"₹1,604",14-May-2026 1:16 PM,May-2026,-,BTL,7-May-2026,-
+#req-8914,-,-, PERIODIC TABLE PRINTING | BTL | Trichy | MAY 2026 ,-,VLC007|VLC - Thillai Nagar,"₹3,208",-,Mohammed Anas,pending,7-May-2026,"₹3,208",14-May-2026 1:16 PM,May-2026,-,BTL,7-May-2026,-
+#req-7419,-,-, PERIODIC TABLE PRINTING | BTL | Madurai | MAY 2026 ,-,VLC005|VLC - Chinna Chokkikulam,"₹3,209",-,Mohammed Anas,pending,7-May-2026,"₹3,209",14-May-2026 1:16 PM,May-2026,-,BTL,7-May-2026,-
+#req-9275,-,-, PERIODIC TABLE PRINTING | BTL | Coimbatore | MAY 2026 ,-,VLC006|VLC - RS Puram,"₹3,209",-,Mohammed Anas,pending,7-May-2026,"₹3,209",14-May-2026 1:06 PM,May-2026,-,BTL,7-May-2026,-
+#req-9105,-,-, PERIODIC TABLE PRINTING | BTL | Avadi | MAY 2026 ,-,VLC004|VLC - Avadi,"₹3,209",-,Mohammed Anas,pending,7-May-2026,"₹3,209",14-May-2026 12:21 PM,May-2026,-,BTL,7-May-2026,-
+#req-4323,-,-, PERIODIC TABLE PRINTING | BTL | Tambaram | MAY 2026 ,-,VLC003|VLC - Tambaram,"₹2,407",-,Mohammed Anas,pending,7-May-2026,"₹2,407",13-May-2026 12:56 PM,May-2026,-,BTL,7-May-2026,-
+#req-7022,-,-, PERIODIC TABLE PRINTING | BTL | Velachery | MAY 2026 ,-,VLC002|VLC - Velachery,"₹4,012",-,Mohammed Anas,pending,7-May-2026,"₹4,012",13-May-2026 12:16 AM,May-2026,-,BTL,7-May-2026,-
+#req-5742,-,-, PERIODIC TABLE PRINTING | BTL | Anna Nagar | MAY 2026 ,-,VLC001|VLC - Anna Nagar,"₹4,814",-,Mohammed Anas,pending,7-May-2026,"₹4,814",12-May-2026 10:21 PM,May-2026,-,BTL,7-May-2026,-
+#req-1483,-,-,Influencer Marketing | Pune | BTL | May 2026,-,VLC014|VLC - Pimpri Chinchwad,"₹155,760",-,Mohammed Anas,pending,7-May-2026,"₹155,760",12-May-2026 9:56 PM,May-2026,-,BTL,7-May-2026,-
+#req-9226,-,-, PERIODIC TABLE PRINTING | BTL | Pataila  | MAY 2026 ,-,VLC017|VLC - Chhoti Baradari,"₹4,011",-,Mohammed Anas,pending,7-May-2026,"₹4,011",12-May-2026 9:46 PM,May-2026,-,BTL,7-May-2026,-
+#req-4645,-,-, PERIODIC TABLE PRINTING | BTL | Khammam | MAY 2026 ,-,VLC068|VLC - Khammam,"₹1,604",-,Mohammed Anas,pending,7-May-2026,"₹1,604",12-May-2026 5:06 PM,May-2026,-,BTL,7-May-2026,-
+#req-6120,-,-, PERIODIC TABLE PRINTING | BTL | As Rao Nagar | MAY 2026 ,-,VLC009|VLC - AS Rao Nagar,"₹1,604",-,Mohammed Anas,pending,7-May-2026,"₹1,604",12-May-2026 4:56 PM,May-2026,-,BTL,7-May-2026,-
+#req-2997,-,-, PERIODIC TABLE PRINTING | BTL | Dilsukhnagar | MAY 2026 ,-,VLC010|VLC - Dilsukhnagar,"₹2,407",-,Mohammed Anas,pending,7-May-2026,"₹2,407",12-May-2026 4:46 PM,May-2026,-,BTL,7-May-2026,-
+#req-5151,-,-, PERIODIC TABLE PRINTING | BTL | Adilabad | MAY 2026 ,-,VLC039|VLC - Adilabad,"₹2,407",-,Mohammed Anas,pending,7-May-2026,"₹2,407",12-May-2026 4:41 PM,May-2026,-,BTL,7-May-2026,-
+#req-8650,-,-, PERIODIC TABLE PRINTING | BTL | Warangal | MAY 2026 ,-,VLC040|VLC - Warangal,"₹2,407",-,Mohammed Anas,pending,7-May-2026,"₹2,407",12-May-2026 4:41 PM,May-2026,-,BTL,7-May-2026,-
+#req-7543,-,-, PERIODIC TABLE PRINTING | BTL | Madhapur | MAY 2026 ,-,VLC038|VLC - Madhapur,"₹2,407",-,Mohammed Anas,pending,7-May-2026,"₹2,407",12-May-2026 4:36 PM,May-2026,-,BTL,7-May-2026,-
+#req-7885,-,-, PERIODIC TABLE PRINTING | BTL | Nizampet | MAY 2026 ,-,VLC008|VLC - Nizampet,"₹2,407",-,Mohammed Anas,pending,7-May-2026,"₹2,407",12-May-2026 4:36 PM,May-2026,-,BTL,7-May-2026,-
+#req-6728,-,-, PERIODIC TABLE PRINTING | BTL | Ahilya Nagar | MAY 2026 ,-,VLC074|VLC - Ahilyanagar,"₹1,604",-,Mohammed Anas,pending,7-May-2026,"₹1,604",12-May-2026 4:36 PM,May-2026,-,BTL,7-May-2026,-
+#req-5399,-,-, PERIODIC TABLE PRINTING | BTL | Nagpur | MAY 2026 ,-,VLC071|VLC - Nagpur,"₹1,604",-,Mohammed Anas,pending,7-May-2026,"₹1,604",12-May-2026 4:31 PM,May-2026,-,BTL,7-May-2026,-
+#req-7782,-,-, PERIODIC TABLE PRINTING | BTL | AUNDH | MAY 2026 ,-,VLC073|VLC - Aundh,"₹2,407",-,Mohammed Anas,pending,7-May-2026,"₹2,407",12-May-2026 4:26 PM,May-2026,-,BTL,7-May-2026,-
+#req-745,-,-, PERIODIC TABLE PRINTING | BTL | SWARGATE | MAY 2026 ,-,VLC015|VLC - Swargate,"₹1,604",-,Mohammed Anas,pending,7-May-2026,"₹1,604",12-May-2026 4:16 PM,May-2026,-,BTL,7-May-2026,-
+#req-510,-,-, PERIODIC TABLE PRINTING | BTL | PCMC | MAY 2026 ,-,VLC014|VLC - Pimpri Chinchwad,"₹1,604",-,Mohammed Anas,pending,7-May-2026,"₹1,604",12-May-2026 4:16 PM,May-2026,-,BTL,7-May-2026,-
+#req-4248,-,-,Neet BTL | Warangal | May 2026,-,VLC040|VLC - Warangal,"₹22,427",-,Mohammed Anas,pending,7-May-2026,"₹22,427",12-May-2026 4:11 PM,May-2026,-,BTL,7-May-2026,-
+#req-1959,-,-,Neet BTL | Nizampet | May 2026 . ,-,VLC008|VLC - Nizampet,"₹55,464",-,Mohammed Anas,pending,7-May-2026,"₹55,464",12-May-2026 4:11 PM,May-2026,-,BTL,7-May-2026,-
+#req-2092,-,-,Neet BTL | Madhapur | May 2026,-,VLC038|VLC - Madhapur,"₹54,638",-,Mohammed Anas,pending,7-May-2026,"₹54,638",12-May-2026 4:11 PM,May-2026,-,BTL,7-May-2026,-
+#req-7447,-,-,Neet BTL | Khammam | May 2026 . ,-,VLC068|VLC - Khammam,"₹38,118",-,Mohammed Anas,pending,7-May-2026,"₹38,118",12-May-2026 4:06 PM,May-2026,-,BTL,7-May-2026,-
+#req-5950,-,-,Neet BTL | As Rao Nagar | May 2026  ,-,VLC009|VLC - AS Rao Nagar,"₹54,678",-,Mohammed Anas,pending,7-May-2026,"₹54,678",12-May-2026 4:06 PM,May-2026,-,BTL,7-May-2026,-
+#req-5377,-,-,Neet BTL | Dilsukhnagar | May 2026 . ,-,VLC010|VLC - Dilsukhnagar,"₹54,954",-,Mohammed Anas,pending,7-May-2026,"₹54,954",12-May-2026 4:06 PM,May-2026,-,BTL,7-May-2026,-
+#req-4973,-,-,Neet BTL | Adilabad | May 2026 ,-,VLC039|VLC - Adilabad,"₹13,612",-,Mohammed Anas,pending,7-May-2026,"₹13,612",12-May-2026 3:31 PM,May-2026,-,BTL,7-May-2026,-
+#req-2765,VIPL-ADM/2026-27/PO-230,12-May-2026,Hoarding Extension | ATL | Tamil Nadu | May 2026,DENTSU MEDIA INDIA PRIVATE LIMITED,VLC070|VLC - Chennai RoTN,"₹264,438",-,Mohammed Anas,po_raised,6-May-2026,"₹264,438",12-May-2026 2:47 PM,May-2026,May-2026,ATL,6-May-2026,46154
+#req-8933,-,-,Hoarding Extension  | ATL | Tamil Nadu | May 2026,-,VLC070|VLC - Chennai RoTN,₹0,-,Mohammed Anas,rejected,6-May-2026,₹0,12-May-2026 2:21 PM,May-2026,-,ATL,6-May-2026,-
+#req-1762,-,-,Booklet Printing | BTL | Velachery | May 2026,-,VLC002|VLC - Velachery,"₹37,347",-,Mohammed Anas,pending,6-May-2026,"₹37,347",12-May-2026 2:16 PM,May-2026,-,BTL,6-May-2026,-
+#req-7798,-,-,Booklet Printing | BTL | Tambaram | May 2026,-,VLC003|VLC - Tambaram,"₹37,347",-,Mohammed Anas,pending,6-May-2026,"₹37,347",12-May-2026 1:51 PM,May-2026,-,BTL,6-May-2026,-
+#req-109,-,-,Booklet Printing | BTL | Porur | May 2026,-,VLC043|VLC - Porur,"₹19,507",-,Mohammed Anas,pending,6-May-2026,"₹19,507",11-May-2026 8:01 PM,May-2026,-,BTL,6-May-2026,-
+#req-5794,-,-,Booklet Printing | BTL | Perambur | May 2026,-,VLC036|VLC - Perambur,"₹19,507",-,Mohammed Anas,pending,6-May-2026,"₹19,507",11-May-2026 7:46 PM,May-2026,-,BTL,6-May-2026,-
+#req-4273,-,-,Booklet Printing | BTL | Mogappair | May 2026,-,VLC053|VLC - Mogappair,"₹19,507",-,Mohammed Anas,pending,6-May-2026,"₹19,507",11-May-2026 7:41 PM,May-2026,-,BTL,6-May-2026,-
+#req-4254,-,-,Booklet Printing | BTL | Avadi | May 2026,-,VLC004|VLC - Avadi,"₹37,347",-,Mohammed Anas,pending,6-May-2026,"₹37,347",11-May-2026 7:16 PM,May-2026,-,BTL,6-May-2026,-
+#req-4214,-,-,Booklet Printing | BTL | Anna Nagar | May 2026,-,VLC001|VLC - Anna Nagar,"₹51,979",-,Mohammed Anas,pending,6-May-2026,"₹51,979",11-May-2026 7:16 PM,May-2026,-,BTL,6-May-2026,-
+#req-8744,-,-,Booklet Printing | BTL | Ambattur | May 2026,-,VLC054|VLC - Ambattur,"₹19,507",-,Mohammed Anas,pending,6-May-2026,"₹19,507",11-May-2026 7:16 PM,May-2026,-,BTL,6-May-2026,-
+#req-7510,-,-,Booklet Printing | BTL | Salem | May 2026,-,VLC047|VLC - Salem,"₹38,703",-,Mohammed Anas,pending,6-May-2026,"₹38,703",11-May-2026 7:01 PM,May-2026,-,BTL,6-May-2026,-
+#req-2927,-,-,Booklet Printing | BTL | Pondicherry | May 2026,-,VLC059|VLC - Pondicherry,"₹38,704",-,Mohammed Anas,pending,6-May-2026,"₹38,704",11-May-2026 6:51 PM,May-2026,-,BTL,6-May-2026,-
+#req-501,-,-,Booklet Printing | BTL | Trichy | May 2026,-,VLC007|VLC - Thillai Nagar,"₹61,832",-,Mohammed Anas,pending,6-May-2026,"₹61,832",11-May-2026 6:01 PM,May-2026,-,BTL,6-May-2026,-
+#req-9456,-,-,Booklet Printing | BTL | Coimbatore | May 2026,-,VLC006|VLC - RS Puram,"₹61,832",-,Mohammed Anas,pending,6-May-2026,"₹61,832",11-May-2026 5:56 PM,May-2026,-,BTL,6-May-2026,-
+#req-8140,-,-,Booklet Printing | BTL | Madurai | May 2026,-,VLC005|VLC - Chinna Chokkikulam,"₹61,832",-,Mohammed Anas,pending,6-May-2026,"₹61,832",11-May-2026 5:56 PM,May-2026,-,BTL,6-May-2026,-
+#req-1091,-,-,Booklet Printing | BTL | Erode | May 2026,-,VLC048|VLC - Erode,"₹38,704",-,Mohammed Anas,pending,6-May-2026,"₹38,704",11-May-2026 5:56 PM,May-2026,-,BTL,6-May-2026,-
+#req-7646,-,-,Booklet Printing | BTL | Tirunvelli | May 2026,-,VLC051|VLC - Tirunelveli,"₹23,364",-,Mohammed Anas,pending,6-May-2026,"₹23,364",11-May-2026 5:51 PM,May-2026,-,BTL,6-May-2026,-
+#req-839,-,-,Booklet Printing | BTL | Tirunvelli | May 2026,-,-,₹0,-,Mohammed Anas,rejected,6-May-2026,₹0,11-May-2026 5:46 PM,May-2026,-,BTL,6-May-2026,-
+#req-7790,-,-,Booklet Printing | BTL | Madurai | May 2025,-,VLC005|VLC - Chinna Chokkikulam,₹0,-,Mohammed Anas,rejected,6-May-2026,₹0,11-May-2026 5:46 PM,May-2026,-,BTL,6-May-2026,-
+#req-2827,-,-,Mobile Van | Feeder | ATL | Telangana | May 2026,-,VLC008|VLC - Nizampet,"₹342,198",-,Aashid Parwez,pending,6-May-2026,"₹342,198",11-May-2026 5:11 PM,May-2026,-,ATL,6-May-2026,-
+#req-3682,-,-,Booklet Printing | BTL | Erode  | May 2025,-,VLC048|VLC - Erode,₹0,-,Mohammed Anas,rejected,6-May-2026,₹0,11-May-2026 5:11 PM,May-2026,-,BTL,6-May-2026,-
+#req-6668,-,-,Booklet Printing | BTL | Tirunvelli | May 2025  ,-,VLC048|VLC - Erode,₹0,-,Mohammed Anas,rejected,6-May-2026,₹0,11-May-2026 5:06 PM,May-2026,-,BTL,6-May-2026,-
+#req-8419,-,-,Booklet Printing | BTL | Tirunvelli | May 2025  ,-,VLC051|VLC - Tirunelveli,₹0,-,Mohammed Anas,rejected,6-May-2026,₹0,11-May-2026 4:51 PM,May-2026,-,BTL,6-May-2026,-
+#req-1598,-,-,Banner Procurement | Kiran sir event BTL | Vijayawada | May 2026 .,-,VLC013|VLC - Benz Circle,₹885,-,Mohammed Anas,pending,6-May-2026,₹885,11-May-2026 4:46 PM,May-2026,-,BTL,6-May-2026,-
+#req-6551,-,-,NEET BTL | Velachery | May 2026,-,VLC002|VLC - Velachery,"₹65,690",-,Mohammed Anas,pending,6-May-2026,"₹65,690",11-May-2026 4:38 PM,May-2026,-,BTL,6-May-2026,-
+#req-2476,-,-,Banner Procurement | Kiran sir event BTL | Vijayawada | May 2026 .,-,VLC013|VLC - Benz Circle,₹0,-,Mohammed Anas,rejected,6-May-2026,₹0,11-May-2026 4:31 PM,May-2026,-,BTL,6-May-2026,-
+#req-4519,-,-,Standee & Banner Procurement | BTL | Jalgaon | May 2026 ,-,VLC075|VLC - Jalgaon,"₹13,098",-,Mohammed Anas,pending,6-May-2026,"₹13,098",11-May-2026 4:31 PM,May-2026,-,BTL,6-May-2026,-
+#req-3350,-,-,Radio FM | ATL | Jalgaon | May 2026 ,-,VLC075|VLC - Jalgaon,"₹194,700",-,Aashid Parwez,pending,5-May-2026,"₹194,700",11-May-2026 4:26 PM,May-2026,-,ATL,5-May-2026,-
+#req-8727,-,-,Standee Procurement | JEE - BTL | Avadi | May 2026 ,-,VLC004|VLC - Avadi,"₹5,487",-,Mohammed Anas,pending,4-May-2026,"₹5,487",11-May-2026 4:26 PM,May-2026,-,BTL,4-May-2026,-
+#req-5069,-,-,NEET BTL Banner procurement | Vijayawada - Benz Circle | May 2026 .,-,VLC013|VLC - Benz Circle,"₹5,192",-,Mohammed Anas,pending,3-May-2026,"₹5,192",11-May-2026 4:21 PM,May-2026,-,BTL,3-May-2026,-
+#req-8222,-,-,NEET BTL Banner procurement | Vizag | May 2026 .,-,VLC011|VLC - Dwarka Nagar,"₹5,310",-,Mohammed Anas,pending,3-May-2026,"₹5,310",11-May-2026 4:21 PM,May-2026,-,BTL,3-May-2026,-
+#req-7341,-,-,NEET BTL Banner procurement | Nellore | May 2026 .,-,VLC057|VLC - Nellore,"₹5,192",-,Mohammed Anas,pending,3-May-2026,"₹5,192",11-May-2026 4:16 PM,May-2026,-,BTL,3-May-2026,-
+#req-5066,-,-,NEET BTL Banner procurement | Kadapa | May 2026 .,-,VLC062|VLC - Kadapa,"₹6,667",-,Mohammed Anas,pending,3-May-2026,"₹6,667",11-May-2026 3:26 PM,May-2026,-,BTL,3-May-2026,-
+#req-783,-,-,NEET BTL Banner procurement | Kurnool | May 2026 .,-,VLC060|VLC - Kurnool,"₹5,192",-,Mohammed Anas,pending,3-May-2026,"₹5,192",11-May-2026 2:26 PM,May-2026,-,BTL,3-May-2026,-
+#req-175,-,-,NEET BTL Banner procurement | Tirupati | May 2026 .,-,VLC042|VLC - Tirupati,"₹2,832",-,Mohammed Anas,pending,3-May-2026,"₹2,832",08-May-2026 4:56 PM,May-2026,-,BTL,3-May-2026,-
+#req-9512,-,-,NEET BTL | Trichy - Thillai Nagar | May 2026,-,VLC007|VLC - Thillai Nagar,"₹96,712",-,Mohammed Anas,pending,2-May-2026,"₹96,712",08-May-2026 4:41 PM,May-2026,-,BTL,2-May-2026,-
+#req-6599,-,-,NEET BTL | Tambaram | May 2026,-,VLC003|VLC - Tambaram,"₹30,485",-,Mohammed Anas,pending,02-May-2026,"₹30,485",,May-2026,-,BTL,2-May-2026,-
+#req-7783,-,-,NEET BTL | Salem | May 2026,-,VLC047|VLC - Salem,"₹94,352",-,Mohammed Anas,pending,02-May-2026,"₹94,352",,May-2026,-,BTL,2-May-2026,-
+#req-1594,-,-,NEET BTL | Porur | May 2026,-,VLC043|VLC - Porur,"₹23,234",-,Mohammed Anas,pending,02-May-2026,"₹23,234",,May-2026,-,BTL,2-May-2026,-
+#req-5530,-,-,NEET BTL | Velachery | May 2026,-,VLC002|VLC - Velachery,₹0,-,Mohammed Anas,rejected,02-May-2026,₹0,,May-2026,-,BTL,2-May-2026,-
+#req-7105,-,-,NEET BTL | Pondicherry | May 2026,-,VLC059|VLC - Pondicherry,"₹39,364",-,Mohammed Anas,pending,02-May-2026,"₹39,364",,May-2026,-,BTL,2-May-2026,-
+#req-95,-,-,NEET BTL | Perambur | May 2026,-,VLC036|VLC - Perambur,"₹24,272",-,Mohammed Anas,pending,02-May-2026,"₹24,272",,May-2026,-,BTL,2-May-2026,-
+#req-507,-,-,NEET BTL | Erode | May 2026,-,VLC048|VLC - Erode,"₹97,586",-,Mohammed Anas,pending,02-May-2026,"₹97,586",,May-2026,-,BTL,2-May-2026,-
+#req-9175,-,-,NEET BTL | Hosur | May 2026,-,VLC031|Franchise - Hosur,"₹8,732",-,Mohammed Anas,pending,02-May-2026,"₹8,732",,May-2026,-,BTL,2-May-2026,-
+#req-725,-,-,NEET BTL | Madurai | May 2026,-,VLC005|VLC - Chinna Chokkikulam,"₹114,530",-,Mohammed Anas,pending,02-May-2026,"₹114,530",,May-2026,-,BTL,2-May-2026,-
+#req-1748,-,-,NEET BTL | Avadi | May 2026,-,VLC004|VLC - Avadi,"₹29,370",-,Mohammed Anas,pending,02-May-2026,"₹29,370",,May-2026,-,BTL,2-May-2026,-
+#req-2033,-,-,NEET BTL | Anna Nagar | May 2026,-,VLC001|VLC - Anna Nagar,"₹50,138",-,Mohammed Anas,pending,02-May-2026,"₹50,138",,May-2026,-,BTL,2-May-2026,-
+#req-4183,-,-,NEET BTL | Ambattur | May 2026,-,VLC054|VLC - Ambattur,"₹8,212",-,Mohammed Anas,pending,02-May-2026,"₹8,212",,May-2026,-,BTL,2-May-2026,-
+#req-3742,-,-,NEET BTL | Tirunelveli | May 2026,-,VLC051|VLC - Tirunelveli,"₹74,835",-,Mohammed Anas,pending,02-May-2026,"₹74,835",,May-2026,-,BTL,2-May-2026,-
+#req-53,-,-,NEET BTL | Coimbatore-RS Puram | May 2026,-,VLC006|VLC - RS Puram,"₹90,435",-,Mohammed Anas,pending,02-May-2026,"₹90,435",,May-2026,-,BTL,2-May-2026,-
+#req-3740,-,-,NEET BTL | Mogappair | May 2026,-,VLC053|VLC - Mogappair,"₹8,212",-,Mohammed Anas,pending,02-May-2026,"₹8,212",,May-2026,-,BTL,2-May-2026,-
+#req-7678,-,-,Manpower supply for NEET 2026,-,VLC063|Franchise - Lucknow,₹0,-,Shubham,rejected,02-May-2026,₹0,,May-2026,-,OTHER,2-May-2026,-
+#req-6020,-,-,Leaflet and banners for NEET Exam 2026,-,VLC063|Franchise - Lucknow,₹0,-,Shubham,rejected,01-May-2026,₹0,,May-2026,-,OTHER,1-May-2026,-
+#req-2862,-,-,Hoarding | Nagpur | ATL | April 2026,-,VLC071|VLC - Nagpur,"₹354,295",-,Mohammed Anas,pending,30-Apr-2026,"₹354,295",,Apr-2026,-,ATL,30-Apr-2026,-
+#req-3801,-,-, Hoarding | Nagpur | ATL | April 2026,-,VLC071|VLC - Nagpur,₹0,-,Mohammed Anas,rejected,30-Apr-2026,₹0,,Apr-2026,-,ATL,30-Apr-2026,-
+#req-4146,-,-,Hoardings & Bus shelter | Aundh | ATL | April 2026,-,VLC073|VLC - Aundh,"₹611,924",-,Mohammed Anas,pending,30-Apr-2026,"₹611,924",,Apr-2026,-,ATL,30-Apr-2026,-
+#req-7325,-,-,Hoarding | ATL | PCMC | April 2026,-,VLC014|VLC - Pimpri Chinchwad,"₹902,110",-,Mohammed Anas,pending,30-Apr-2026,"₹902,110",,Apr-2026,-,ATL,30-Apr-2026,-
+#req-8561,-,-,Neet Booklet & Leaflets | NEET - BTL | Vizag | April 2026,-,VLC011|VLC - Dwarka Nagar,"₹50,917",-,Mohammed Anas,pending,30-Apr-2026,"₹50,917",,Apr-2026,-,BTL,30-Apr-2026,-
+#req-6648,-,-,Neet Booklet & Leaflets | NEET - BTL | Nellore | April 2026,-,VLC057|VLC - Nellore,"₹35,636",-,Mohammed Anas,pending,30-Apr-2026,"₹35,636",,Apr-2026,-,BTL,30-Apr-2026,-
+#req-5684,-,-,Neet Booklet & Leaflets | NEET - BTL | Kurnool | April 2026,-,VLC060|VLC - Kurnool,"₹32,126",-,Mohammed Anas,pending,30-Apr-2026,"₹32,126",,Apr-2026,-,BTL,30-Apr-2026,-
+#req-8364,-,-,Neet Booklet & Leaflets | NEET - BTL | Vijayawada | April 2026,-,VLC013|VLC - Benz Circle,"₹52,038",-,Mohammed Anas,pending,30-Apr-2026,"₹52,038",,Apr-2026,-,BTL,30-Apr-2026,-
+#req-7336,-,-,Neet Booklet & Leaflets | NEET - BTL | Tirupati | April 2026,-,VLC042|VLC - Tirupati,"₹36,108",-,Mohammed Anas,pending,30-Apr-2026,"₹36,108",,Apr-2026,-,BTL,30-Apr-2026,-
+#req-5237,-,-,	Sun Pack | ATL | Trichy | April 2026,-,VLC007|VLC - Thillai Nagar,"₹48,616",-,Mohammed Anas,approved,30-Apr-2026,"₹48,616",,Apr-2026,-,ATL,30-Apr-2026,-
+#req-9863,-,-,Neet Booklet & Leaflets | NEET - BTL | kadapa | April 2026,-,VLC062|VLC - Kadapa,"₹32,126",-,Mohammed Anas,pending,30-Apr-2026,"₹32,126",,Apr-2026,-,BTL,30-Apr-2026,-
+#req-4805,-,-,Canopy Procurement | NEET - BTL | As Rao Nagar | April 2026,-,VLC009|VLC - AS Rao Nagar,"₹10,974",-,Mohammed Anas,pending,30-Apr-2026,"₹10,974",,Apr-2026,-,BTL,30-Apr-2026,-
+#req-8683,-,-,Canopy Procurement | NEET - BTL | Nizampet | April 2026,-,VLC008|VLC - Nizampet,"₹11,092",-,Mohammed Anas,pending,30-Apr-2026,"₹11,092",,Apr-2026,-,BTL,30-Apr-2026,-
+#req-6791,-,-,Canopy Procurement | NEET - BTL | Warangal | April 2026,-,VLC040|VLC - Warangal,"₹11,210",-,Mohammed Anas,pending,30-Apr-2026,"₹11,210",,Apr-2026,-,BTL,30-Apr-2026,-
+#req-3476,-,-,Canopy Procurement | NEET - BTL | Khammam | April 2026,-,VLC068|VLC - Khammam,"₹11,210",-,Mohammed Anas,pending,30-Apr-2026,"₹11,210",,Apr-2026,-,BTL,30-Apr-2026,-
+#req-6786,-,-,Canopy Procurement | NEET - BTL | Adilabad | April 2026,-,VLC039|VLC - Adilabad,"₹11,210",-,Mohammed Anas,pending,30-Apr-2026,"₹11,210",,Apr-2026,-,BTL,30-Apr-2026,-
+#req-3217,VIPL-ADM/2026-27/PO-167,30-Apr-2026,Digital PR | JEE Session 2 | April 2026,EXCELLENT GLOBAL ENDEAVORS LLP,Admin|Offline - Central,"₹28,320",-,Mohammed Anas,po_raised,29-Apr-2026,"₹28,320",,Apr-2026,Apr-2026,OTHER,29-Apr-2026,46142
+#req-5496,-,-,Canopy Procurement | NEET - BTL | Swaragte | April 2026,-,VLC015|VLC - Swargate,"₹16,992",-,Mohammed Anas,pending,29-Apr-2026,"₹16,992",,Apr-2026,-,BTL,29-Apr-2026,-
+#req-7833,-,-,Canopy Procurement | NEET - BTL | Jalgaon | April 2026,-,VLC075|VLC - Jalgaon,"₹17,110",-,Mohammed Anas,pending,29-Apr-2026,"₹17,110",,Apr-2026,-,BTL,29-Apr-2026,-
+#req-3791,-,-,Canopy Procurement | NEET - BTL | Nagpur | April 2026,-,VLC071|VLC - Nagpur,"₹17,110",-,Mohammed Anas,pending,29-Apr-2026,"₹17,110",,Apr-2026,-,BTL,29-Apr-2026,-
+#req-3718,-,-,Canopy Procurement | NEET -  BTL |  PCMC  | April 2026,-,VLC014|VLC - Pimpri Chinchwad,"₹16,992",-,Mohammed Anas,pending,29-Apr-2026,"₹16,992",,Apr-2026,-,BTL,29-Apr-2026,-
+#req-359,-,-,Canopy Procurement | NEET - BTL | Aundh | April 2026,-,VLC073|VLC - Aundh,"₹16,992",-,Mohammed Anas,pending,29-Apr-2026,"₹16,992",,Apr-2026,-,BTL,29-Apr-2026,-
+#req-6565,-,-,Canopy Procurement | NEET- BTL | Ahilyanagar | April 2026,-,VLC074|VLC - Ahilyanagar,"₹17,110",-,Mohammed Anas,pending,29-Apr-2026,"₹17,110",,Apr-2026,-,BTL,29-Apr-2026,-
+#req-9198,-,-,Sun Pack | ATL | Tirunvelli | April 2026,-,VLC051|VLC - Tirunelveli,"₹85,078",-,Mohammed Anas,approved,29-Apr-2026,"₹85,078",,Apr-2026,-,ATL,29-Apr-2026,-
+#req-4448,-,-,Sun Pack | ATL | Erode | April 2026,-,VLC048|VLC - Erode,"₹36,462",-,Mohammed Anas,approved,29-Apr-2026,"₹36,462",,Apr-2026,-,ATL,29-Apr-2026,-
+#req-2497,-,-,Sun Pack | ATL | Coimbatore | April 2026,-,VLC006|VLC - RS Puram,"₹109,386",-,Mohammed Anas,approved,29-Apr-2026,"₹109,386",,Apr-2026,-,ATL,29-Apr-2026,-
+#req-3788,-,-,Sun Pack | ATL | Porur | April 2026,-,VLC043|VLC - Porur,"₹36,462",-,Mohammed Anas,approved,29-Apr-2026,"₹36,462",,Apr-2026,-,ATL,29-Apr-2026,-
+#req-6506,-,-,Sun Pack | ATL | Perambur | April 2026,-,VLC036|VLC - Perambur,"₹18,231",-,Mohammed Anas,approved,29-Apr-2026,"₹18,231",,Apr-2026,-,ATL,29-Apr-2026,-
+#req-3603,-,-,Sun Pack | ATL | Tambaram | April 2026,-,VLC003|VLC - Tambaram,"₹121,540",-,Mohammed Anas,approved,29-Apr-2026,"₹121,540",,Apr-2026,-,ATL,29-Apr-2026,-
+#req-9041,-,-,Sun Pack | ATL | Anna Nagar | April 2026,-,VLC001|VLC - Anna Nagar,"₹230,926",-,Mohammed Anas,approved,29-Apr-2026,"₹230,926",,Apr-2026,-,ATL,29-Apr-2026,-
+#req-9698,-,-,Sun Pack | ATL | Avadi | April 2026,-,VLC004|VLC - Avadi,"₹18,231",-,Mohammed Anas,approved,29-Apr-2026,"₹18,231",,Apr-2026,-,ATL,29-Apr-2026,-
+#req-2145,-,-,Canopy Procurement | BTL | Swargate | April 2026,-,VLC015|VLC - Swargate,₹0,-,Mohammed Anas,rejected,29-Apr-2026,₹0,,Apr-2026,-,BTL,29-Apr-2026,-
+#req-3818,-,-,Canopy Procurement | BTL | Jalgaon | April 2026,-,VLC075|VLC - Jalgaon,₹0,-,Mohammed Anas,rejected,29-Apr-2026,₹0,,Apr-2026,-,BTL,29-Apr-2026,-
+#req-2355,-,-,Canopy Procurement | BTL | Nagpur | April 2026,-,VLC071|VLC - Nagpur,₹0,-,Mohammed Anas,rejected,29-Apr-2026,₹0,,Apr-2026,-,BTL,29-Apr-2026,-
+#req-1276,-,-,Canopy Procurement | BTL | PCMC | April 2026,-,VLC014|VLC - Pimpri Chinchwad,₹0,-,Mohammed Anas,rejected,29-Apr-2026,₹0,,Apr-2026,-,BTL,29-Apr-2026,-
+#req-6149,-,-,Canopy Procurement | BTL | Aundh | April 2026,-,VLC073|VLC - Aundh,₹0,-,Mohammed Anas,rejected,29-Apr-2026,₹0,,Apr-2026,-,BTL,29-Apr-2026,-
+#req-3047,-,-,Canopy Procurement | BTL | Ahilyanagar | April 2026,-,VLC074|VLC - Ahilyanagar,₹0,-,Mohammed Anas,rejected,29-Apr-2026,₹0,,Apr-2026,-,BTL,29-Apr-2026,-
+#req-7520,-,-,Canopy Procurement | MH - Ahilyanagar | April | 2026,-,VLC074|VLC - Ahilyanagar,₹0,-,Mohammed Anas,rejected,29-Apr-2026,₹0,,Apr-2026,-,OTHER,29-Apr-2026,-
+#req-4917,-,-,Signage Glass Branding |Warangal | April| 2026,-,VLC040|VLC - Warangal,"₹114,460",-,Aashid Parwez,pending,29-Apr-2026,"₹114,460",,Apr-2026,-,OTHER,29-Apr-2026,-
+#req-9078,-,-,Leaflet | BTL | Jalgaon | April 2026,-,VLC075|VLC - Jalgaon,"₹46,020",-,Mohammed Anas,pending,28-Apr-2026,"₹46,020",,Apr-2026,-,BTL,28-Apr-2026,-
+#req-1970,-,-,Leaflet | BTL | Nagpur | April 2026,-,VLC071|VLC - Nagpur,"₹46,020",-,Mohammed Anas,pending,28-Apr-2026,"₹46,020",,Apr-2026,-,BTL,28-Apr-2026,-
+#req-5828,-,-,	Hoarding | ATL | Kurnool | April 2026,-,VLC060|VLC - Kurnool,"₹1,047,250",-,Mohammed Anas,approved,28-Apr-2026,"₹1,047,250",,Apr-2026,-,ATL,28-Apr-2026,-
+#req-592,-,-,Hoarding | ATL | Kadapa | April 2026,-,VLC062|VLC - Kadapa,"₹850,484",-,Mohammed Anas,approved,28-Apr-2026,"₹850,484",,Apr-2026,-,ATL,28-Apr-2026,-
+#req-3395,-,-,10th CBSE Results | Standee - Banner | Aundh | April 2026 ,-,VLC073|VLC - Aundh,"₹2,773",-,Mohammed Anas,approved,28-Apr-2026,"₹2,773",,Apr-2026,-,OTHER,28-Apr-2026,-
+#req-9102,-,-,10th CBSE Results | Standee - Banner | Swargate | April 2026 ,-,VLC015|VLC - Swargate,"₹2,773",-,Mohammed Anas,approved,28-Apr-2026,"₹2,773",,Apr-2026,-,OTHER,28-Apr-2026,-
+#req-6281,-,-,10th CBSE Results | Standee - Banner | PCMC | April 2026 ,-,VLC014|VLC - Pimpri Chinchwad,"₹5,310",-,Mohammed Anas,pending,28-Apr-2026,"₹5,310",,Apr-2026,-,OTHER,28-Apr-2026,-
+#req-8243,-,-,Rama Ma'am | Event | Nellore | April 2026,-,VLC057|VLC - Nellore,"₹5,546",-,Mohammed Anas,pending,28-Apr-2026,"₹5,546",,Apr-2026,-,OTHER,28-Apr-2026,-
+#req-5870,-,-,Tent card deployment | Swargate | BTL | April 2026 ,-,VLC015|VLC - Swargate,"₹2,312",-,Mohammed Anas,pending,28-Apr-2026,"₹2,312",,Apr-2026,-,BTL,28-Apr-2026,-
+#req-1701,VIPL-ADM/2026-27/PO-168,30-Apr-2026,Mobile Van | Feeder | ATL | Madurai | April 2026,SJS Adds,VLC005|VLC - Chinna Chokkikulam,"₹452,424",-,Mohammed Anas,Scrutiny Pending,28-Apr-2026,"₹452,424",,Apr-2026,Apr-2026,ATL,28-Apr-2026,46142
+#req-7123,-,-,Mobile Van | Feeder | ATL | Swargate | April 2026,-,VLC015|VLC - Swargate,"₹489,228",-,Mohammed Anas,pending,28-Apr-2026,"₹489,228",,Apr-2026,-,ATL,28-Apr-2026,-
+#req-371,-,-,Mobile Van | Feeder | ATL | Nagpur | April 2026,-,VLC071|VLC - Nagpur,"₹501,028",-,Mohammed Anas,pending,28-Apr-2026,"₹501,028",,Apr-2026,-,ATL,28-Apr-2026,-
+#req-2320,-,-,Tent card deployment | Swargate | BTL | April 2026 Rejected,-,VLC015|VLC - Swargate,₹0,-,Mohammed Anas,rejected,28-Apr-2026,₹0,,Apr-2026,-,BTL,28-Apr-2026,-
+#req-2737,-,-,Tent card deployment | Patiala | BTL | April 2026,-,VLC017|VLC - Chhoti Baradari,"₹2,312",-,Mohammed Anas,pending,27-Apr-2026,"₹2,312",,Apr-2026,-,BTL,27-Apr-2026,-
+#req-3577,-,-,Tent card deployment | Jalgaon | BTL | April 2026,-,VLC075|VLC - Jalgaon,"₹2,312",-,Mohammed Anas,pending,27-Apr-2026,"₹2,312",,Apr-2026,-,BTL,27-Apr-2026,-
+#req-8701,-,-,Tent card deployment | Ahilyanagar | BTL | April 2026,-,VLC074|VLC - Ahilyanagar,"₹2,312",-,Mohammed Anas,pending,27-Apr-2026,"₹2,312",,Apr-2026,-,BTL,27-Apr-2026,-
+#req-9553,-,-,Tent card deployment | Nagpur | BTL | April 2026,-,VLC071|VLC - Nagpur,"₹2,312",-,Mohammed Anas,pending,27-Apr-2026,"₹2,312",,Apr-2026,-,BTL,27-Apr-2026,-
+#req-4044,-,-,Tent card deployment | Aundh | BTL | April 2026,-,VLC073|VLC - Aundh,"₹2,312",-,Mohammed Anas,pending,27-Apr-2026,"₹2,312",,Apr-2026,-,BTL,27-Apr-2026,-
+#req-3881,-,-,Tent card deployment | Swargate | BTL | April 2026,-,-,₹0,-,Mohammed Anas,rejected,27-Apr-2026,₹0,,Apr-2026,-,BTL,27-Apr-2026,-
+#req-4877,-,-,Tent card deployment | PCMC | BTL | April 2026,-,VLC014|VLC - Pimpri Chinchwad,"₹2,312",-,Mohammed Anas,pending,27-Apr-2026,"₹2,312",,Apr-2026,-,BTL,27-Apr-2026,-
+#req-244,-,-,Tent card deployment | Kanuru | BTL | April 2026,-,VLC044|VLC - Kanuru,"₹2,312",-,Mohammed Anas,pending,27-Apr-2026,"₹2,312",,Apr-2026,-,BTL,27-Apr-2026,-
+#req-3198,-,-,Tent card deployment | Vijayawada | BTL | April 2026,-,VLC013|VLC - Benz Circle,"₹2,312",-,Mohammed Anas,pending,27-Apr-2026,"₹2,312",,Apr-2026,-,BTL,27-Apr-2026,-
+#req-3971,-,-,Tent card deployment | Tirupati | BTL | April 2026,-,VLC042|VLC - Tirupati,"₹2,312",-,Mohammed Anas,pending,27-Apr-2026,"₹2,312",,Apr-2026,-,BTL,27-Apr-2026,-
+#req-9836,-,-,Tent card deployment | Kurnool | BTL | April 2026,-,VLC060|VLC - Kurnool,"₹2,312",-,Mohammed Anas,pending,27-Apr-2026,"₹2,312",,Apr-2026,-,BTL,27-Apr-2026,-
+#req-7638,-,-,Tent card deployment | Nellore | BTL | April 2026,-,VLC057|VLC - Nellore,"₹2,312",-,Mohammed Anas,pending,27-Apr-2026,"₹2,312",,Apr-2026,-,BTL,27-Apr-2026,-
+#req-447,-,-,Tent card deployment | Kadapa | BTL | April 2026,-,VLC062|VLC - Kadapa,"₹2,312",-,Mohammed Anas,pending,27-Apr-2026,"₹2,312",,Apr-2026,-,BTL,27-Apr-2026,-
+#req-8737,-,-,Tent card deployment | Asilmetta | BTL | April 2026,-,VLC035|VLC - Asilmetta,"₹2,312",-,Mohammed Anas,pending,27-Apr-2026,"₹2,312",,Apr-2026,-,BTL,27-Apr-2026,-
+#req-3266,-,-,Tent card deployment | Dwarka Nagar | BTL | April 2026,-,VLC011|VLC - Dwarka Nagar,"₹2,312",-,Mohammed Anas,pending,27-Apr-2026,"₹2,312",,Apr-2026,-,BTL,27-Apr-2026,-
+#req-8219,-,-,Tent card deployment | Khammam | BTL | April 2026,-,VLC068|VLC - Khammam,"₹2,312",-,Mohammed Anas,pending,27-Apr-2026,"₹2,312",,Apr-2026,-,BTL,27-Apr-2026,-
+#req-2531,-,-,Tent card deployment | AS RAO NAGAR | BTL | April 2026,-,VLC009|VLC - AS Rao Nagar,"₹2,312",-,Mohammed Anas,pending,26-Apr-2026,"₹2,312",,Apr-2026,-,BTL,26-Apr-2026,-
+#req-8167,-,-,Tent card deployment | Dilsukh Nagar | BTL | April 2026,-,VLC010|VLC - Dilsukhnagar,"₹2,312",-,Mohammed Anas,pending,26-Apr-2026,"₹2,312",,Apr-2026,-,BTL,26-Apr-2026,-
+#req-6920,-,-,Tent card deployment | Adilabad | BTL | April 2026,-,VLC039|VLC - Adilabad,"₹2,312",-,Mohammed Anas,pending,26-Apr-2026,"₹2,312",,Apr-2026,-,BTL,26-Apr-2026,-
+#req-2725,-,-,Tent card deployment | Warangal | BTL | April 2026,-,VLC040|VLC - Warangal,"₹2,312",-,Mohammed Anas,pending,26-Apr-2026,"₹2,312",,Apr-2026,-,BTL,26-Apr-2026,-
+#req-3618,-,-,Tent card deployment | Madhapur | BTL | April 2026,-,VLC038|VLC - Madhapur,"₹2,312",-,Mohammed Anas,pending,26-Apr-2026,"₹2,312",,Apr-2026,-,BTL,26-Apr-2026,-
+#req-4322,-,-,Tent card deployment | Nizampet | BTL | April 2026,-,VLC065|VLC - Kukatpally,"₹2,312",-,Mohammed Anas,pending,26-Apr-2026,"₹2,312",,Apr-2026,-,BTL,26-Apr-2026,-
+#req-6711,-,-,Tent card deployment | Erode | BTL | April 2026,-,VLC048|VLC - Erode,"₹2,312",-,Mohammed Anas,pending,26-Apr-2026,"₹2,312",,Apr-2026,-,BTL,26-Apr-2026,-
+#req-8837,-,-,Tent card deployment | Salem | BTL | April 2026,-,VLC047|VLC - Salem,"₹2,312",-,Mohammed Anas,pending,26-Apr-2026,"₹2,312",,Apr-2026,-,BTL,26-Apr-2026,-
+#req-3804,-,-,Tent card deployment | Tirunvelli | BTL | April 2026,-,VLC051|VLC - Tirunelveli,"₹2,312",-,Mohammed Anas,pending,26-Apr-2026,"₹2,312",,Apr-2026,-,BTL,26-Apr-2026,-
+#req-9257,-,-,Tent card deployment | Ambattur | BTL | April 2026,-,VLC054|VLC - Ambattur,"₹2,312",-,Mohammed Anas,pending,26-Apr-2026,"₹2,312",,Apr-2026,-,BTL,26-Apr-2026,-
+#req-2984,-,-,Tent card deployment | Pondicherry | BTL | April 2026,-,VLC059|VLC - Pondicherry,"₹2,312",-,Mohammed Anas,pending,26-Apr-2026,"₹2,312",,Apr-2026,-,BTL,26-Apr-2026,-
+#req-1420,-,-,Tent card deployment | Trichy 2  | BTL | April 2026,-,VLC076|VLC - Trichy 2,"₹2,312",-,Mohammed Anas,pending,26-Apr-2026,"₹2,312",,Apr-2026,-,BTL,26-Apr-2026,-
+#req-4126,-,-,Tent card deployment | Mogappair | BTL | April 2026,-,VLC053|VLC - Mogappair,"₹2,312",-,Mohammed Anas,pending,26-Apr-2026,"₹2,312",,Apr-2026,-,BTL,26-Apr-2026,-
+#req-1479,-,-,Tent card deployment | Trichy | BTL | April 2026,-,VLC007|VLC - Thillai Nagar,"₹2,312",-,Mohammed Anas,pending,26-Apr-2026,"₹2,312",,Apr-2026,-,BTL,26-Apr-2026,-
+#req-5065,-,-,Tent card deployment | Madurai | BTL | April 2026,-,VLC005|VLC - Chinna Chokkikulam,"₹2,312",-,Mohammed Anas,pending,26-Apr-2026,"₹2,312",,Apr-2026,-,BTL,26-Apr-2026,-
+#req-5129,-,-,Tent card deployment | Coimbatore | BTL | April 2026,-,VLC006|VLC - RS Puram,"₹2,312",-,Mohammed Anas,pending,26-Apr-2026,"₹2,312",,Apr-2026,-,BTL,26-Apr-2026,-
+#req-6308,-,-,Tent card deployment | Perambur | BTL | April 2026,-,VLC036|VLC - Perambur,"₹2,312",-,Mohammed Anas,pending,26-Apr-2026,"₹2,312",,Apr-2026,-,BTL,26-Apr-2026,-
+#req-2926,-,-,Tent card deployment | Porur | BTL | April 2026,-,VLC043|VLC - Porur,"₹2,312",-,Mohammed Anas,pending,26-Apr-2026,"₹2,312",,Apr-2026,-,BTL,26-Apr-2026,-
+#req-9613,-,-,Tent card deployment | Avadi | BTL | April 2026,-,VLC004|VLC - Avadi,"₹2,312",-,Mohammed Anas,pending,26-Apr-2026,"₹2,312",,Apr-2026,-,BTL,26-Apr-2026,-
+#req-682,-,-,Tent card deployment | Tambaram | BTL | April 2026,-,VLC003|VLC - Tambaram,"₹2,311",-,Mohammed Anas,pending,26-Apr-2026,"₹2,311",,Apr-2026,-,BTL,26-Apr-2026,-
+#req-3533,-,-,Tent card deployment | Velachery | BTL | April 2026,-,VLC002|VLC - Velachery,"₹2,312",-,Mohammed Anas,pending,26-Apr-2026,"₹2,312",,Apr-2026,-,BTL,26-Apr-2026,-
+#req-4991,-,-,Tent card deployment | Anna Nagar | BTL | April 2026,-,VLC001|VLC - Anna Nagar,"₹2,312",-,Mohammed Anas,pending,26-Apr-2026,"₹2,312",,Apr-2026,-,BTL,26-Apr-2026,-
+#req-6561,-,-,CBSE Result Felicitation | Tirunelveli | BTL | April 2026,-,VLC051|VLC - Tirunelveli,"₹4,920",-,Mohammed Anas,pending,26-Apr-2026,"₹4,920",,Apr-2026,-,BTL,26-Apr-2026,-
+#req-2062,-,-,CBSE Result Felicitation | Pondicherry | BTL | April 2026,-,VLC059|VLC - Pondicherry,"₹4,920",-,Mohammed Anas,pending,26-Apr-2026,"₹4,920",,Apr-2026,-,BTL,26-Apr-2026,-
+#req-8765,-,-,CBSE Result Felicitation | Madurai | BTL | April 2026,-,VLC005|VLC - Chinna Chokkikulam,"₹9,429",-,Mohammed Anas,pending,26-Apr-2026,"₹9,429",,Apr-2026,-,BTL,26-Apr-2026,-
+#req-5185,-,-,CBSE Result Felicitation | Coimbatore | BTL | April 2026,-,VLC006|VLC - RS Puram,"₹4,920",-,Mohammed Anas,pending,26-Apr-2026,"₹4,920",,Apr-2026,-,BTL,26-Apr-2026,-
+#req-2785,-,-,CBSE Result Felicitation | Erode | BTL | April 2026,-,VLC048|VLC - Erode,"₹4,920",-,Mohammed Anas,pending,26-Apr-2026,"₹4,920",,Apr-2026,-,BTL,26-Apr-2026,-
+#req-9936,-,-,CBSE Result Felicitation | Salem | BTL | April 2026,-,VLC047|VLC - Salem,"₹4,920",-,Mohammed Anas,pending,26-Apr-2026,"₹4,920",,Apr-2026,-,BTL,26-Apr-2026,-
+#req-528,-,-,CBSE Result Felicitation | Erode | BTL | April 2026,-,VLC048|VLC - Erode,₹0,-,Mohammed Anas,rejected,26-Apr-2026,₹0,,Apr-2026,-,BTL,26-Apr-2026,-
+#req-213,-,-,CBSE Result Felicitation | Coimbatore | BTL | April 2026,-,VLC006|VLC - RS Puram,₹0,-,Mohammed Anas,rejected,26-Apr-2026,₹0,,Apr-2026,-,BTL,26-Apr-2026,-
+#req-915,-,-,CBSE Result Felicitation | Madurai | BTL | April 2026,-,VLC005|VLC - Chinna Chokkikulam,₹0,-,Mohammed Anas,rejected,26-Apr-2026,₹0,,Apr-2026,-,BTL,26-Apr-2026,-
+#req-1642,-,-,CBSE Result Felicitation | Porur | BTL | April 2026,-,VLC043|VLC - Porur,"₹4,802",-,Mohammed Anas,pending,26-Apr-2026,"₹4,802",,Apr-2026,-,BTL,26-Apr-2026,-
+#req-8101,-,-,CBSE Result Felicitation | Mogappair | BTL | April 2026,-,VLC053|VLC - Mogappair,"₹4,801",-,Mohammed Anas,pending,25-Apr-2026,"₹4,801",,Apr-2026,-,BTL,25-Apr-2026,-
+#req-9674,-,-,CBSE Result Felicitation | Ambattur | BTL | April 2026,-,VLC054|VLC - Ambattur,"₹4,802",-,Mohammed Anas,pending,25-Apr-2026,"₹4,802",,Apr-2026,-,BTL,25-Apr-2026,-
+#req-484,-,-,CBSE Result Felicitation | Perambur | BTL | April 2026,-,VLC036|VLC - Perambur,"₹4,802",-,Mohammed Anas,pending,25-Apr-2026,"₹4,802",,Apr-2026,-,BTL,25-Apr-2026,-
+#req-6035,-,-,CBSE Result Felicitation | Ambattur | BTL | April 2026 ,-,VLC054|VLC - Ambattur,₹0,-,Mohammed Anas,rejected,25-Apr-2026,₹0,,Apr-2026,-,BTL,25-Apr-2026,-
+#req-1785,-,-,CBSE Result Felicitation | Perambur | BTL | April 2026 ,-,VLC036|VLC - Perambur,₹0,-,Mohammed Anas,rejected,25-Apr-2026,₹0,,Apr-2026,-,BTL,25-Apr-2026,-
+#req-6063,-,-,CBSE Result Felicitation | Tambaram | BTL | April 2026 ,-,VLC003|VLC - Tambaram,"₹4,802",-,Mohammed Anas,pending,25-Apr-2026,"₹4,802",,Apr-2026,-,BTL,25-Apr-2026,-
+#req-2418,-,-,CBSE Result Felicitation | Avadi | BTL | April 2026 ,-,VLC004|VLC - Avadi,"₹4,802",-,Mohammed Anas,pending,25-Apr-2026,"₹4,802",,Apr-2026,-,BTL,25-Apr-2026,-
+#req-3810,-,-,CBSE Result Felicitation | Velachery | BTL | April 2026 ,-,VLC002|VLC - Velachery,"₹4,802",-,Mohammed Anas,pending,25-Apr-2026,"₹4,802",,Apr-2026,-,BTL,25-Apr-2026,-
+#req-2960,-,-,CBSE Result Felicitation | Anna Nagar | BTL | April 2026 ,-,VLC001|VLC - Anna Nagar,"₹4,801",-,Mohammed Anas,pending,25-Apr-2026,"₹4,801",,Apr-2026,-,BTL,25-Apr-2026,-
+#req-2463,-,-,Police Barricades | ATL | Vizag | April 2026,-,VLC011|VLC - Dwarka Nagar,"₹83,072",-,Mohammed Anas,approved,24-Apr-2026,"₹83,072",,Apr-2026,-,ATL,24-Apr-2026,-
+#req-2252,-,-,Digital Screen | ATL | Vizag | April 2026,-,VLC011|VLC - Dwarka Nagar,"₹88,500",-,Mohammed Anas,pending,24-Apr-2026,"₹88,500",,Apr-2026,-,ATL,24-Apr-2026,-
+#req-8271,-,-,Mobile Van Feeder | ATL | Pune - Nagpur | April 2026,-,VLC071|VLC - Nagpur,₹0,-,Aashid Parwez,rejected,24-Apr-2026,₹0,,Apr-2026,-,ATL,24-Apr-2026,-
+#req-681,-,-,Mobile Van Feeder | ATL | Pune - Swargate | April 2026,-,VLC015|VLC - Swargate,₹0,-,Aashid Parwez,rejected,24-Apr-2026,₹0,,Apr-2026,-,ATL,24-Apr-2026,-
+#req-8920,-,-,TV Ads | ATL | Tirupati Feeder | April 2026,-,VLC042|VLC - Tirupati,"₹177,000",-,Mohammed Anas,pending,23-Apr-2026,"₹177,000",,Apr-2026,-,ATL,23-Apr-2026,-
+#req-1129,-,-,TV Ads | ATL | Tirupati Feeder | April 2026,-,VLC042|VLC - Tirupati,₹0,-,Mohammed Anas,rejected,23-Apr-2026,₹0,,Apr-2026,-,ATL,23-Apr-2026,-
+#req-2195,-,-,Hiring of Centre poles to hang Kiosks on it,-,VLC017|VLC - Chhoti Baradari,"₹371,700",-,Ravinder ,approved,23-Apr-2026,"₹371,700",,Apr-2026,-,OTHER,23-Apr-2026,-
+#req-8979,-,-,Mobile Van Feeder | ATL | Madurai | April 2026,-,VLC005|VLC - Chinna Chokkikulam,₹0,-,Aashid Parwez,rejected,22-Apr-2026,₹0,,Apr-2026,-,ATL,22-Apr-2026,-
+#req-7780,-,-,"Mobile Van Feeder, Standee, Banner & Leaflet | ATL | Madurai | April 2026",-,VLC005|VLC - Chinna Chokkikulam,₹0,-,Mohammed Anas,rejected,22-Apr-2026,₹0,,Apr-2026,-,ATL,22-Apr-2026,-
+#req-5561,-,-,"Mobile Van Feeder, Standee, Banner & Leaflet | ATL | Madurai | April 2026",-,VLC005|VLC - Chinna Chokkikulam,₹0,-,Mohammed Anas,rejected,22-Apr-2026,₹0,,Apr-2026,-,ATL,22-Apr-2026,-
+#req-5105,-,-,Mobile Van Feeder | ATL | Nagpur | April 2026,-,VLC071|VLC - Nagpur,₹0,-,Mohammed Anas,rejected,22-Apr-2026,₹0,,Apr-2026,-,ATL,22-Apr-2026,-
+#req-9431,-,-,JEE Amplification | Print PR | April 2026,-,Admin|Offline - Central,"₹126,260",-,Mohammed Anas,approved,22-Apr-2026,"₹126,260",,Apr-2026,-,OTHER,22-Apr-2026,-
+#req-1578,-,-,Mobile Van Feeder | ATL | Pune - Swargate | April 2026,-,VLC015|VLC - Swargate,₹0,-,Mohammed Anas,rejected,22-Apr-2026,₹0,,Apr-2026,-,ATL,22-Apr-2026,-
+#req-5954,-,-,	Mobile Van Feeder | ATL | Pune - Swargate | April 2026,-,VLC015|VLC - Swargate,₹0,-,Mazin,rejected,22-Apr-2026,₹0,,Apr-2026,-,ATL,22-Apr-2026,-
+#req-5744,-,-,Mobile Van Feeder | ATL | Nagpur | April 2026,-,VLC071|VLC - Nagpur,₹0,-,Mazin,rejected,22-Apr-2026,₹0,,Apr-2026,-,ATL,22-Apr-2026,-
+#req-2694,-,-,JEE Amplification | Print PR | April 2026,-,Admin|Offline - Central,₹0,-,Mazin,rejected,21-Apr-2026,₹0,,Apr-2026,-,OTHER,21-Apr-2026,-
+#req-9312,-,-,Bus Branding | Swargatte | ATL | April 2026,-,VLC015|VLC - Swargate,"₹181,012",-,Aashid Parwez,approved,20-Apr-2026,"₹181,012",,Apr-2026,-,ATL,20-Apr-2026,-
+#req-444,-,-,Bus Branding | PCMC | ATL | April 2026 ,-,VLC014|VLC - Pimpri Chinchwad,"₹348,099",-,Aashid Parwez,approved,20-Apr-2026,"₹348,099",,Apr-2026,-,ATL,20-Apr-2026,-
+#req-1535,VIPL-ADM/2026-27/PO-169,30-Apr-2026,Hoarding | ATL | Pondicherry | April 2026,Four Film Production,VLC059|VLC - Pondicherry,"₹70,800",-,Mohammed Anas,Scrutiny Successful,20-Apr-2026,"₹70,800",,Apr-2026,Apr-2026,ATL,20-Apr-2026,46142
+#req-934,-,-,Counselling Brochure | Avadi | April 2026,-,VLC004|VLC - Avadi,"₹22,256",-,Aashid Parwez,pending,19-Apr-2026,"₹22,256",,Apr-2026,-,OTHER,19-Apr-2026,-
+#req-1051,-,-,Counselling Brochure | Dilsukh Nagar | April 2026,-,VLC010|VLC - Dilsukhnagar,"₹13,789",-,Aashid Parwez,pending,19-Apr-2026,"₹13,789",,Apr-2026,-,OTHER,19-Apr-2026,-
+#req-9454,-,-,Leaflet Printing | Asilmetta | BTL | April 2026,-,VLC035|VLC - Asilmetta,"₹10,944",-,Aashid Parwez,pending,19-Apr-2026,"₹10,944",,Apr-2026,-,BTL,19-Apr-2026,-
+#req-3729,-,-,Promoter Activity | Board BTL | Vijayawada | April 2026,-,VLC041|VLC - Vijayawada Residential,"₹9,912",-,Aashid Parwez,pending,19-Apr-2026,"₹9,912",,Apr-2026,-,BTL,19-Apr-2026,-
+#req-2191,-,-,Promoter Activity | Board BTL | Kunool | April 2026 ,-,VLC060|VLC - Kurnool,"₹5,204",-,Aashid Parwez,pending,19-Apr-2026,"₹5,204",,Apr-2026,-,BTL,19-Apr-2026,-
+#req-6255,-,-,Leaflet Printing | Dwarkanagar|  BTL | April 2026,-,VLC011|VLC - Dwarka Nagar,"₹15,635",-,Aashid Parwez,pending,19-Apr-2026,"₹15,635",,Apr-2026,-,BTL,19-Apr-2026,-
+#req-3873,-,-,Leaflet Printing | Madurai | Board BTL | April 2026,-,VLC005|VLC - Chinna Chokkikulam,"₹15,635",-,Aashid Parwez,pending,19-Apr-2026,"₹15,635",,Apr-2026,-,BTL,19-Apr-2026,-
+#req-9362,-,-,Center Launch | BTL | Swargatte | April 2026,-,VLC015|VLC - Swargate,"₹50,386",-,Aashid Parwez,pending,19-Apr-2026,"₹50,386",,Apr-2026,-,BTL,19-Apr-2026,-
+#req-739,-,-,Poster Procurement | BTL | Tirunalvelli | April 2026,-,VLC051|VLC - Tirunelveli,"₹3,009",-,Aashid Parwez,pending,19-Apr-2026,"₹3,009",,Apr-2026,-,BTL,19-Apr-2026,-
+#req-3411,-,-,Poster Procurement | BTL | Pondoicherry| April 2026,-,VLC059|VLC - Pondicherry,"₹3,009",-,Aashid Parwez,pending,19-Apr-2026,"₹3,009",,Apr-2026,-,BTL,19-Apr-2026,-
+#req-3082,-,-,Poster Procurement | BTL | Erode | April 2026,-,VLC048|VLC - Erode,"₹3,008",-,Aashid Parwez,pending,19-Apr-2026,"₹3,008",,Apr-2026,-,BTL,19-Apr-2026,-
+#req-3120,-,-,Poster Procurement | BTL | Salem| April 2026 ,-,VLC047|VLC - Salem,"₹3,009",-,Aashid Parwez,pending,19-Apr-2026,"₹3,009",,Apr-2026,-,BTL,19-Apr-2026,-
+#req-3474,-,-,No Parking Board | Ahilyanagar | ATL | April 2026,-,VLC074|VLC - Ahilyanagar,"₹100,300",-,Aashid Parwez,pending,19-Apr-2026,"₹100,300",,Apr-2026,-,ATL,19-Apr-2026,-
+#req-9665,-,-,Center Launch | BTL | Jalgaon | April 2026,-,VLC075|VLC - Jalgaon,"₹181,271",-,Aashid Parwez,pending,19-Apr-2026,"₹181,271",,Apr-2026,-,BTL,19-Apr-2026,-
+#req-2410,-,-,Standee Procurement | BTL | Nagpur | April 2026,-,VLC071|VLC - Nagpur,"₹1,946",-,Aashid Parwez,pending,19-Apr-2026,"₹1,946",,Apr-2026,-,BTL,19-Apr-2026,-
+#req-5236,-,-,Standee Procurement | BTL | Swargatte | April 2026,-,VLC015|VLC - Swargate,"₹1,947",-,Aashid Parwez,pending,19-Apr-2026,"₹1,947",,Apr-2026,-,BTL,19-Apr-2026,-
+#req-228,-,-,Standee Procurement | BTL | PCMC | April 2026,-,VLC014|VLC - Pimpri Chinchwad,"₹1,947",-,Aashid Parwez,pending,19-Apr-2026,"₹1,947",,Apr-2026,-,BTL,19-Apr-2026,-
+#req-2924,-,-,Standee Procurement | BTL | Swargatte  | April 2026,-,VLC015|VLC - Swargate,₹0,-,Aashid Parwez,rejected,19-Apr-2026,₹0,,Apr-2026,-,BTL,19-Apr-2026,-
+#req-3353,-,-,Standee Procurement  | BTL | PCMC | April 2026 ,-,VLC014|VLC - Pimpri Chinchwad,₹0,-,Aashid Parwez,rejected,19-Apr-2026,₹0,,Apr-2026,-,BTL,19-Apr-2026,-
+#req-4371,-,-,Jee Result Amplification | PCMC | April 2026 |,-,VLC014|VLC - Pimpri Chinchwad,"₹18,596",-,Aashid Parwez,pending,19-Apr-2026,"₹18,596",,Apr-2026,-,OTHER,19-Apr-2026,-
+#req-9743,-,-,JEE Amplification | Buldhana | April 2026 |,-,VLC032|Franchise - Buldana,"₹4,743",-,Aashid Parwez,pending,19-Apr-2026,"₹4,743",,Apr-2026,-,OTHER,19-Apr-2026,-
+#req-4075,-,-,JEE Amplification | Ahilyanagar | April 2026 |,-,VLC074|VLC - Ahilyanagar,"₹5,569",-,Aashid Parwez,pending,19-Apr-2026,"₹5,569",,Apr-2026,-,OTHER,19-Apr-2026,-
+#req-2473,-,-,JEE Amplification | Nagpur | April 2026 |,-,VLC071|VLC - Nagpur,"₹5,569",-,Aashid Parwez,pending,19-Apr-2026,"₹5,569",,Apr-2026,-,OTHER,19-Apr-2026,-
+#req-1499,-,-,JEE Amplification | Jalgaon | April 2026 |,-,VLC075|VLC - Jalgaon,"₹5,569",-,Aashid Parwez,pending,19-Apr-2026,"₹5,569",,Apr-2026,-,OTHER,19-Apr-2026,-
+#req-9898,-,-,JEE Amplification | Swargatte | April 2026 |,-,VLC015|VLC - Swargate,"₹5,569",-,Aashid Parwez,pending,19-Apr-2026,"₹5,569",,Apr-2026,-,OTHER,19-Apr-2026,-
+#req-3088,-,-,JEE Amplification | Aundh | April 2026 |,-,VLC073|VLC - Aundh,"₹5,568",-,Aashid Parwez,pending,19-Apr-2026,"₹5,568",,Apr-2026,-,OTHER,19-Apr-2026,-
+#req-1453,-,-,JEE Amplification | PCMC | April 2026 |,-,VLC014|VLC - Pimpri Chinchwad,"₹5,568",-,Aashid Parwez,pending,19-Apr-2026,"₹5,568",,Apr-2026,-,OTHER,19-Apr-2026,-
+#req-624,-,-,Leaflet Printing | Ambattur | Board BTL | April 2026,-,VLC054|VLC - Ambattur,"₹11,622",-,Aashid Parwez,pending,19-Apr-2026,"₹11,622",,Apr-2026,-,BTL,19-Apr-2026,-
+#req-350,-,-,Leaflet Printing | Salem | Board BTL | April 2026,-,VLC047|VLC - Salem,"₹7,050",-,Aashid Parwez,pending,19-Apr-2026,"₹7,050",,Apr-2026,-,BTL,19-Apr-2026,-
+#req-5830,-,-,Counselling Brochures |Moggapair | April 2026,-,VLC053|VLC - Mogappair,"₹17,110",-,Aashid Parwez,pending,19-Apr-2026,"₹17,110",,Apr-2026,-,OTHER,19-Apr-2026,-
+#req-2340,-,-,JEE Amplification | Asilmetta | April 2026 |,-,VLC035|VLC - Asilmetta,"₹9,818",-,Aashid Parwez,pending,19-Apr-2026,"₹9,818",,Apr-2026,-,OTHER,19-Apr-2026,-
+#req-368,-,-,JEE Amplification | Vijayawada | April 2026 |,-,VLC041|VLC - Vijayawada Residential,"₹10,703",-,Aashid Parwez,pending,19-Apr-2026,"₹10,703",,Apr-2026,-,OTHER,19-Apr-2026,-
+#req-3213,-,-,JEE Amplification | Vijayawada | April 2026 |,-,VLC041|VLC - Vijayawada Residential,₹0,-,Aashid Parwez,rejected,19-Apr-2026,₹0,,Apr-2026,-,OTHER,19-Apr-2026,-
+#req-5498,-,-,JEE Amplification | Tirupati | April 2026 |,-,VLC042|VLC - Tirupati,"₹5,794",-,Aashid Parwez,pending,19-Apr-2026,"₹5,794",,Apr-2026,-,OTHER,19-Apr-2026,-
+#req-307,-,-,JEE Amplification | Nellore | April 2026 |,-,VLC057|VLC - Nellore,"₹5,794",-,Aashid Parwez,pending,19-Apr-2026,"₹5,794",,Apr-2026,-,OTHER,19-Apr-2026,-
+#req-1138,-,-,JEE Amplification | Kurnool | April 2026 |,-,VLC060|VLC - Kurnool,"₹5,794",-,Aashid Parwez,pending,19-Apr-2026,"₹5,794",,Apr-2026,-,OTHER,19-Apr-2026,-
+#req-5854,-,-,JEE Amplification | Kadapa | April 2026 |,-,VLC062|VLC - Kadapa,"₹5,794",-,Aashid Parwez,pending,19-Apr-2026,"₹5,794",,Apr-2026,-,OTHER,19-Apr-2026,-
+#req-7008,-,-,Leaflet Printing | As Rao Nagar  | Board BTL | April 2026,-,VLC009|VLC - AS Rao Nagar,"₹2,666",-,Aashid Parwez,pending,19-Apr-2026,"₹2,666",,Apr-2026,-,BTL,19-Apr-2026,-
+#req-5099,-,-,Leaflet Printing | Kukatpally | Board BTL | April 2026,-,VLC065|VLC - Kukatpally,"₹4,513",-,Aashid Parwez,pending,19-Apr-2026,"₹4,513",,Apr-2026,-,BTL,19-Apr-2026,-
+#req-2222,-,-,Leaflet Printing | Dilsukhanagar | Board BTL | April 2026,-,VLC010|VLC - Dilsukhnagar,"₹5,343",-,Aashid Parwez,pending,19-Apr-2026,"₹5,343",,Apr-2026,-,BTL,19-Apr-2026,-
+#req-6032,-,-,Leaflet Printing | Khammam | Board BTL | April 2026,-,VLC068|VLC - Khammam,"₹3,988",-,Aashid Parwez,pending,19-Apr-2026,"₹3,988",,Apr-2026,-,BTL,19-Apr-2026,-
+#req-505,-,-,Leaflet Printing |Madhapur | Board BTL | April 2026,-,VLC038|VLC - Madhapur,"₹4,513",-,Aashid Parwez,pending,19-Apr-2026,"₹4,513",,Apr-2026,-,BTL,19-Apr-2026,-
+#req-7623,-,-,Leaflet Printing |Warangal | Board BTL | April 2026,-,VLC040|VLC - Warangal,"₹5,509",-,Aashid Parwez,pending,19-Apr-2026,"₹5,509",,Apr-2026,-,BTL,19-Apr-2026,-
+#req-4742,-,-,Leaflet Printing |Adilabad | Board BTL | April 2026,-,VLC039|VLC - Adilabad,"₹4,749",-,Aashid Parwez,pending,19-Apr-2026,"₹4,749",,Apr-2026,-,BTL,19-Apr-2026,-
+#req-201,-,-,Folder Printing |Board BTL | Vijayawada| April 2026,-,VLC041|VLC - Vijayawada Residential,"₹79,296",-,Aashid Parwez,pending,19-Apr-2026,"₹79,296",,Apr-2026,-,BTL,19-Apr-2026,-
+#req-3480,-,-,JEE Amplification | kukatpally  | April 2026 |,-,VLC065|VLC - Kukatpally,"₹4,389",-,Aashid Parwez,pending,19-Apr-2026,"₹4,389",,Apr-2026,-,OTHER,19-Apr-2026,-
+#req-3787,-,-,JEE Amplification | Madhapur | April 2026 |,-,VLC038|VLC - Madhapur,"₹4,389",-,Aashid Parwez,pending,19-Apr-2026,"₹4,389",,Apr-2026,-,OTHER,19-Apr-2026,-
+#req-6417,-,-,JEE Amplification | Adilabad | April 2026 |,-,VLC039|VLC - Adilabad,"₹4,389",-,Aashid Parwez,pending,19-Apr-2026,"₹4,389",,Apr-2026,-,OTHER,19-Apr-2026,-
+#req-16,-,-,JEE Amplification | Warangal | April 2026 |,-,VLC040|VLC - Warangal,"₹4,388",-,Aashid Parwez,pending,19-Apr-2026,"₹4,388",,Apr-2026,-,OTHER,19-Apr-2026,-
+#req-1553,-,-,JEE Amplification | Khammam | April 2026 |,-,VLC068|VLC - Khammam,"₹4,389",-,Aashid Parwez,pending,19-Apr-2026,"₹4,389",,Apr-2026,-,OTHER,19-Apr-2026,-
+#req-2760,-,-,JEE Amplification | Dilsukhnagar | April 2026 |,-,VLC010|VLC - Dilsukhnagar,"₹4,389",-,Aashid Parwez,pending,19-Apr-2026,"₹4,389",,Apr-2026,-,OTHER,19-Apr-2026,-
+#req-9691,-,-,Temporary branding setup  | BTL | Ahilyangar | April 2026 ,-,VLC074|VLC - Ahilyanagar,"₹5,310",-,Aashid Parwez,pending,19-Apr-2026,"₹5,310",,Apr-2026,-,BTL,19-Apr-2026,-
+#req-7392,-,-,Brochure Prinitng | BTL | Event | Asilmetta |April 2026 ,-,VLC035|VLC - Asilmetta,"₹51,919",-,Aashid Parwez,pending,19-Apr-2026,"₹51,919",,Apr-2026,-,BTL,19-Apr-2026,-
+#req-1440,-,-,Center Launch | BTL | Ahilyangar | April 2026,-,VLC074|VLC - Ahilyanagar,"₹29,854",-,Aashid Parwez,pending,19-Apr-2026,"₹29,854",,Apr-2026,-,BTL,19-Apr-2026,-
+#req-49,-,-,Center Launch | BTL | Nagpur | April 2026,-,VLC071|VLC - Nagpur,"₹33,429",-,Aashid Parwez,pending,19-Apr-2026,"₹33,429",,Apr-2026,-,BTL,19-Apr-2026,-
+#req-4992,-,-,Center Launch | BTL | Jalgaon | April 2026,-,VLC075|VLC - Jalgaon,₹0,-,Aashid Parwez,rejected,19-Apr-2026,₹0,,Apr-2026,-,BTL,19-Apr-2026,-
+#req-9337,-,-,No Parking Board | Jalgaon | ATL | April 2026,-,VLC075|VLC - Jalgaon,"₹100,300",-,Aashid Parwez,pending,19-Apr-2026,"₹100,300",,Apr-2026,-,ATL,19-Apr-2026,-
+#req-7217,-,-,No Parking Board | Nagpur | ATL | April 2026,-,VLC071|VLC - Nagpur,"₹100,300",-,Aashid Parwez,pending,19-Apr-2026,"₹100,300",,Apr-2026,-,ATL,19-Apr-2026,-
+#req-5232,-,-,No Parking Board | Ahilyanagar | ATL | April 2026,-,VLC074|VLC - Ahilyanagar,₹0,-,Aashid Parwez,rejected,19-Apr-2026,₹0,,Apr-2026,-,ATL,19-Apr-2026,-
+#req-5998,-,-,No Parking Board | Aundh| ATL | April 2026,-,VLC073|VLC - Aundh,"₹109,739",-,Aashid Parwez,pending,19-Apr-2026,"₹109,739",,Apr-2026,-,ATL,19-Apr-2026,-
+#req-5269,-,-,No Parking Board | Swargate | ATL | April 2026,-,VLC015|VLC - Swargate,"₹109,740",-,Aashid Parwez,pending,19-Apr-2026,"₹109,740",,Apr-2026,-,ATL,19-Apr-2026,-
+#req-4128,-,-,No Parking Board | PCMC  | ATL | April 2026,-,VLC014|VLC - Pimpri Chinchwad,"₹109,740",-,Aashid Parwez,pending,19-Apr-2026,"₹109,740",,Apr-2026,-,ATL,19-Apr-2026,-
+#req-8524,-,-,Hoarding | ATL | Vijaywada  April 2026,-,VLC041|VLC - Vijayawada Residential,"₹516,545",-,Aashid Parwez,approved,19-Apr-2026,"₹516,545",,Apr-2026,-,ATL,19-Apr-2026,-
+#req-5844,-,-,Hoarding | ATL | Tirupati| April 2026,-,VLC042|VLC - Tirupati,"₹40,120",-,Aashid Parwez,approved,19-Apr-2026,"₹40,120",,Apr-2026,-,ATL,19-Apr-2026,-
+#req-4597,-,-,Hoarding | ATL | Tirupati| April 2026,-,VLC042|VLC - Tirupati,"₹254,290",-,Aashid Parwez,approved,19-Apr-2026,"₹254,290",,Apr-2026,-,ATL,19-Apr-2026,-
+#req-3498,-,-,Bus Shelter | ATL | April 2026 | As Rao Nagar,-,VLC009|VLC - AS Rao Nagar,"₹357,540",-,Aashid Parwez,approved,19-Apr-2026,"₹357,540",,Apr-2026,-,ATL,19-Apr-2026,-
+#req-2152,-,-,Bus Shelter | ATL | April 2026 | Nizampet ,-,VLC008|VLC - Nizampet,"₹539,260",-,Aashid Parwez,approved,19-Apr-2026,"₹539,260",,Apr-2026,-,ATL,19-Apr-2026,-
+#req-3314,-,-,Bus Shelter  | ATL | April 2026 | Dilsukhnagar ,-,VLC010|VLC - Dilsukhnagar,"₹417,720",-,Aashid Parwez,approved,19-Apr-2026,"₹417,720",,Apr-2026,-,ATL,19-Apr-2026,-
+#req-9628,-,-,Sun pack | ATL | April 2026 | Asilmetta ,-,VLC035|VLC - Asilmetta,"₹119,298",-,Aashid Parwez,pending,19-Apr-2026,"₹119,298",,Apr-2026,-,ATL,19-Apr-2026,-
+#req-2685,-,-,Sun pack | ATL | April 2026 | Kadapa,-,VLC062|VLC - Kadapa,"₹119,298",-,Aashid Parwez,pending,19-Apr-2026,"₹119,298",,Apr-2026,-,ATL,19-Apr-2026,-
+#req-5896,-,-,Sun pack | ATL | April 2026 | Dwarkanagar,-,VLC011|VLC - Dwarka Nagar,"₹119,298",-,Aashid Parwez,pending,19-Apr-2026,"₹119,298",,Apr-2026,-,ATL,19-Apr-2026,-
+#req-6319,-,-,Sun pack | ATL | April 2026 | kurnool,-,VLC060|VLC - Kurnool,"₹119,297",-,Aashid Parwez,pending,19-Apr-2026,"₹119,297",,Apr-2026,-,ATL,19-Apr-2026,-
+#req-7409,-,-,Sun pack | ATL | April 2026 | Nellore ,-,VLC057|VLC - Nellore,"₹119,298",-,Aashid Parwez,pending,19-Apr-2026,"₹119,298",,Apr-2026,-,ATL,19-Apr-2026,-
+#req-3570,-,-, Board BTL QP Print | Nellore,-,VLC057|VLC - Nellore,"₹6,000",-,Rajasekhar,vendor_selection,18-Apr-2026,"₹6,000",,Apr-2026,-,BTL,18-Apr-2026,-
+#req-7777,VIPL-ADM/2026-27/PO-191,05-May-2026,Counselling Brochure | Perambur | April 2026,SJS Adds,VLC036|VLC - Perambur,"₹4,217",-,Mohammed Anas,Scrutiny Pending,13-Apr-2026,"₹4,217",,Apr-2026,May-2026,OTHER,13-Apr-2026,46147
+#req-3901,VIPL-ADM/2026-27/PO-192,05-May-2026,Counselling Brochure | Porur | April 2026,SJS Adds,VLC043|VLC - Porur,"₹6,270",-,Mohammed Anas,Scrutiny Pending,13-Apr-2026,"₹6,270",,Apr-2026,May-2026,OTHER,13-Apr-2026,46147
+#req-7537,VIPL-ADM/2026-27/PO-193,05-May-2026,Counselling Brochure | Patiala | April 2026,SJS Adds,VLC017|VLC - Chhoti Baradari,"₹44,168",-,Mohammed Anas,Scrutiny Pending,13-Apr-2026,"₹44,168",,Apr-2026,May-2026,OTHER,13-Apr-2026,46147
+#req-2411,-,-,Counselling Brochure | PCMC | April 2026,-,VLC014|VLC - Pimpri Chinchwad,₹0,-,Mohammed Anas,rejected,13-Apr-2026,₹0,,Apr-2026,-,OTHER,13-Apr-2026,-
+#req-7031,VIPL-ADM/2026-27/PO-194,05-May-2026,Counselling Brochure | Nizampet | April 2026,SJS Adds,VLC008|VLC - Nizampet,"₹17,280",-,Mohammed Anas,Scrutiny Pending,13-Apr-2026,"₹17,280",,Apr-2026,May-2026,OTHER,13-Apr-2026,46147
+#req-2301,VIPL-ADM/2026-27/PO-195,05-May-2026,Counselling Brochure | Nellore | April 2026,SJS Adds,VLC057|VLC - Nellore,"₹9,735",-,Mohammed Anas,Scrutiny Pending,13-Apr-2026,"₹9,735",,Apr-2026,May-2026,OTHER,13-Apr-2026,46147
+#req-8040,VIPL-ADM/2026-27/PO-198,06-May-2026,Counselling Brochure | Nagpur | April 2026,SJS Adds,VLC071|VLC - Nagpur,"₹10,325",-,Mohammed Anas,po_raised,13-Apr-2026,"₹10,325",,Apr-2026,May-2026,OTHER,13-Apr-2026,46148
+#req-7662,VIPL-ADM/2026-27/PO-199,06-May-2026,Counselling Brochure | Mogappair | April 2026,SJS Adds,VLC053|VLC - Mogappair,"₹9,144",-,Mohammed Anas,po_raised,13-Apr-2026,"₹9,144",,Apr-2026,May-2026,OTHER,13-Apr-2026,46148
+#req-9241,VIPL-ADM/2026-27/PO-200,06-May-2026,Counselling Brochure | Madurai | April 2026,SJS Adds,VLC077|VLC - Madurai 2,"₹21,642",-,Mohammed Anas,po_raised,13-Apr-2026,"₹21,642",,Apr-2026,May-2026,OTHER,13-Apr-2026,46148
+#req-2345,VIPL-ADM/2026-27/PO-201,06-May-2026,Counselling Brochure | Madhapur | April 2026,SJS Adds,VLC038|VLC - Madhapur,"₹19,470",-,Mohammed Anas,po_raised,13-Apr-2026,"₹19,470",,Apr-2026,May-2026,OTHER,13-Apr-2026,46148
+#req-239,VIPL-ADM/2026-27/PO-202,06-May-2026,Counselling Brochure | Kurnool | April 2026,SJS Adds,VLC060|VLC - Kurnool,"₹9,734",-,Mohammed Anas,po_raised,13-Apr-2026,"₹9,734",,Apr-2026,May-2026,OTHER,13-Apr-2026,46148
+#req-2488,VIPL-ADM/2026-27/PO-203,06-May-2026,Counselling Brochure | Kadapa | April 2026,SJS Adds,VLC062|VLC - Kadapa,"₹9,735",-,Mohammed Anas,po_raised,13-Apr-2026,"₹9,735",,Apr-2026,May-2026,OTHER,13-Apr-2026,46148
+#req-8762,VIPL-ADM/2026-27/PO-204,06-May-2026,Counselling Brochure | Jalgaon | April 2026,SJS Adds,VLC075|VLC - Jalgaon,"₹10,325",-,Mohammed Anas,po_raised,13-Apr-2026,"₹10,325",,Apr-2026,May-2026,OTHER,13-Apr-2026,46148
+#req-8338,VIPL-ADM/2026-27/PO-205,06-May-2026,Counselling Brochure | Erode | April 2026,SJS Adds,VLC048|VLC - Erode,"₹9,734",-,Mohammed Anas,po_raised,13-Apr-2026,"₹9,734",,Apr-2026,May-2026,OTHER,13-Apr-2026,46148
+#req-5424,VIPL-ADM/2026-27/PO-206,06-May-2026,Counselling Brochure | Dwarka Nagar | April 2026,SJS Adds,VLC011|VLC - Dwarka Nagar,"₹19,333",-,Mohammed Anas,po_raised,13-Apr-2026,"₹19,333",,Apr-2026,May-2026,OTHER,13-Apr-2026,46148
+#req-645,-,-,Counselling Brochure | Dilsukh Nagar | April 2026,-,VLC010|VLC - Dilsukhnagar,₹0,-,Mohammed Anas,rejected,13-Apr-2026,₹0,,Apr-2026,-,OTHER,13-Apr-2026,-
+#req-6621,-,-,Counselling Brochure | Coimbatore | April 2026,-,VLC006|VLC - RS Puram,"₹25,040",-,Mohammed Anas,pending,13-Apr-2026,"₹25,040",,Apr-2026,-,OTHER,13-Apr-2026,-
+#req-989,-,-,Counselling Brochure | Benz Circle | April 2026,-,VLC013|VLC - Benz Circle,"₹81,441",-,Mohammed Anas,pending,13-Apr-2026,"₹81,441",,Apr-2026,-,OTHER,13-Apr-2026,-
+#req-7831,-,-,Counselling Brochure | Avadi | April 2026,-,VLC004|VLC - Avadi,₹0,-,Mohammed Anas,rejected,13-Apr-2026,₹0,,Apr-2026,-,OTHER,13-Apr-2026,-
+#req-2781,-,-,Counselling Brochure | Aundh | April 2026,-,VLC073|VLC - Aundh,"₹10,323",-,Mohammed Anas,pending,13-Apr-2026,"₹10,323",,Apr-2026,-,OTHER,13-Apr-2026,-
+#req-5926,VIPL-ADM/2026-27/PO-207,06-May-2026,Direction board | ATL | Porur | April 2026,SJS Adds,VLC043|VLC - Porur,"₹120,950",-,Mohammed Anas,po_raised,13-Apr-2026,"₹120,950",,Apr-2026,May-2026,ATL,13-Apr-2026,46148
+#req-477,-,-,Counselling Brochure | BTL | Khammam | April 2026,-,VLC068|VLC - Khammam,₹0,-,Aashid Parwez,rejected,12-Apr-2026,₹0,,Apr-2026,-,BTL,12-Apr-2026,-
+#req-1632,VIPL-ADM/2026-27/PO-209,07-May-2026,Counselling Brochure | Warangal | April 2026,SJS Adds,VLC040|VLC - Warangal,"₹22,139",-,Aashid Parwez,po_raised,12-Apr-2026,"₹22,139",,Apr-2026,May-2026,OTHER,12-Apr-2026,46149
+#req-5912,VIPL-ADM/2026-27/PO-210,07-May-2026,Counselling Brochure | Ahilyanagar | April 2026,SJS Adds,VLC074|VLC - Ahilyanagar,"₹10,325",-,Aashid Parwez,po_raised,12-Apr-2026,"₹10,325",,Apr-2026,May-2026,OTHER,12-Apr-2026,46149
+#req-8383,VIPL-ADM/2026-27/PO-211,07-May-2026,Counselling Brochure | Adilabad | April 2026,SJS Adds,VLC039|VLC - Adilabad,"₹15,911",-,Aashid Parwez,po_raised,12-Apr-2026,"₹15,911",,Apr-2026,May-2026,OTHER,12-Apr-2026,46149
+#req-7045,VIPL-ADM/2026-27/PO-212,07-May-2026,	Counselling Brochure | Ambattur | April 2026,SJS Adds,VLC054|VLC - Ambattur,"₹9,145",-,Aashid Parwez,po_raised,12-Apr-2026,"₹9,145",,Apr-2026,May-2026,OTHER,12-Apr-2026,46149
+#req-1717,VIPL-ADM/2026-27/PO-213,07-May-2026,Counselling Brochure | Anna Nagar | April 2026,SJS Adds,VLC001|VLC - Anna Nagar,"₹34,373",-,Aashid Parwez,po_raised,12-Apr-2026,"₹34,373",,Apr-2026,May-2026,OTHER,12-Apr-2026,46149
+#req-7599,VIPL-ADM/2026-27/PO-214,07-May-2026,Counselling Brochure | As Rao Nagar | April 2026,SJS Adds,VLC009|VLC - AS Rao Nagar,"₹18,854",-,Aashid Parwez,po_raised,12-Apr-2026,"₹18,854",,Apr-2026,May-2026,OTHER,12-Apr-2026,46149
+#req-7139,VIPL-ADM/2026-27/PO-215,07-May-2026,Counselling Brochure | Asilmetta | April 2026,SJS Adds,VLC035|VLC - Asilmetta,"₹58,470",-,Aashid Parwez,po_raised,12-Apr-2026,"₹58,470",,Apr-2026,May-2026,OTHER,12-Apr-2026,46149
+#req-6929,VIPL-ADM/2026-27/PO-085,18-Apr-2026,12th Conclave Event | Tirunelveli | Madurai | Pondicherry | April 2026 ,NETWORK18 MEDIA & INVESTMENTS LIMITED,VLC070|VLC - Chennai RoTN,"₹236,000",-,Mohammed Anas,po_raised,10-Apr-2026,"₹236,000",,Apr-2026,Apr-2026,OTHER,10-Apr-2026,46130
+#req-2228,-,-,Counselling Brochure | Asilmetta | April 2026,-,VLC035|VLC - Asilmetta,₹0,-,Mohammed Anas,rejected,10-Apr-2026,₹0,,Apr-2026,-,OTHER,10-Apr-2026,-
+#req-4485,-,-,Counselling Brochure | As Rao Nagar | April 2026,-,VLC009|VLC - AS Rao Nagar,₹0,-,Mohammed Anas,rejected,10-Apr-2026,₹0,,Apr-2026,-,OTHER,10-Apr-2026,-
+#req-2132,-,-,Counselling Brochure | Anna Nagar | April 2026,-,VLC001|VLC - Anna Nagar,₹0,-,Mohammed Anas,rejected,10-Apr-2026,₹0,,Apr-2026,-,OTHER,10-Apr-2026,-
+#req-5036,-,-,Counselling Brochure | Ambattur | April 2026,-,VLC054|VLC - Ambattur,₹0,-,Mohammed Anas,rejected,10-Apr-2026,₹0,,Apr-2026,-,OTHER,10-Apr-2026,-
+#req-9562,-,-,Counselling Brochure |  Ahilyanagar | April 2026,-,-,₹0,-,Mohammed Anas,rejected,10-Apr-2026,₹0,,Apr-2026,-,OTHER,10-Apr-2026,-
+#req-7100,-,-,Counselling Brochure | Adilabad | April 2026,-,VLC039|VLC - Adilabad,₹0,-,Mohammed Anas,rejected,10-Apr-2026,₹0,,Apr-2026,-,OTHER,10-Apr-2026,-
+#req-9128,-,-,	Direction board | Atl | Puror | April 2026,-,VLC043|VLC - Porur,₹0,-,Mohammed Anas,rejected,09-Apr-2026,₹0,,Apr-2026,-,OTHER,9-Apr-2026,-
+#req-2009,VIPL-ADM/2026-27/PO-061,13-Apr-2026,Direction board | Atl | Tambaram | April 2026,SJS Adds,VLC003|VLC - Tambaram,"₹11,800",-,Mohammed Anas,Scrutiny Successful,09-Apr-2026,"₹11,800",,Apr-2026,Apr-2026,OTHER,9-Apr-2026,46125
+#req-8696,VIPL-ADM/2026-27/PO-062,13-Apr-2026,Temporary Hoarding | ATL | Perambur | April 2026,SJS Adds,VLC036|VLC - Perambur,"₹20,060",-,Mohammed Anas,Scrutiny Successful,09-Apr-2026,"₹20,060",,Apr-2026,Apr-2026,ATL,9-Apr-2026,46125
+#req-8985,VIPL-ADM/2026-27/PO-063,13-Apr-2026,Police Barricades | ATL | Ambattur | April 2026,SJS Adds,VLC054|VLC - Ambattur,"₹78,470",-,Mohammed Anas,Scrutiny Successful,09-Apr-2026,"₹78,470",,Apr-2026,Apr-2026,ATL,9-Apr-2026,46125
+#req-2731,VIPL-ADM/2026-27/PO-064,13-Apr-2026,Direction board  & Police Barricades | ATL | Moggapair | April 2026,SJS Adds,VLC053|VLC - Mogappair,"₹102,070",-,Mohammed Anas,Scrutiny Successful,09-Apr-2026,"₹102,070",,Apr-2026,Apr-2026,ATL,9-Apr-2026,46125
+#req-3233,-,-,Brochure | Warangal | April 2026,-,VLC040|VLC - Warangal,₹0,-,Aashid Parwez,rejected,08-Apr-2026,₹0,,Apr-2026,-,OTHER,8-Apr-2026,-
+#req-3244,-,-,Brochure | BTL | Khammam | April 2026,-,VLC068|VLC - Khammam,₹0,-,Aashid Parwez,rejected,08-Apr-2026,₹0,,Apr-2026,-,BTL,8-Apr-2026,-
+#req-6265,-,-,Brochure | BTL | Adilabad| April 2026 ,-,VLC039|VLC - Adilabad,₹0,-,Aashid Parwez,rejected,08-Apr-2026,₹0,,Apr-2026,-,BTL,8-Apr-2026,-
+#req-1895,-,-,Direction board | ATL | Moggapair  | April 2026,-,VLC053|VLC - Mogappair,₹0,-,Mazin,rejected,08-Apr-2026,₹0,,Apr-2026,-,ATL,8-Apr-2026,-
+#req-9669,VIPL-ADM/2026-27/PO-165,30-Apr-2026,"Vedantu T-shirts Board BTL for promoters | Avadi | March,2026",KRACKERZ 360 DEGREE SOLUTIONS PRIVATE LIMITED,VLC004|VLC - Avadi,"₹5,015",-,Mohammed Anas,po_raised,07-Apr-2026,"₹5,015",,Apr-2026,Apr-2026,BTL,7-Apr-2026,46142
+#req-1715,VIPL-ADM/2026-27/PO-068,14-Apr-2026,"Vedantu T-shirts Board BTL for promoters | Anna Nagar | March,2026",KRACKERZ 360 DEGREE SOLUTIONS PRIVATE LIMITED,VLC001|VLC - Anna Nagar,"₹5,245",-,Mohammed Anas,Scrutiny Successful,07-Apr-2026,"₹5,245",,Apr-2026,Apr-2026,BTL,7-Apr-2026,46126
+#req-1853,-,-,Auto Branding |Nizampet| ATL |April 2026,-,VLC008|VLC - Nizampet,₹0,-,Aashid Parwez,rejected,07-Apr-2026,₹0,,Apr-2026,-,ATL,7-Apr-2026,-
+#req-5515,-,-,Auto Branding |Madhapur| ATL |April 2026,-,VLC038|VLC - Madhapur,₹0,-,Aashid Parwez,rejected,07-Apr-2026,₹0,,Apr-2026,-,ATL,7-Apr-2026,-
+#req-1341,-,-,Auto Branding |Dilsukhnagar| ATL |April 2026,-,VLC010|VLC - Dilsukhnagar,₹0,-,Aashid Parwez,rejected,07-Apr-2026,₹0,,Apr-2026,-,ATL,7-Apr-2026,-
+#req-7584,-,-,"Vedantu T-shirts Board BTL for promoters | Ambattur | March,2026",-,VLC054|VLC - Ambattur,₹0,-,Mohammed Anas,rejected,07-Apr-2026,₹0,,Apr-2026,-,BTL,7-Apr-2026,-
+#req-1807,VIPL-ADM/2026-27/PO-164,30-Apr-2026,"Vedantu T-shirts Board BTL for promoters | AhilyaNagar | March,2026",KRACKERZ 360 DEGREE SOLUTIONS PRIVATE LIMITED,VLC074|VLC - Ahilyanagar,"₹2,944",-,Mohammed Anas,po_raised,07-Apr-2026,"₹2,944",,Apr-2026,Apr-2026,BTL,7-Apr-2026,46142
+#req-3553,-,-,Auto Branding |AS RAO NAGAR | ATL |April 2026,-,VLC009|VLC - AS Rao Nagar,₹0,-,Aashid Parwez,rejected,07-Apr-2026,₹0,,Apr-2026,-,ATL,7-Apr-2026,-
+#req-7760,-,-,Auto Branding |Khammam| ATL |April 2026,-,VLC068|VLC - Khammam,₹0,-,Aashid Parwez,rejected,07-Apr-2026,₹0,,Apr-2026,-,ATL,7-Apr-2026,-
+#req-7348,-,-,Auto Branding |Warangal| ATL |April 2026,-,VLC040|VLC - Warangal,₹0,-,Aashid Parwez,rejected,07-Apr-2026,₹0,,Apr-2026,-,ATL,7-Apr-2026,-
+#req-5760,-,-,Auto Branding |Adilabad| ATL |April 2026 ,-,VLC039|VLC - Adilabad,₹0,-,Aashid Parwez,rejected,07-Apr-2026,₹0,,Apr-2026,-,ATL,7-Apr-2026,-
+#req-8459,VIPL-ADM/2026-27/PO-172,02-May-2026,"Vedantu T-shirts Board BTL for promoters | Adilabad | March,2026",KRACKERZ 360 DEGREE SOLUTIONS PRIVATE LIMITED,VLC039|VLC - Adilabad,"₹5,242",-,Mohammed Anas,Scrutiny Pending,07-Apr-2026,"₹5,242",,Apr-2026,May-2026,BTL,7-Apr-2026,46144
+#req-9757,VIPL-ADM/2026-27/PO-173,02-May-2026,"Vedantu T-shirts Board BTL for promoters | Warangal | March,2026",KRACKERZ 360 DEGREE SOLUTIONS PRIVATE LIMITED,VLC040|VLC - Warangal,"₹5,245",-,Mohammed Anas,Scrutiny Pending,07-Apr-2026,"₹5,245",,Apr-2026,May-2026,BTL,7-Apr-2026,46144
+#req-6971,VIPL-ADM/2026-27/PO-174,02-May-2026,"Vedantu T-shirts Board BTL for promoters | Dwarka Nagar | March,2026",KRACKERZ 360 DEGREE SOLUTIONS PRIVATE LIMITED,VLC011|VLC - Dwarka Nagar,"₹6,396",-,Mohammed Anas,Scrutiny Pending,07-Apr-2026,"₹6,396",,Apr-2026,May-2026,BTL,7-Apr-2026,46144
+#req-4803,VIPL-ADM/2026-27/PO-175,02-May-2026,"Vedantu T-shirts Board BTL for promoters | Asilmetta | March,2026",KRACKERZ 360 DEGREE SOLUTIONS PRIVATE LIMITED,VLC035|VLC - Asilmetta,"₹6,395",-,Mohammed Anas,Scrutiny Pending,07-Apr-2026,"₹6,395",,Apr-2026,May-2026,BTL,7-Apr-2026,46144
+#req-9600,VIPL-ADM/2025-26/PO-1110,01-Apr-2026,AP | 12th Board BTL | Phamphlet Printing,Spandana Printers,VLC042|VLC - Tirupati,"₹54,270",-,Deepak,Scrutiny Successful,21-Mar-2026,"₹54,270",,Mar-2026,Apr-2026,BTL,21-Mar-2026,46113
+#req-5516,-,-,AP | 11th Grade Board BTL | Phamphlet Printing ,-,VLC042|VLC - Tirupati,"₹54,270",-,Deepak,approved,21-Mar-2026,"₹54,270",,Mar-2026,-,BTL,21-Mar-2026,-
+#req-5460,-,-,Educational EXPO | Pondicherry | March 2026,-,VLC059|VLC - Pondicherry,"₹20,000",-,Sathish Kumar,approved,18-Mar-2026,"₹20,000",,Mar-2026,-,OTHER,18-Mar-2026,-
+#req-6177,-,-,Educational EXPO | Pondicherry | March 2026,-,VLC059|VLC - Pondicherry,₹0,-,Sathish Kumar,rejected,16-Mar-2026,₹0,,Mar-2026,-,OTHER,16-Mar-2026,-
+#req-3823,VIPL-ADM/2025-26/PO-1022,13-Mar-2026,Printing & Mounting for Hoarding | ATL | Pondicherry | March 2026,Four Film Production,VLC059|VLC - Pondicherry,"₹48,970",-,Mohammed Anas,Scrutiny Successful,13-Mar-2026,"₹48,970",,Mar-2026,Mar-2026,ATL,13-Mar-2026,46094
+#req-5995,-,-,Printing & Mounting | ATL | Pondicherry | March 2026,-,VLC059|VLC - Pondicherry,₹0,-,Mohammed Anas,rejected,13-Mar-2026,₹0,,Mar-2026,-,ATL,13-Mar-2026,-
+#req-4133,VIPL-ADM/2025-26/PO-1023,13-Mar-2026,Printing & Mounting for Hoarding  | ATL | Madurai | March 2026,S.S.ADVERTISERS(PROP)K.SRINIVASAN,VLC005|VLC - Chinna Chokkikulam,"₹57,171",-,Mohammed Anas,PO Countersigned,13-Mar-2026,"₹57,171",,Mar-2026,Mar-2026,ATL,13-Mar-2026,46094
+#req-5241,VIPL-ADM/2025-26/PO-1026,16-Mar-2026,Hoarding | ATL | Tamil Nadu | March ,DENTSU MEDIA INDIA PRIVATE LIMITED,VLC070|VLC - Chennai RoTN,"₹919,542",-,Mohammed Anas,po_raised,12-Mar-2026,"₹919,542",,Mar-2026,Mar-2026,ATL,12-Mar-2026,46097
+#req-4922,-,-,Brochure | Size A4 | Page 16,-,VLC006|VLC - RS Puram,₹0,-,Boopathi,rejected,10-Mar-2026,₹0,,Mar-2026,-,OTHER,10-Mar-2026,-
+#req-3076,VIPL-ADM/2025-26/PO-1062,27-Mar-2026,Temporary Telecaller/Chennai ROTN/23rd Jan 2026,MARIYAS STAFFINGS,VLC070|VLC - Chennai RoTN,"₹7,000",-,Fathima,Scrutiny Successful,07-Mar-2026,"₹7,000",,Mar-2026,Mar-2026,OTHER,7-Mar-2026,46108
+#req-9652,-,-,A3 Poster for CRash course,-,VLC059|VLC - Pondicherry,₹0,-,Sathish Kumar,rejected,07-Mar-2026,₹0,,Mar-2026,-,OTHER,7-Mar-2026,-
+#req-6074,-,-,Temporary Telecaller Usage,-,VLC070|VLC - Chennai RoTN,₹0,-,Fathima,rejected,04-Mar-2026,₹0,,Mar-2026,-,OTHER,4-Mar-2026,-
+#req-9347,VIPL-ADM/2025-26/PO-1108,01-Apr-2026,Promoter Activity | 10th Board Activity BTL TS | Khammam | 17-02-2026,Krushi Advertising,VLC068|VLC - Khammam,₹743,-,Chiluka Vijaysagar,po_raised,03-Mar-2026,₹743,,Mar-2026,Apr-2026,BTL,3-Mar-2026,46113
+#req-3173,VIPL-ADM/2025-26/PO-1097,30-Mar-2026,Promoter Activity | 10th Board Activity BTL TS | Nizampet | 17-02-2026,Krushi Advertising,VLC008|VLC - Nizampet,"₹2,230",-,Chiluka Vijaysagar,Scrutiny Successful,03-Mar-2026,"₹2,230",,Mar-2026,Mar-2026,BTL,3-Mar-2026,46111
+#req-8047,-,-,Promoter Activity | 10th Board Activity BTL TS | Dilsukhnagar | 17-02-2026,-,VLC010|VLC - Dilsukhnagar,₹0,-,Chiluka Vijaysagar,rejected,03-Mar-2026,₹0,,Mar-2026,-,BTL,3-Mar-2026,-
+#req-8515,VIPL-ADM/2025-26/PO-1107,01-Apr-2026,Promoter Activity | 10th Board Activity BTL TS | Warangal | 17-02-2026,Krushi Advertising,VLC040|VLC - Warangal,"₹2,230",-,Chiluka Vijaysagar,po_raised,03-Mar-2026,"₹2,230",,Mar-2026,Apr-2026,BTL,3-Mar-2026,46113
+#req-4442,VIPL-ADM/2025-26/PO-1013,09-Mar-2026,JEE Amplification | Digital PR | March 2026,KRACKERZ 360 DEGREE SOLUTIONS PRIVATE LIMITED,Admin|Offline - Central,"₹53,100",-,Mohammed Anas,Scrutiny Successful,03-Mar-2026,"₹53,100",,Mar-2026,Mar-2026,OTHER,3-Mar-2026,46090
+#req-2346,VIPL-ADM/2025-26/PO-1012,09-Mar-2026,Jee Amplification | Print PR | March 2026,Bloomingdale Public relation,Admin|Offline - Central,"₹107,380",-,Mohammed Anas,Scrutiny Successful,02-Mar-2026,"₹107,380",,Mar-2026,Mar-2026,OTHER,2-Mar-2026,46090
+#req-956,-,-,Jee Amplification | Print PR | Feb 2026,-,Admin|Offline - Central,₹0,-,Mohammed Anas,rejected,02-Mar-2026,₹0,,Mar-2026,-,OTHER,2-Mar-2026,-
+#req-8028,-,-,Booklet Printing 12th/Coimbatore Feb-2026,-,VLC006|VLC - RS Puram,₹0,-,Boopathi,rejected,27-Feb-2026,₹0,,Feb-2026,-,OTHER,27-Feb-2026,-
+#req-900,-,-,"Man power required for JEE MAINS Activity, Jan 2026",-,VLC030|VLC - Jankipuram,₹0,-,Shubham,rejected,26-Feb-2026,₹0,,Feb-2026,-,OTHER,26-Feb-2026,-
+#req-2208,-,-,25th Feb BTL promoters activity for 10th board ,-,VLC071|VLC - Nagpur,₹0,-,Ashish,rejected,26-Feb-2026,₹0,,Feb-2026,-,BTL,26-Feb-2026,-
+#req-511,-,-,"Man Power requirement for JEE Mains Exam, Jan 2026",-,VLC030|VLC - Jankipuram,₹0,-,Shubham,rejected,26-Feb-2026,₹0,,Feb-2026,-,OTHER,26-Feb-2026,-
+#req-2303,-,-,Board activity,-,VLC074|VLC - Ahilyanagar,₹0,-,Jyoti,rejected,25-Feb-2026,₹0,,Feb-2026,-,OTHER,25-Feb-2026,-
+#req-5022,-,-,Food Festival Stall-Puducherry ,-,VLC059|VLC - Pondicherry,₹0,-,Sathish Kumar,rejected,25-Feb-2026,₹0,,Feb-2026,-,OTHER,25-Feb-2026,-
+#req-4632,-,-,PROMOTER ACTIVITY/ SHIMON BOOKS& 10TH BOARD BTL/ ANNA NAGAR/ 12TH& 17TH FEBRUARY 2026,-,VLC001|VLC - Anna Nagar,₹0,-,Jacob,rejected,24-Feb-2026,₹0,,Feb-2026,-,BTL,24-Feb-2026,-
+#req-4017,-,-,PROMOTER ACTIVITY/ SHIMON BOOKS& 10TH BOARD BTL/ PORUR/ 12TH& 17TH FEBRUARY 2026,-,VLC001|VLC - Anna Nagar,₹0,-,Jacob,rejected,24-Feb-2026,₹0,,Feb-2026,-,BTL,24-Feb-2026,-
+#req-9368,-,-,PROMOTER ACTIVITY/ SHIMON BOOKS& 10TH BOARD BTL/ PORUR/ 12TH& 17TH FEBRUARY 2026,-,VLC043|VLC - Porur,₹0,-,Jacob,rejected,24-Feb-2026,₹0,,Feb-2026,-,BTL,24-Feb-2026,-
+#req-9439,VIPL-ADM/2025-26/PO-1019,12-Mar-2026,Booklet Printing | Erode | Feb 2026 |,Art Inn Design Solution,VLC048|VLC - Erode,"₹25,700",-,Rishenath,PO Countersigned,24-Feb-2026,"₹25,700",,Feb-2026,Mar-2026,OTHER,24-Feb-2026,46093
+#req-9586,VIPL-ADM/2025-26/PO-1020,12-Mar-2026,Booklet Printing | Salem | Feb 2026 |,Art Inn Design Solution,VLC047|VLC - Salem,"₹25,700",-,Rishenath,Scrutiny Successful,24-Feb-2026,"₹25,700",,Feb-2026,Mar-2026,OTHER,24-Feb-2026,46093
+#req-7645,VIPL-ADM/2025-26/PO-1021,12-Mar-2026,Booklet Printing | Madurai | Feb 2026 |,Art Inn Design Solution,VLC005|VLC - Chinna Chokkikulam,"₹51,400",-,Rishenath,Scrutiny Successful,24-Feb-2026,"₹51,400",,Feb-2026,Mar-2026,OTHER,24-Feb-2026,46093
+#req-8401,-,-,PROMOTER ACTIVITY- ANNA NAGAR,-,VLC001|VLC - Anna Nagar,₹0,-,Jacob,rejected,23-Feb-2026,₹0,,Feb-2026,-,OTHER,23-Feb-2026,-
+#req-2982,-,-,PROMOTER ACTIVITY,-,VLC043|VLC - Porur,₹0,-,Jacob,rejected,23-Feb-2026,₹0,,Feb-2026,-,OTHER,23-Feb-2026,-
+#req-3820,-,-, BTL Activity | Promoter | Vijayawada,-,VLC013|VLC - Benz Circle,₹0,-,Naveen,rejected,23-Feb-2026,₹0,,Feb-2026,-,BTL,23-Feb-2026,-
+#req-7774,-,-,MHT-CET crash course campaign leaflets for Nagpur VLC ,-,VLC071|VLC - Nagpur,"₹18,290",-,Ashish,approved,23-Feb-2026,"₹18,290",,Feb-2026,-,OTHER,23-Feb-2026,-
+#req-7101,-,-,Promoter activity/Board BTL/Kurnool,-,VLC060|VLC - Kurnool,"₹5,204",-,Murali,vendor_selection,23-Feb-2026,"₹5,204",,Feb-2026,-,BTL,23-Feb-2026,-
+#req-2955,-,-,Promoter Activity | 10th Board Activity BTL TS | Khammam  | 17-02-2026,-,VLC068|VLC - Khammam,₹600,-,Chiluka Vijaysagar,vendor_selection,23-Feb-2026,₹600,,Feb-2026,-,BTL,23-Feb-2026,-
+#req-8174,-,-,Promoter Activity | 10th Board Activity BTL TS | Warangal | 17-02-2026,-,VLC040|VLC - Warangal,"₹1,800",-,Chiluka Vijaysagar,vendor_selection,23-Feb-2026,"₹1,800",,Feb-2026,-,BTL,23-Feb-2026,-
+#req-4143,-,-,Promoter Activity | 10th Board Activity BTL TS | NIZAMPET  | 17-02-2026,-,VLC008|VLC - Nizampet,"₹2,400",-,Chiluka Vijaysagar,vendor_selection,23-Feb-2026,"₹2,400",,Feb-2026,-,BTL,23-Feb-2026,-
+#req-3298,-,-,Promoter Activity | 10th Board Activity BTL TS | DILSUKHNAGAR | 17-02-2026,-,VLC010|VLC - Dilsukhnagar,"₹4,800",-,Chiluka Vijaysagar,vendor_selection,23-Feb-2026,"₹4,800",,Feb-2026,-,BTL,23-Feb-2026,-
+#req-7009,-,-,Promoter Activity | 10th Board Activity BTL| Tambaram | 21/02.2026,-,VLC003|VLC - Tambaram,₹0,-,Deepak R,rejected,23-Feb-2026,₹0,,Feb-2026,-,BTL,23-Feb-2026,-
+#req-1373,-,-,Promoter Activity | 10th Board Activity BTL | Velachery | 21/02/2026,-,VLC002|VLC - Velachery,₹0,-,Deepak R,rejected,23-Feb-2026,₹0,,Feb-2026,-,BTL,23-Feb-2026,-
+#req-2846,-,-,Promoter Activity | 10th Board Activity BTL | Velachery | 21/02/2026,-,VLC002|VLC - Velachery,₹0,-,Mohammed Anas,rejected,23-Feb-2026,₹0,,Feb-2026,-,BTL,23-Feb-2026,-
+#req-4276,-,-, Promoter Activity | 10th Board Activity BTL| Tambaram | 21/02.2026,-,VLC003|VLC - Tambaram,₹0,-,Deepak R,rejected,23-Feb-2026,₹0,,Feb-2026,-,BTL,23-Feb-2026,-
+#req-1922,-,-, Promoter Activity | 10th Board Activity BTL | Velachery  | 21/02/2026,-,VLC002|VLC - Velachery,₹0,-,Deepak R,rejected,23-Feb-2026,₹0,,Feb-2026,-,BTL,23-Feb-2026,-
+#req-7060,-,-,Promoter Activity | Board BTL | VIZAG,-,VLC011|VLC - Dwarka Nagar,₹0,-,Raghu,rejected,23-Feb-2026,₹0,,Feb-2026,-,BTL,23-Feb-2026,-
+#req-7814,-,-,Promoter Activity | Board BTL | KADAPA,-,VLC062|VLC - Kadapa,₹0,-,Mahesh,rejected,22-Feb-2026,₹0,,Feb-2026,-,BTL,22-Feb-2026,-
+#req-4763,VIPL-ADM/2025-26/PO-992,27-Feb-2026,Look walkers | ATL | Pondicherry,Four Film Production,VLC059|VLC - Pondicherry,"₹35,400",-,Mohammed Anas,Scrutiny Successful,22-Feb-2026,"₹35,400",,Feb-2026,Feb-2026,ATL,22-Feb-2026,46080
+#req-8949,-,-,Promoter Activity | Board BTL | Nellore,-,VLC057|VLC - Nellore,₹0,-,Rajasekhar,rejected,22-Feb-2026,₹0,,Feb-2026,-,BTL,22-Feb-2026,-
+#req-7841,-,-,Promoter Activity | 10th CBSE EXAM BTL | Tirupati ,-,VLC042|VLC - Tirupati,₹0,-,Deepak,rejected,22-Feb-2026,₹0,,Feb-2026,-,BTL,22-Feb-2026,-
+#req-3836,-,-,promoter payment,-,VLC043|VLC - Porur,₹0,-,Jacob,rejected,22-Feb-2026,₹0,,Feb-2026,-,OTHER,22-Feb-2026,-
+#req-8856,-,-,promoter activity,-,VLC074|VLC - Ahilyanagar,₹0,-,Jyoti,rejected,21-Feb-2026,₹0,,Feb-2026,-,OTHER,21-Feb-2026,-
+#req-3385,-,-,BTL ACTIVITY- PROMOTER BTL - Swargate -PUNE,-,VLC015|VLC - Swargate,₹0,-,Mainsh,rejected,21-Feb-2026,₹0,,Feb-2026,-,BTL,21-Feb-2026,-
+#req-8109,-,-,BTL ACTIVITY- PROMOTER BTL - PCMC -PUNE,-,VLC014|VLC - Pimpri Chinchwad,₹0,-,Mainsh,rejected,21-Feb-2026,₹0,,Feb-2026,-,BTL,21-Feb-2026,-
+#req-1395,-,-,BTL ACTIVITY- PROMOTER BTL - Swargate -PUNE,-,-,₹0,-,Mainsh,rejected,21-Feb-2026,₹0,,Feb-2026,-,BTL,21-Feb-2026,-
+#req-4240,-,-,BTL ACTIVITY- PROMOTER BTL - Aundh -PUNE,-,VLC073|VLC - Aundh,₹0,-,Mainsh,rejected,21-Feb-2026,₹0,,Feb-2026,-,BTL,21-Feb-2026,-
+#req-6994,-,-,BTL activity for board exam on Feb 21st,-,VLC071|VLC - Nagpur,₹0,-,Ashish,rejected,21-Feb-2026,₹0,,Feb-2026,-,BTL,21-Feb-2026,-
+#req-3759,VIPL-ADM/2025-26/PO-1002,05-Mar-2026,JEE Amplification | Digital PR | Feb 2026,EXCELLENT GLOBAL ENDEAVORS LLP,Admin|Offline - Central,"₹28,320",-,Mohammed Anas,Scrutiny Successful,21-Feb-2026,"₹28,320",,Feb-2026,Mar-2026,OTHER,21-Feb-2026,46086
+#req-3508,-,-,Promoter Activity | Board BTL | Madurai - 20/02/2026 & 21/02/2026,-,VLC005|VLC - Chinna Chokkikulam,₹0,-,Rishenath,rejected,21-Feb-2026,₹0,,Feb-2026,-,BTL,21-Feb-2026,-
+#req-6504,-,-,promoter activity/board BTL/Ahilyanagar,-,VLC074|VLC - Ahilyanagar,₹0,-,Jyoti,rejected,20-Feb-2026,₹0,,Feb-2026,-,BTL,20-Feb-2026,-
+#req-7444,VIPL-ADM/2025-26/PO-1030,18-Mar-2026,Photography expenses for Career Guidance session for 10th Grade Students.,Hari Hara Events & Photography,VLC038|VLC - Madhapur,"₹16,000",-,Talla Ramesh,Scrutiny Successful,20-Feb-2026,"₹16,000",,Feb-2026,Mar-2026,OTHER,20-Feb-2026,46099
+#req-9548,VIPL-ADM/2025-26/PO-1046,24-Mar-2026,Sponsorship of a event Pride of Fatehegarh Sahib organized by Dainik Jagran news paper,Raashi Advertising ,VLC017|VLC - Chhoti Baradari,"₹17,700",-,Ravinder ,Scrutiny Successful,20-Feb-2026,"₹17,700",,Feb-2026,Mar-2026,OTHER,20-Feb-2026,46105
+#req-1825,-,-,PROMOTER ACTIVITY | BOARD BTL | KURNOOL,-,VLC060|VLC - Kurnool,₹0,-,Murali,rejected,20-Feb-2026,₹0,,Feb-2026,-,BTL,20-Feb-2026,-
+#req-6834,VIPL-ADM/2025-26/PO-1048,25-Mar-2026,Hoarding | Swaragtte | ATL | Feb 2026  ,YESCONDO MEDIA SOLUTION,VLC015|VLC - Swargate,"₹631,300",-,Aashid Parwez,Scrutiny Successful,20-Feb-2026,"₹631,300",,Feb-2026,Mar-2026,ATL,20-Feb-2026,46106
+#req-8551,VIPL-ADM/2025-26/PO-954,20-Feb-2026,Promoter Activity | Board BTL | Nellore ,SVSS Enterprises,VLC057|VLC - Nellore,"₹10,481",-,Rajasekhar,Scrutiny Successful,19-Feb-2026,"₹10,481",,Feb-2026,Feb-2026,BTL,19-Feb-2026,46073
+#req-6067,-,-,Promoter Activity| Board BTL | Kadapa,-,VLC057|VLC - Nellore,₹0,-,Rajasekhar,rejected,19-Feb-2026,₹0,,Feb-2026,-,BTL,19-Feb-2026,-
+#req-2347,-,-,Seminar Elements Regarding_07/02/2026 Kiran Sir Event,-,VLC038|VLC - Madhapur,"₹37,950",-,Talla Ramesh,approved,19-Feb-2026,"₹37,950",,Feb-2026,-,OTHER,19-Feb-2026,-
+#req-3250,-,-,Happay Card Recharge - Video graphy for JEE topper podcast,-,VLC005|VLC - Chinna Chokkikulam,₹0,-,Rishenath,rejected,19-Feb-2026,₹0,,Feb-2026,-,OTHER,19-Feb-2026,-
+#req-4515,-,-,Career Guidance session for 10th Grade Students photography expenses,-,VLC038|VLC - Madhapur,₹0,-,Talla Ramesh,rejected,19-Feb-2026,₹0,,Feb-2026,-,OTHER,19-Feb-2026,-
+#req-8786,-,-,BTL promoters Board activity for Nagpur VLC- Feb 17th,-,VLC071|VLC - Nagpur,"₹18,000",-,Ashish,approved,19-Feb-2026,"₹18,000",,Feb-2026,-,BTL,19-Feb-2026,-
+#req-6388,-,-,No Parking Board | Jalgaon | ATL | Feb 2026,-,VLC075|VLC - Jalgaon,₹0,-,Aashid Parwez,rejected,19-Feb-2026,₹0,,Feb-2026,-,ATL,19-Feb-2026,-
+#req-3573,-,-,No Parking Board | Ahilya Nagar | ATL | Feb 2026,-,VLC074|VLC - Ahilyanagar,₹0,-,Aashid Parwez,rejected,19-Feb-2026,₹0,,Feb-2026,-,ATL,19-Feb-2026,-
+#req-4185,-,-,No Parking Board | Nagpur | ATL | Feb 2026,-,VLC071|VLC - Nagpur,₹0,-,Aashid Parwez,rejected,19-Feb-2026,₹0,,Feb-2026,-,ATL,19-Feb-2026,-
+#req-3516,VIPL-ADM/2025-26/PO-1049,25-Mar-2026,Booklet Printing | Vijaywada| Board BTL | Feb 2026 |,SVSS Enterprises,VLC041|VLC - Vijayawada Residential,"₹173,460",-,Aashid Parwez,Scrutiny Successful,18-Feb-2026,"₹173,460",,Feb-2026,Mar-2026,BTL,18-Feb-2026,46106
+#req-3398,VIPL-ADM/2025-26/PO-1050,25-Mar-2026,Booklet Printing | kadappa | Board BTL | Feb 2026 |,SVSS Enterprises,VLC062|VLC - Kadapa,"₹173,460",-,Aashid Parwez,Scrutiny Successful,18-Feb-2026,"₹173,460",,Feb-2026,Mar-2026,BTL,18-Feb-2026,46106
+#req-8158,-,-,BTL ACTIVITY- PROMOTER BTL - Swargate -PUNE,-,VLC015|VLC - Swargate,"₹12,000",-,Mainsh,approved,18-Feb-2026,"₹12,000",,Feb-2026,-,BTL,18-Feb-2026,-
+#req-4380,-,-,BTL ACTIVITY- PROMOTER BTL - Aundh -PUNE,-,VLC073|VLC - Aundh,"₹10,999",-,Mainsh,approved,18-Feb-2026,"₹10,999",,Feb-2026,-,BTL,18-Feb-2026,-
+#req-29,-,-,BTL marketing banner 3*6 -Vijayawada BTL CBSE board,-,VLC013|VLC - Benz Circle,"₹2,000",-,Naveen,approved,18-Feb-2026,"₹2,000",,Feb-2026,-,BTL,18-Feb-2026,-
+#req-1144,VIPL-ADM/2025-26/PO-955,20-Feb-2026,Promoter Activity | Board BTL | VIZAG,SVSS Enterprises,VLC011|VLC - Dwarka Nagar,"₹32,178",-,Raghu,Scrutiny Successful,18-Feb-2026,"₹32,178",,Feb-2026,Feb-2026,BTL,18-Feb-2026,46073
+#req-9222,-,-,BTL ACTIVITY- PROMOTER BTL - Swargate -PUNE,-,VLC015|VLC - Swargate,₹0,-,Mainsh,rejected,17-Feb-2026,₹0,,Feb-2026,-,BTL,17-Feb-2026,-
+#req-9196,-,-,BTL ACTIVITY- PROMOTER BTL - AUNDH PUNE,-,VLC073|VLC - Aundh,₹0,-,Mainsh,rejected,17-Feb-2026,₹0,,Feb-2026,-,BTL,17-Feb-2026,-
+#req-7577,-,-,BTL promoters Board activity for Nagpur VLC,-,VLC071|VLC - Nagpur,₹0,-,Ashish,rejected,17-Feb-2026,₹0,,Feb-2026,-,BTL,17-Feb-2026,-
+#req-9099,-,-,PROMOTER ACTIVITY/BOARD BTL/KURNOOL,-,VLC060|VLC - Kurnool,₹0,-,Murali,rejected,17-Feb-2026,₹0,,Feb-2026,-,BTL,17-Feb-2026,-
+#req-2561,VIPL-ADM/2025-26/PO-960,21-Feb-2026,CBSE BTL Promotor Remuneration ,SVSS Enterprises,VLC013|VLC - Benz Circle,"₹9,534",-,Naveen,po_raised,17-Feb-2026,"₹9,534",,Feb-2026,Feb-2026,BTL,17-Feb-2026,46074
+#req-5059,VIPL-ADM/2025-26/PO-956,20-Feb-2026,CBSE BOARD BTL | 17/02/2026,SVSS Enterprises,VLC042|VLC - Tirupati,"₹8,343",-,Deepak,Scrutiny Successful,17-Feb-2026,"₹8,343",,Feb-2026,Feb-2026,BTL,17-Feb-2026,46073
+#req-5894,-,-,BTL marketing banner 3*6 -Vijayawada BTL CBSE board,-,VLC013|VLC - Benz Circle,₹0,-,Naveen,rejected,17-Feb-2026,₹0,,Feb-2026,-,BTL,17-Feb-2026,-
+#req-9480,-,-,Mobile Van | Madhapur | ATL | Feb 2026,-,VLC038|VLC - Madhapur,"₹100,300",-,Aashid Parwez,approved,17-Feb-2026,"₹100,300",,Feb-2026,-,ATL,17-Feb-2026,-
+#req-5667,VIPL-ADM/2025-26/PO-1051,26-Mar-2026,Umbrella Procurement | ATL | Pondicherry,SJS Adds,VLC059|VLC - Pondicherry,"₹52,805",-,Mohammed Anas,Scrutiny Successful,17-Feb-2026,"₹52,805",,Feb-2026,Mar-2026,ATL,17-Feb-2026,46107
+#req-4407,VIPL-ADM/2025-26/PO-1052,26-Mar-2026,Umbrella Procurement | ATL | Tirunelveli,SJS Adds,VLC051|VLC - Tirunelveli,"₹52,805",-,Mohammed Anas,Scrutiny Successful,17-Feb-2026,"₹52,805",,Feb-2026,Mar-2026,ATL,17-Feb-2026,46107
+#req-3649,VIPL-ADM/2025-26/PO-1053,26-Mar-2026,Umbrella Procurement | ATL | Salem,SJS Adds,VLC047|VLC - Salem,"₹42,421",-,Mohammed Anas,Scrutiny Successful,17-Feb-2026,"₹42,421",,Feb-2026,Mar-2026,ATL,17-Feb-2026,46107
+#req-3468,VIPL-ADM/2025-26/PO-916,16-Feb-2026,Mobile Van | Jalgaon | ATL | Feb 2026,SUVIJAY.CAN,VLC075|VLC - Jalgaon,"₹140,420",-,Aashid Parwez,Scrutiny Successful,12-Feb-2026,"₹140,420",,Feb-2026,Feb-2026,ATL,12-Feb-2026,46069
+#req-4350,-,-,JEE amplification | Video shoot | Vizag | Happay Card,-,Admin|Offline - Central,"₹5,000",-,Mohammed Anas,approved,12-Feb-2026,"₹5,000",,Feb-2026,-,OTHER,12-Feb-2026,-
+#req-5326,-,-,JEE Video shoot | Vizag | Happay Card,-,Admin|Offline - Central,₹0,-,Mohammed Anas,rejected,12-Feb-2026,₹0,,Feb-2026,-,OTHER,12-Feb-2026,-
+#req-2061,-,-,Feeder Activity Warangal | 2026|,-,VLC040|VLC - Warangal,₹0,-,Aashid Parwez,rejected,12-Feb-2026,₹0,,Feb-2026,-,OTHER,12-Feb-2026,-
+#req-2648,-,-,Feeder Activity for Adilabad |2026|,-,VLC039|VLC - Adilabad,₹0,-,Aashid Parwez,rejected,12-Feb-2026,₹0,,Feb-2026,-,OTHER,12-Feb-2026,-
+#req-2844,-,-,Feeder Activity for Himayatnagar|2026|,-,VLC067|VLC - Himayatnagar,₹0,-,Aashid Parwez,rejected,12-Feb-2026,₹0,,Feb-2026,-,OTHER,12-Feb-2026,-
+#req-1564,-,-,Feeder Activity for Khammam|2026|,-,VLC068|VLC - Khammam,₹0,-,Aashid Parwez,rejected,12-Feb-2026,₹0,,Feb-2026,-,OTHER,12-Feb-2026,-
+#req-6698,-,-,Feeder Activity for Kukatpally|2026|,-,VLC065|VLC - Kukatpally,₹0,-,Aashid Parwez,rejected,12-Feb-2026,₹0,,Feb-2026,-,OTHER,12-Feb-2026,-
+#req-3344,VIPL-ADM/2025-26/PO-898,14-Feb-2026,Booklet Printing | PCMC |Board BTL |Feb 2026,SUVIJAY.CAN,VLC014|VLC - Pimpri Chinchwad,"₹861,402",-,Aashid Parwez,Scrutiny Successful,11-Feb-2026,"₹861,402",,Feb-2026,Feb-2026,BTL,11-Feb-2026,46067
+#req-7944,-,-,Booklet Printing | PCMC |Board BTL |Feb 2026 ,-,VLC014|VLC - Pimpri Chinchwad,₹0,-,Aashid Parwez,rejected,11-Feb-2026,₹0,,Feb-2026,-,BTL,11-Feb-2026,-
+#req-1659,-,-,Mobile Van | Ahilyanagar | ATL | Feb 2026,-,VLC074|VLC - Ahilyanagar,₹0,-,Aashid Parwez,rejected,11-Feb-2026,₹0,,Feb-2026,-,ATL,11-Feb-2026,-
+#req-3675,-,-,Mobile Van | Nagpur | ATL | Feb 2026,-,VLC071|VLC - Nagpur,₹0,-,Aashid Parwez,rejected,11-Feb-2026,₹0,,Feb-2026,-,ATL,11-Feb-2026,-
+#req-2820,-,-,Mobile Van | Jalgaon | ATL | Feb 2026,-,VLC075|VLC - Jalgaon,₹0,-,Aashid Parwez,rejected,11-Feb-2026,₹0,,Feb-2026,-,ATL,11-Feb-2026,-
+#req-176,-,-,No Parking Board | Khammam | ATL | Feb 2026,-,VLC068|VLC - Khammam,₹0,-,Aashid Parwez,rejected,11-Feb-2026,₹0,,Feb-2026,-,ATL,11-Feb-2026,-
+#req-1312,-,-,Snacks expenses_Motivation & Career guidance seminar_Kiran Sir Event_07/02/2026,-,VLC038|VLC - Madhapur,"₹50,000",-,Talla Ramesh,approved,11-Feb-2026,"₹50,000",,Feb-2026,-,OTHER,11-Feb-2026,-
+#req-7254,-,-,Vedantu-Branded Giveaways for Principals at  Event | Coimbatore,-,VLC006|VLC - RS Puram,₹0,-,Mohammed Anas,rejected,03-Feb-2026,₹0,,Feb-2026,-,OTHER,3-Feb-2026,-
+#req-7303,VIPL-ADM/2025-26/PO-838,05-Feb-2026,Leaflets required for Nagpur VLC,Shree Print Solutions,VLC071|VLC - Nagpur,"₹29,500",-,Ashish,Scrutiny Successful,03-Feb-2026,"₹29,500",,Feb-2026,Feb-2026,OTHER,3-Feb-2026,46058
+#req-3643,-,-,Leaflets required for Nagpur VLC,-,VLC071|VLC - Nagpur,₹0,-,Ashish,rejected,03-Feb-2026,₹0,,Feb-2026,-,OTHER,3-Feb-2026,-
+#req-4020,VIPL-ADM/2025-26/PO-961,21-Feb-2026,Booklet Printing |Aundh |Praveen sir Event |2026,SUVIJAY.CAN,VLC073|VLC - Aundh,"₹15,694",-,Aashid Parwez,po_raised,03-Feb-2026,"₹15,694",,Feb-2026,Feb-2026,OTHER,3-Feb-2026,46074
+#req-5989,-,-,Leaflets for Nagpur VLC,-,VLC071|VLC - Nagpur,₹0,-,Ashish,rejected,03-Feb-2026,₹0,,Feb-2026,-,OTHER,3-Feb-2026,-
+#req-8767,-,-,Banners and flyer printing Kadapa ,-,VLC062|VLC - Kadapa,₹0,-,Deepak,rejected,02-Feb-2026,₹0,,Feb-2026,-,OTHER,2-Feb-2026,-
+#req-4354,-,-,Printing flyers and banner for JEE BTL in Nellore ,-,VLC057|VLC - Nellore,₹0,-,Deepak,rejected,02-Feb-2026,₹0,,Feb-2026,-,BTL,2-Feb-2026,-
+#req-3903,-,-,Banner and flyers printing,-,VLC042|VLC - Tirupati,₹0,-,Deepak,rejected,02-Feb-2026,₹0,,Feb-2026,-,OTHER,2-Feb-2026,-
+#req-966,-,-,Deployment of Temporary Branding setup |Aundh|1st feb |2026,-,VLC073|VLC - Aundh,₹0,-,Aashid Parwez,rejected,02-Feb-2026,₹0,,Feb-2026,-,OTHER,2-Feb-2026,-
+#req-8590,-,-,Booklet|Trarnsportation|Aundh|2026|,-,VLC073|VLC - Aundh,₹0,-,Aashid Parwez,rejected,02-Feb-2026,₹0,,Feb-2026,-,OTHER,2-Feb-2026,-
+#req-7847,-,-,Booklet|Trarnsportation|Nagpur|2026|,-,VLC071|VLC - Nagpur,₹0,-,Aashid Parwez,rejected,02-Feb-2026,₹0,,Feb-2026,-,OTHER,2-Feb-2026,-
+#req-6725,-,-,Booklet|Trarnsportation|Kadappa|2026|,-,VLC062|VLC - Kadapa,₹0,-,Aashid Parwez,rejected,02-Feb-2026,₹0,,Feb-2026,-,OTHER,2-Feb-2026,-
+#req-2021,-,-,Booklet|Trarnsportation|Salem|2026|,-,VLC047|VLC - Salem,₹0,-,Aashid Parwez,rejected,02-Feb-2026,₹0,,Feb-2026,-,OTHER,2-Feb-2026,-
+#req-2979,-,-,Booklet|Trarnsportation|Khammam|2026|,-,VLC068|VLC - Khammam,₹0,-,Aashid Parwez,rejected,02-Feb-2026,₹0,,Feb-2026,-,OTHER,2-Feb-2026,-
+#req-7134,-,-,Booklet|Trarnsportation|Kurnool|2026|,-,VLC060|VLC - Kurnool,₹0,-,Aashid Parwez,rejected,02-Feb-2026,₹0,,Feb-2026,-,OTHER,2-Feb-2026,-
+#req-1039,VIPL-ADM/2025-26/PO-831,05-Feb-2026,Procurement of Referral Voucher & A3 Poster |Nagpur|,MAA ENTERPRISES,VLC071|VLC - Nagpur,"₹8,335",-,Aashid Parwez,Scrutiny Successful,23-Jan-2026,"₹8,335",,Jan-2026,Feb-2026,OTHER,23-Jan-2026,46058
+#req-8506,VIPL-ADM/2025-26/PO-832,05-Feb-2026,Procurement of Referral Voucher & A3 Poster |Swargatte|,MAA ENTERPRISES,VLC015|VLC - Swargate,"₹3,932",-,Aashid Parwez,Scrutiny Successful,23-Jan-2026,"₹3,932",,Jan-2026,Feb-2026,OTHER,23-Jan-2026,46058
+#req-188,VIPL-ADM/2025-26/PO-833,05-Feb-2026,Procurement of Referral Voucher & A3 Poster |PCMC|,MAA ENTERPRISES,VLC014|VLC - Pimpri Chinchwad,"₹13,011",-,Aashid Parwez,Scrutiny Successful,23-Jan-2026,"₹13,011",,Jan-2026,Feb-2026,OTHER,23-Jan-2026,46058
+#req-8300,VIPL-ADM/2025-26/PO-860,07-Feb-2026,Deployment of Counselling Brochure |Lucknow|2026,MAA ENTERPRISES,VLC063|Franchise - Lucknow,"₹30,089",-,Aashid Parwez,Scrutiny Successful,23-Jan-2026,"₹30,089",,Jan-2026,Feb-2026,OTHER,23-Jan-2026,46060
+#req-4191,-,-,Deployment of Counselling Brochure |Lucknow|2026,-,VLC063|Franchise - Lucknow,₹0,-,Aashid Parwez,rejected,23-Jan-2026,₹0,,Jan-2026,-,OTHER,23-Jan-2026,-
+#req-721,-,-,Procurement of Referral Voucher & A3 Poster |khammam|,-,VLC068|VLC - Khammam,₹0,-,Aashid Parwez,rejected,23-Jan-2026,₹0,,Jan-2026,-,OTHER,23-Jan-2026,-
+#req-4672,-,-,Procurement of Referral Voucher & A3 Poster |Himayatnagar|,-,VLC067|VLC - Himayatnagar,₹0,-,Aashid Parwez,rejected,23-Jan-2026,₹0,,Jan-2026,-,OTHER,23-Jan-2026,-
+#req-4461,-,-,Procurement of Referral Voucher & A3 Poster |karimnagar|,-,VLC058|VLC - Karim Nagar,₹0,-,Aashid Parwez,rejected,23-Jan-2026,₹0,,Jan-2026,-,OTHER,23-Jan-2026,-
+#req-1550,-,-,Procurement of Referral Voucher & A3 Poster |Dilsukhnagar|,-,VLC010|VLC - Dilsukhnagar,₹0,-,Aashid Parwez,rejected,23-Jan-2026,₹0,,Jan-2026,-,OTHER,23-Jan-2026,-
+#req-19,-,-,Procurement of Referral Voucher & A3 Poster |kukatpally|,-,VLC065|VLC - Kukatpally,₹0,-,Aashid Parwez,rejected,23-Jan-2026,₹0,,Jan-2026,-,OTHER,23-Jan-2026,-
+#req-6680,-,-,Procurement of Referral Voucher & A3 Poster |Warangal|,-,VLC040|VLC - Warangal,₹0,-,Aashid Parwez,rejected,23-Jan-2026,₹0,,Jan-2026,-,OTHER,23-Jan-2026,-
+#req-2659,-,-,Procurement of Referral Voucher & A3 Poster |Adilabad|,-,VLC039|VLC - Adilabad,₹0,-,Aashid Parwez,rejected,23-Jan-2026,₹0,,Jan-2026,-,OTHER,23-Jan-2026,-
+#req-4171,-,-,Procurement of Referral Voucher & A3 Poster |Madhapur|,-,VLC038|VLC - Madhapur,₹0,-,Aashid Parwez,rejected,23-Jan-2026,₹0,,Jan-2026,-,OTHER,23-Jan-2026,-
+#req-2298,VIPL-ADM/2025-26/PO-823,04-Feb-2026,Procurement Temporary Branding Setup |Karnool New Center Expansion|,Krushi Advertising,VLC060|VLC - Kurnool,"₹9,949",-,Aashid Parwez,Scrutiny Successful,23-Jan-2026,"₹9,949",,Jan-2026,Feb-2026,OTHER,23-Jan-2026,46057
+#req-2326,-,-,Canopy Procurement |Vizag |JEE BTL Promotion |,-,VLC011|VLC - Dwarka Nagar,₹0,-,Aashid Parwez,rejected,22-Jan-2026,₹0,,Jan-2026,-,BTL,22-Jan-2026,-
+#req-4347,-,-,Canopy Procurement |Vijayawada |JEE BTL Promotion |,-,VLC041|VLC - Vijayawada Residential,₹0,-,Aashid Parwez,rejected,22-Jan-2026,₹0,,Jan-2026,-,BTL,22-Jan-2026,-
+#req-7360,-,-,Canopy Procurement |Tirupati |JEE BTL Promotion |,-,VLC042|VLC - Tirupati,₹0,-,Aashid Parwez,rejected,22-Jan-2026,₹0,,Jan-2026,-,BTL,22-Jan-2026,-
+#req-3833,-,-,Canopy Procurement | Dilsukhnagar  |JEE BTL Promotion |,-,VLC010|VLC - Dilsukhnagar,₹0,-,Aashid Parwez,rejected,22-Jan-2026,₹0,,Jan-2026,-,BTL,22-Jan-2026,-
+#req-6019,-,-,Canopy Procurement | Adilabad |JEE BTL Promotion |,-,VLC039|VLC - Adilabad,₹0,-,Aashid Parwez,rejected,22-Jan-2026,₹0,,Jan-2026,-,BTL,22-Jan-2026,-
+#req-8181,-,-,Canopy Procurement | Kukattpally  |JEE BTL Promotion |,-,VLC065|VLC - Kukatpally,₹0,-,Aashid Parwez,rejected,22-Jan-2026,₹0,,Jan-2026,-,BTL,22-Jan-2026,-
+#req-5792,-,-,Canopy Procurement | WarangalJEE BTL Promotion |,-,VLC040|VLC - Warangal,₹0,-,Aashid Parwez,rejected,22-Jan-2026,₹0,,Jan-2026,-,BTL,22-Jan-2026,-
+#req-7201,VIPL-ADM/2025-26/PO-759,23-Jan-2026,JEE Leaflet | Vijayawada,BHANU ADS,VLC013|VLC - Benz Circle,"₹29,160",-,Mohammed Anas,PO Countersigned,22-Jan-2026,"₹29,160",,Jan-2026,Jan-2026,OTHER,22-Jan-2026,46045
+#req-7565,-,-,JEE Leaflet | Vijayawada ,-,VLC013|VLC - Benz Circle,₹0,-,Mohammed Anas,rejected,20-Jan-2026,₹0,,Jan-2026,-,OTHER,20-Jan-2026,-
+#req-3634,VIPL-ADM/2025-26/PO-829,05-Feb-2026,Procurement of Referral Voucher & A3 Poster |HimayatNagar ,Krushi Advertising,VLC067|VLC - Himayatnagar,"₹13,865",-,Aashid Parwez,Scrutiny Successful,20-Jan-2026,"₹13,865",,Jan-2026,Feb-2026,OTHER,20-Jan-2026,46058
+#req-1826,VIPL-ADM/26-27/PO-016,28-Jan-2026,Title - JEE BTL Activity | Promoter | Happay card | Nellore,Happay Card,VLC057|VLC - Nellore,"₹16,800",-,Rajasekhar,po_raised,20-Jan-2026,"₹16,800",,Jan-2026,Jan-2026,BTL,20-Jan-2026,46050
+#req-8576,-,-,Procurement of Referral Voucher & A3 Poster |Khammam|,-,VLC068|VLC - Khammam,₹0,-,Aashid Parwez,rejected,20-Jan-2026,₹0,,Jan-2026,-,OTHER,20-Jan-2026,-
+#req-1843,VIPL-ADM/2025-26/PO-824,04-Feb-2026,Procurement of Referral Voucher & A3 Poster |Dilsukhnagar|,Krushi Advertising,VLC010|VLC - Dilsukhnagar,"₹9,479",-,Aashid Parwez,Scrutiny Successful,20-Jan-2026,"₹9,479",,Jan-2026,Feb-2026,OTHER,20-Jan-2026,46057
+#req-6282,VIPL-ADM/2025-26/PO-825,04-Feb-2026,Procurement of Referral Voucher & A3 Poster |Kukatpally|,Krushi Advertising,VLC065|VLC - Kukatpally,"₹9,025",-,Aashid Parwez,Scrutiny Successful,20-Jan-2026,"₹9,025",,Jan-2026,Feb-2026,OTHER,20-Jan-2026,46057
+#req-2863,-,-,JEE BTL Activity | Promoter | Happay card | Nellore,-,VLC057|VLC - Nellore,₹0,-,Rajasekhar,rejected,20-Jan-2026,₹0,,Jan-2026,-,BTL,20-Jan-2026,-
+#req-4068,VIPL-ADM/2025-26/PO-826,06-Feb-2026,Procurement of Referral Voucher & A3 Poster |ADILABAD|,Krushi Advertising,VLC039|VLC - Adilabad,"₹4,498",-,Aashid Parwez,Scrutiny Successful,20-Jan-2026,"₹4,498",,Jan-2026,Feb-2026,OTHER,20-Jan-2026,46059
+#req-6137,VIPL-ADM/2025-26/PO-827,05-Feb-2026,Procurement of Referral Voucher & A3 Poster |Warangal|,Krushi Advertising,VLC040|VLC - Warangal,"₹5,287",-,Aashid Parwez,Scrutiny Successful,20-Jan-2026,"₹5,287",,Jan-2026,Feb-2026,OTHER,20-Jan-2026,46058
+#req-5517,VIPL-ADM/2025-26/PO-828,05-Feb-2026,Procurement of Referral Voucher & A3 Poster |Madhapur|,Krushi Advertising,VLC038|VLC - Madhapur,"₹11,087",-,Aashid Parwez,Scrutiny Successful,20-Jan-2026,"₹11,087",,Jan-2026,Feb-2026,OTHER,20-Jan-2026,46058
+#req-265,-,-,Procurement of Referral Voucher & A3 Poster |Karimnagar|,-,VLC058|VLC - Karim Nagar,₹0,-,Aashid Parwez,rejected,20-Jan-2026,₹0,,Jan-2026,-,OTHER,20-Jan-2026,-
+#req-6081,-,-,Procurement of Referral Voucher & A3 Poster |Dilsukhnagar|,-,VLC010|VLC - Dilsukhnagar,₹0,-,Aashid Parwez,rejected,20-Jan-2026,₹0,,Jan-2026,-,OTHER,20-Jan-2026,-
+#req-1130,-,-,Procurement of Referral Voucher & A3 Poster |Kukatpally|,-,VLC065|VLC - Kukatpally,₹0,-,Aashid Parwez,rejected,20-Jan-2026,₹0,,Jan-2026,-,OTHER,20-Jan-2026,-
+#req-3109,-,-,Procurement of Referral Voucher & A3 Poster |ADILABAD|,-,VLC039|VLC - Adilabad,₹0,-,Aashid Parwez,rejected,20-Jan-2026,₹0,,Jan-2026,-,OTHER,20-Jan-2026,-
+#req-8216,-,-,Procurement of Referral Voucher & A3 Poster |Warangal|,-,VLC040|VLC - Warangal,₹0,-,Aashid Parwez,rejected,20-Jan-2026,₹0,,Jan-2026,-,OTHER,20-Jan-2026,-
+#req-6420,VIPL-HAP/26-27/PO-017,28-Jan-2026,EE BTL Activity | Promoter | Happay card | Kadapa,Happay Card,VLC062|VLC - Kadapa,"₹22,400",-,Mahesh,po_raised,20-Jan-2026,"₹22,400",,Jan-2026,Jan-2026,BTL,20-Jan-2026,46050
+#req-2504,-,-,Procurement of Referral Voucher & A3 Poster |Madhapur|,-,VLC038|VLC - Madhapur,₹0,-,Aashid Parwez,rejected,20-Jan-2026,₹0,,Jan-2026,-,OTHER,20-Jan-2026,-
+#req-2126,VIPL-HAP/26-27/PO-018,28-Jan-2026,JEE BTL Activity | Promoter | Happay card | Tirupati,Happay Card,VLC042|VLC - Tirupati,"₹16,000",-,Deepak,po_raised,20-Jan-2026,"₹16,000",,Jan-2026,Jan-2026,BTL,20-Jan-2026,46050
+#req-4617,-,-,JEE BTL Activity | Promoter | Happay card | Tirupati,-,VLC042|VLC - Tirupati,₹0,-,Deepak,rejected,20-Jan-2026,₹0,,Jan-2026,-,BTL,20-Jan-2026,-
+#req-5433,VIPL-HAP/26-27/PO-020,28-Jan-2026,EE BTL Activity | Promoter | Happay card | Vijayawada,Happay Card,VLC013|VLC - Benz Circle,"₹32,000",-,Naveen,po_raised,20-Jan-2026,"₹32,000",,Jan-2026,Jan-2026,BTL,20-Jan-2026,46050
+#req-7794,-,-,Procurement of Referral Voucher & A3 Poster |Madhapur|,-,VLC038|VLC - Madhapur,₹0,-,Aashid Parwez,rejected,20-Jan-2026,₹0,,Jan-2026,-,OTHER,20-Jan-2026,-
+#req-5727,VIPL-HAP/26-27/PO-019,28-Jan-2026,JEE BTL Activity | Promoter | Happay card | Vizag,Happay Card,VLC011|VLC - Dwarka Nagar,"₹24,000",-,Raghu,po_raised,20-Jan-2026,"₹24,000",,Jan-2026,Jan-2026,BTL,20-Jan-2026,46050
+#req-7276,VIPL-ADM/2025-26/PO-757,23-Jan-2026,Procurement Temporary Branding Setup |Ambattur| New Center Expansion|,New Thiripuram Printers,VLC054|VLC - Ambattur,"₹19,968",-,Aashid Parwez,Scrutiny Successful,19-Jan-2026,"₹19,968",,Jan-2026,Jan-2026,OTHER,19-Jan-2026,46045
+#req-9446,-,-,Printing of Brochure |Mogappair | New Center Expansion |,-,VLC053|VLC - Mogappair,"₹41,891",-,Aashid Parwez,vendor_selection,19-Jan-2026,"₹41,891",,Jan-2026,-,OTHER,19-Jan-2026,-
+#req-9558,VIPL-ADM/2025-26/PO-859,07-Feb-2026,Printing of Brochure |Khammam| New Center Expansion |,New Thiripuram Printers,VLC068|VLC - Khammam,"₹44,840",-,Aashid Parwez,Scrutiny Successful,19-Jan-2026,"₹44,840",,Jan-2026,Feb-2026,OTHER,19-Jan-2026,46060
+#req-5275,VIPL-ADM/2025-26/PO-834,05-Feb-2026,Procurement of Referral Voucher & A3 Poster |Patiala|,JADE DOMINION,VLC017|VLC - Chhoti Baradari,"₹20,136",-,Aashid Parwez,Scrutiny Successful,19-Jan-2026,"₹20,136",,Jan-2026,Feb-2026,OTHER,19-Jan-2026,46058
+#req-9205,-,-,Printing of Brochure |Khammam| New Center Expansion |,-,VLC068|VLC - Khammam,₹0,-,Aashid Parwez,rejected,17-Jan-2026,₹0,,Jan-2026,-,OTHER,17-Jan-2026,-
+#req-9410,-,-,Printing of Brochure |Mogappair | New Center Expansion |,-,VLC053|VLC - Mogappair,₹0,-,Aashid Parwez,rejected,17-Jan-2026,₹0,,Jan-2026,-,OTHER,17-Jan-2026,-
+#req-5458,-,-,Procurement of Brochures |Ambattur|New Center Exp|,-,VLC054|VLC - Ambattur,₹0,-,Aashid Parwez,rejected,17-Jan-2026,₹0,,Jan-2026,-,OTHER,17-Jan-2026,-
+#req-4687,-,-,Procurement of Test materials | Vaisat | Tirunelveli|,-,VLC051|VLC - Tirunelveli,₹0,-,Aashid Parwez,rejected,17-Jan-2026,₹0,,Jan-2026,-,OTHER,17-Jan-2026,-
+#req-2204,VIPL-ADM/2025-26/PO-854,07-Feb-2026,Procurement of leaflets & Umbrellas |Mogapair|New Center Exp,SJS Adds,VLC053|VLC - Mogappair,"₹128,619",-,Aashid Parwez,Scrutiny Successful,17-Jan-2026,"₹128,619",,Jan-2026,Feb-2026,OTHER,17-Jan-2026,46060
+#req-451,VIPL-ADM/2025-26/PO-855,07-Feb-2026,Procurement of leaflets & Umbrellas |Ambattur||New Center Exp,SJS Adds,VLC054|VLC - Ambattur,"₹128,619",-,Aashid Parwez,Scrutiny Successful,17-Jan-2026,"₹128,619",,Jan-2026,Feb-2026,OTHER,17-Jan-2026,46060
+#req-4927,VIPL-ADM/2025-26/PO-856,07-Feb-2026,Procurement of leaflets & Umbrellas |Erode |New Center Exp ,SJS Adds,VLC048|VLC - Erode,"₹128,915",-,Aashid Parwez,Scrutiny Successful,17-Jan-2026,"₹128,915",,Jan-2026,Feb-2026,OTHER,17-Jan-2026,46060
+#req-1653,-,-,Procurement of Test materials | Vaisat | Tirunelveli|,-,VLC051|VLC - Tirunelveli,₹0,-,Mohammed Anas,rejected,17-Jan-2026,₹0,,Jan-2026,-,OTHER,17-Jan-2026,-
+#req-5608,-,-,MVSAT Rewards procurement | Jan 2026,-,Admin|Offline - Central,"₹40,089",-,Mohammed Anas,approved,16-Jan-2026,"₹40,089",,Jan-2026,-,OTHER,16-Jan-2026,-
+#req-6382,-,-,VAISAT || Evaluators Payout - 10th & 11th Jan| ROTN | Happay card,-,VLC070|VLC - Chennai RoTN,"₹10,800",-,Syed Ahamed,approved,16-Jan-2026,"₹10,800",,Jan-2026,-,OTHER,16-Jan-2026,-
+#req-4582,-,-, Vaisat - EVALUATORS PAYMENT | Chennai | Happay card,-,VLC070|VLC - Chennai RoTN,"₹13,348",-,Fathima,approved,16-Jan-2026,"₹13,348",,Jan-2026,-,OTHER,16-Jan-2026,-
+#req-8384,VIPL-ADM/2025-26/PO-756,23-Jan-2026,Procurement of  Banners for Pondicherry |New Center Exp |,SJS Adds,VLC059|VLC - Pondicherry,"₹3,650",-,Aashid Parwez,Scrutiny Successful,14-Jan-2026,"₹3,650",,Jan-2026,Jan-2026,OTHER,14-Jan-2026,46045
+#req-4465,-,-,Printing of Brochure |Tirupur| New Center Expansion |,-,VLC049|VLC - Tirupur,₹0,-,Aashid Parwez,rejected,14-Jan-2026,₹0,,Jan-2026,-,OTHER,14-Jan-2026,-
+#req-3958,VIPL-ADM/2025-26/PO-755,23-Jan-2026,Procurement Temporary Branding Setup |Mogapair| New Center Expansion|,SJS Adds,VLC053|VLC - Mogappair,"₹9,746",-,Aashid Parwez,Scrutiny Successful,14-Jan-2026,"₹9,746",,Jan-2026,Jan-2026,OTHER,14-Jan-2026,46045
+#req-7393,-,-,Procurement Temporary Branding Setup |Pondichery| New Center Expansion|,-,VLC059|VLC - Pondicherry,₹0,-,Aashid Parwez,rejected,13-Jan-2026,₹0,,Jan-2026,-,OTHER,13-Jan-2026,-
+#req-8669,-,-,Procurement of Test materials | Vaisat | Pondicherry|,-,VLC059|VLC - Pondicherry,₹0,-,Aashid Parwez,rejected,13-Jan-2026,₹0,,Jan-2026,-,OTHER,13-Jan-2026,-
+#req-3897,-,-,Procurement of Test materials | Vaisat | Tirunelveli|,-,VLC051|VLC - Tirunelveli,₹0,-,Aashid Parwez,rejected,13-Jan-2026,₹0,,Jan-2026,-,OTHER,13-Jan-2026,-
+#req-9260,-,-,Procurement of Test materials | Vaisat | Erode,-,VLC048|VLC - Erode,₹0,-,Aashid Parwez,rejected,13-Jan-2026,₹0,,Jan-2026,-,OTHER,13-Jan-2026,-
+#req-3678,-,-,Procurement of Test materials | Vaisat | Trichy|,-,VLC007|VLC - Thillai Nagar,₹0,-,Aashid Parwez,rejected,13-Jan-2026,₹0,,Jan-2026,-,OTHER,13-Jan-2026,-
+#req-3780,-,-,Procurement of Test materials | Vaisat | Salem,-,VLC047|VLC - Salem,₹0,-,Aashid Parwez,rejected,13-Jan-2026,₹0,,Jan-2026,-,OTHER,13-Jan-2026,-
+#req-3141,-,-,Procurement of Test materials | Vaisat | Coimbatore,-,VLC006|VLC - RS Puram,₹0,-,Aashid Parwez,rejected,13-Jan-2026,₹0,,Jan-2026,-,OTHER,13-Jan-2026,-
+#req-1223,-,-,Procurement of Test materials | Vaisat |Madurai|,-,VLC005|VLC - Chinna Chokkikulam,₹0,-,Aashid Parwez,rejected,13-Jan-2026,₹0,,Jan-2026,-,OTHER,13-Jan-2026,-
+#req-9299,-,-,Procurement of Test materials | Vaisat |Perambur,-,VLC036|VLC - Perambur,₹0,-,Aashid Parwez,rejected,13-Jan-2026,₹0,,Jan-2026,-,OTHER,13-Jan-2026,-
+#req-5173,-,-,Procurement of Test materials | Vaisat Porur,-,VLC043|VLC - Porur,₹0,-,Aashid Parwez,rejected,13-Jan-2026,₹0,,Jan-2026,-,OTHER,13-Jan-2026,-
+#req-3993,-,-,Procurement of Test materials | Vaisat |Avadi,-,VLC004|VLC - Avadi,₹0,-,Aashid Parwez,rejected,13-Jan-2026,₹0,,Jan-2026,-,OTHER,13-Jan-2026,-
+#req-8449,-,-,Procurement of Test materials | Vaisat | Tambaram,-,VLC003|VLC - Tambaram,₹0,-,Aashid Parwez,rejected,13-Jan-2026,₹0,,Jan-2026,-,OTHER,13-Jan-2026,-
+#req-5301,-,-,Procurement of Test materials | Vaisat | Velachery,-,VLC002|VLC - Velachery,₹0,-,Aashid Parwez,rejected,13-Jan-2026,₹0,,Jan-2026,-,OTHER,13-Jan-2026,-
+#req-9321,-,-,Procurement of Test materials | Vaisat | Annanagar,-,VLC001|VLC - Anna Nagar,₹0,-,Aashid Parwez,rejected,13-Jan-2026,₹0,,Jan-2026,-,OTHER,13-Jan-2026,-
+#req-1456,-,-,Procurement of Test materials | Vaisat | Swargate,-,VLC015|VLC - Swargate,₹0,-,Aashid Parwez,rejected,13-Jan-2026,₹0,,Jan-2026,-,OTHER,13-Jan-2026,-
+#req-3501,-,-,Crash Course and Early Bird offer leaflet,-,VLC063|Franchise - Lucknow,₹0,-,Shubham,rejected,13-Jan-2026,₹0,,Jan-2026,-,OTHER,13-Jan-2026,-
+#req-8191,-,-,Temporary telecaller hiring cost,-,VLC003|VLC - Tambaram,"₹1,000",-,Kalaimani,approved,10-Jan-2026,"₹1,000",,Jan-2026,-,OTHER,10-Jan-2026,-
+#req-437,-,-,VAISAT RSVP_Temporary telecaller cost,-,VLC003|VLC - Tambaram,₹0,-,Kalaimani,rejected,09-Jan-2026,₹0,,Jan-2026,-,OTHER,9-Jan-2026,-
+#req-5153,VIPL-ADM/2025-26/PO-758,23-Jan-2026,MCQ Ghilli Event |Tambaram |,SJS Adds,VLC003|VLC - Tambaram,"₹24,827",-,Aashid Parwez,Scrutiny Successful,09-Jan-2026,"₹24,827",,Jan-2026,Jan-2026,OTHER,9-Jan-2026,46045
+#req-4239,-,-,VAISAT - EVALUATORS PAYMENT | ROTN | Happay card,-,VLC070|VLC - Chennai RoTN,"₹13,550",-,Mohammed Anas,approved,09-Jan-2026,"₹13,550",,Jan-2026,-,OTHER,9-Jan-2026,-
+#req-4639,VIPL-ADM/2025-26/PO-760,23-Jan-2026,MCQ Ghilli Event (Madurai-Dindigul) |New Center Expansion|,SJS Adds,VLC066|VLC - Dindigul,"₹19,253",-,Aashid Parwez,Scrutiny Successful,09-Jan-2026,"₹19,253",,Jan-2026,Jan-2026,OTHER,9-Jan-2026,46045
+#req-127,-,-,Vaisat - EVALUATORS PAYMENT | Chennai | Happay card,-,VLC070|VLC - Chennai RoTN,"₹15,550",-,Mohammed Anas,approved,09-Jan-2026,"₹15,550",,Jan-2026,-,OTHER,9-Jan-2026,-
+#req-3907,-,-,MCQ Ghilli Event |Tambaram |,-,VLC003|VLC - Tambaram,₹0,-,Aashid Parwez,rejected,09-Jan-2026,₹0,,Jan-2026,-,OTHER,9-Jan-2026,-
+#req-1432,-,-,MCQ Ghilli Event (Madurai-Dindigul) |New Center Expansion|,-,VLC066|VLC - Dindigul,₹0,-,Aashid Parwez,rejected,09-Jan-2026,₹0,,Jan-2026,-,OTHER,9-Jan-2026,-
+#req-2470,VIPL-ADM/2025-26/PO-748,15-Jan-2026,Pole Kiosks Hire Charges,GO OUTDOOR,VLC017|VLC - Chhoti Baradari,"₹371,700",-,Ravinder ,Scrutiny Successful,09-Jan-2026,"₹371,700",,Jan-2026,Jan-2026,ATL,9-Jan-2026,46037
+#req-6312,-,-,MCQ Ghilli Event |Tambaram |,-,VLC003|VLC - Tambaram,₹0,-,Aashid Parwez,rejected,08-Jan-2026,₹0,,Jan-2026,-,OTHER,8-Jan-2026,-
+#req-1664,-,-,MCQ Ghilli Event (Madurai-Dindigul) |New Center Expansion|,-,VLC066|VLC - Dindigul,₹0,-,Aashid Parwez,rejected,08-Jan-2026,₹0,,Jan-2026,-,OTHER,8-Jan-2026,-
+#req-5925,VIPL-ADM/2025-26/PO-749,15-Jan-2026,Printing of Brochure |Kadapa | New Center Expansion |,SJS Adds,VLC062|VLC - Kadapa,"₹47,790",-,Aashid Parwez,Scrutiny Successful,08-Jan-2026,"₹47,790",,Jan-2026,Jan-2026,OTHER,8-Jan-2026,46037
+#req-8067,VIPL-ADM/2025-26/PO-740,13-Jan-2026,Procurement of Standee & Banners for Nagpur |New Center Exp |,MAA ENTERPRISES,VLC071|VLC - Nagpur,"₹10,927",-,Aashid Parwez,Scrutiny Successful,08-Jan-2026,"₹10,927",,Jan-2026,Jan-2026,OTHER,8-Jan-2026,46035
+#req-3790,-,-,VAISAT - EVALUATORS PAYMENT | ROTN | Happay card,-,VLC070|VLC - Chennai RoTN,₹0,-,Syed Ahamed,rejected,07-Jan-2026,₹0,,Jan-2026,-,OTHER,7-Jan-2026,-
+#req-4553,-,-,Vaisat - EVALUATORS PAYMENT | Chennai | Happay card,-,VLC070|VLC - Chennai RoTN,₹0,-,Fathima,rejected,07-Jan-2026,₹0,,Jan-2026,-,OTHER,7-Jan-2026,-
+#req-5872,-,-,Vaisat - EVALUATORS PAYMENT | Chennai | Happay card,-,-,₹0,-,Fathima,rejected,07-Jan-2026,₹0,,Jan-2026,-,OTHER,7-Jan-2026,-
+#req-6023,-,-,Printing of Brochure |Tiruppur| New Center Expansion |,-,VLC049|VLC - Tirupur,₹0,-,Aashid Parwez,rejected,07-Jan-2026,₹0,,Jan-2026,-,OTHER,7-Jan-2026,-
+#req-1842,-,-,VAISAT || Evaluators Payout - 3rd & 4th Jan,-,VLC007|VLC - Thillai Nagar,₹0,-,Syed Ahamed,rejected,07-Jan-2026,₹0,,Jan-2026,-,OTHER,7-Jan-2026,-
+#req-8822,-,-,MOCK BOARD-EVALUATORS PAYMENT,-,-,₹0,-,Fathima,rejected,07-Jan-2026,₹0,,Jan-2026,-,OTHER,7-Jan-2026,-
+#req-9808,VIPL-ADM/2025-26/PO-750,15-Jan-2026,Printing of 4 Page Brochure (Vishakhapatnam-Residential),ARUNAGIRI ADS,VLC012|VLC - Visakhapatnam Residential,"₹37,907",-,Aashid Parwez,Scrutiny Successful,06-Jan-2026,"₹37,907",,Jan-2026,Jan-2026,OTHER,6-Jan-2026,46037
+#req-7083,VIPL-ADM/2025-26/PO-741,13-Jan-2026,Procurement of Standee & Banners for Khammam  |New Center Exp |,Krushi Advertising,VLC068|VLC - Khammam,"₹9,950",-,Aashid Parwez,Scrutiny Successful,06-Jan-2026,"₹9,950",,Jan-2026,Jan-2026,OTHER,6-Jan-2026,46035
+#req-1409,-,-,VAISAT-Science Exam Trinelveli Happy Card,-,VLC051|VLC - Tirunelveli,"₹5,002",-,Nagarajan,approved,06-Jan-2026,"₹5,002",,Jan-2026,-,OTHER,6-Jan-2026,-
+#req-3051,-,-,Porter cost ,-,-,₹0,-,Kalaimani,rejected,06-Jan-2026,₹0,,Jan-2026,-,OTHER,6-Jan-2026,-
+#req-4470,VIPL-ADM/2025-26/PO-765,30-Jan-2026,Procurement of Acad's Materials for PCMC |Board Mock Test | ,ISHA ENTERPRISES,VLC014|VLC - Pimpri Chinchwad,"₹105,155",-,Aashid Parwez,Scrutiny Successful,06-Jan-2026,"₹105,155",,Jan-2026,Jan-2026,OTHER,6-Jan-2026,46052
+#req-1333,-,-,Procurement of Acad's Materials for Swargatte |Board Mock Test |,-,VLC015|VLC - Swargate,₹0,-,Aashid Parwez,rejected,06-Jan-2026,₹0,,Jan-2026,-,OTHER,6-Jan-2026,-
+#req-6829,VIPL-ADM/2025-26/PO-746,13-Jan-2026,Procurement of leaflets |Tirupati |,ARUNAGIRI ADS,VLC042|VLC - Tirupati,"₹31,152",-,Aashid Parwez,Scrutiny Successful,06-Jan-2026,"₹31,152",,Jan-2026,Jan-2026,OTHER,6-Jan-2026,46035
+#req-5990,-,-,Procurement of Acad's Materials for Swargatte  |Board Mock Test |,-,-,₹0,-,Aashid Parwez,rejected,06-Jan-2026,₹0,,Jan-2026,-,OTHER,6-Jan-2026,-
+#req-5501,-,-,Procurement of Acad's Materials for PCMC  |Board Mock Test |,-,VLC001|VLC - Anna Nagar,₹0,-,Aashid Parwez,rejected,06-Jan-2026,₹0,,Jan-2026,-,OTHER,6-Jan-2026,-
+#req-7162,-,-,Procurement of Acad's Materials for Annanagar |Board Mock Test,-,VLC001|VLC - Anna Nagar,₹0,-,Aashid Parwez,rejected,06-Jan-2026,₹0,,Jan-2026,-,OTHER,6-Jan-2026,-
+#req-2714,-,-,Procurement of Acad's Materials for Velacherry|Board Mock Test |,-,VLC002|VLC - Velachery,₹0,-,Aashid Parwez,rejected,06-Jan-2026,₹0,,Jan-2026,-,OTHER,6-Jan-2026,-
+#req-6806,-,-,Procurement of Acad's Materials for Tambaram|Board Mock Test |,-,VLC003|VLC - Tambaram,₹0,-,Aashid Parwez,rejected,06-Jan-2026,₹0,,Jan-2026,-,OTHER,6-Jan-2026,-
+#req-4370,-,-,1334	Procurement of Acad's Materials for Avadi |Board Mock Test |,-,VLC004|VLC - Avadi,₹0,-,Aashid Parwez,rejected,06-Jan-2026,₹0,,Jan-2026,-,OTHER,6-Jan-2026,-
+#req-1334,-,-,Procurement of Acad's Materials for Porur|Board Mock Test |,-,VLC043|VLC - Porur,₹0,-,Aashid Parwez,rejected,06-Jan-2026,₹0,,Jan-2026,-,OTHER,6-Jan-2026,-
+#req-7416,-,-,Procurement of Acad's Materials for Perambur |Board Mock Test |,-,VLC036|VLC - Perambur,₹0,-,Aashid Parwez,rejected,06-Jan-2026,₹0,,Jan-2026,-,OTHER,6-Jan-2026,-
+#req-1349,-,-,Procurement of Acad's Materials for Madurai |Board Mock Test |,-,VLC005|VLC - Chinna Chokkikulam,₹0,-,Aashid Parwez,rejected,06-Jan-2026,₹0,,Jan-2026,-,OTHER,6-Jan-2026,-
+#req-7686,-,-,Procurement of Acad's Materials for Coimbatore |Board Mock Test | Draft,-,VLC006|VLC - RS Puram,₹0,-,Aashid Parwez,rejected,06-Jan-2026,₹0,,Jan-2026,-,OTHER,6-Jan-2026,-
+#req-2763,-,-,Procurement of Acad's Materials for Salem |Board Mock Test |New Center Exp | ,-,VLC047|VLC - Salem,₹0,-,Aashid Parwez,rejected,06-Jan-2026,₹0,,Jan-2026,-,OTHER,6-Jan-2026,-
+#req-7018,-,-,Procurement of Acad's Materials for Trichy |Board Mock Test |,-,VLC007|VLC - Thillai Nagar,₹0,-,Aashid Parwez,rejected,06-Jan-2026,₹0,,Jan-2026,-,OTHER,6-Jan-2026,-
+#req-8842,-,-,Procurement of Acad's Materials for Erode |Board Mock Test |New Center Exp |,-,VLC048|VLC - Erode,₹0,-,Aashid Parwez,rejected,06-Jan-2026,₹0,,Jan-2026,-,OTHER,6-Jan-2026,-
+#req-6734,-,-,Procurement of Acad's Materials for Tirunelveli |Board Mock Test |New Center Exp |,-,VLC051|VLC - Tirunelveli,₹0,-,Aashid Parwez,rejected,06-Jan-2026,₹0,,Jan-2026,-,OTHER,6-Jan-2026,-
+#req-7025,-,-,Procurement of Shimon sir Booklet |Pondicherry |New Center Expansion,-,VLC059|VLC - Pondicherry,₹0,-,Aashid Parwez,rejected,06-Jan-2026,₹0,,Jan-2026,-,OTHER,6-Jan-2026,-
+#req-3399,VIPL-ADM/2025-26/PO-743,13-Jan-2026,Procurement of Shimon sir Booklet |Pondicherry |New Center Expansion,New Thiripuram Printers,VLC059|VLC - Pondicherry,"₹119,181",-,Aashid Parwez,Scrutiny Successful,05-Jan-2026,"₹119,181",,Jan-2026,Jan-2026,OTHER,5-Jan-2026,46035
+#req-2688,-,-,Procurement of Shimon sir  Booklet |Pondicherry |New Center Expansion,-,VLC059|VLC - Pondicherry,₹0,-,Aashid Parwez,rejected,05-Jan-2026,₹0,,Jan-2026,-,OTHER,5-Jan-2026,-
+#req-5312,-,-,Procurement of Acad's Materials for Tirunelveli |Board Mock Test |New Center Exp |,-,VLC051|VLC - Tirunelveli,₹0,-,Aashid Parwez,rejected,05-Jan-2026,₹0,,Jan-2026,-,OTHER,5-Jan-2026,-
+#req-8617,-,-,Procurement of Acad's Materials for Pondicherry |Board Mock Test |New Center Exp |,-,VLC059|VLC - Pondicherry,₹0,-,Aashid Parwez,rejected,05-Jan-2026,₹0,,Jan-2026,-,OTHER,5-Jan-2026,-
+#req-5816,-,-,Procurement of Marcom Materials for Pondicherry for MCQ Ghilli Event .,-,VLC059|VLC - Pondicherry,₹0,-,Aashid Parwez,rejected,05-Jan-2026,₹0,,Jan-2026,-,OTHER,5-Jan-2026,-
+#req-483,VIPL-ADM/2025-26/PO-744,13-Jan-2026,Procurement of Standee & Banners for Ambattur |New Center Exp |,New Thiripuram Printers,VLC054|VLC - Ambattur,"₹19,965",-,Aashid Parwez,Scrutiny Successful,05-Jan-2026,"₹19,965",,Jan-2026,Jan-2026,OTHER,5-Jan-2026,46035
+#req-5366,VIPL-ADM/2025-26/PO-742,13-Jan-2026,Procurement of Christmas Goodies for Franchise Partners,JADE DOMINION,Admin|Vedantu - EBC Space,"₹18,408",-,Aashid Parwez,Scrutiny Successful,05-Jan-2026,"₹18,408",,Jan-2026,Jan-2026,OTHER,5-Jan-2026,46035
+#req-6915,VIPL-ADM/2025-26/PO-745,13-Jan-2026,Procurement Of Marcom Elements for Praveen sir Event |PCMC,SUVIJAY.CAN,VLC014|VLC - Pimpri Chinchwad,"₹73,544",-,Aashid Parwez,Scrutiny Successful,05-Jan-2026,"₹73,544",,Jan-2026,Jan-2026,OTHER,5-Jan-2026,46035
+#req-1769,-,-,Pravin sir's event ,-,VLC014|VLC - Pimpri Chinchwad,₹0,-,Shilpa,rejected,30-Dec-2025,₹0,,Dec-2025,-,OTHER,30-Dec-2025,-
+#req-9219,-,-,Procurement Of Marcom Elements for Praveen sir Event |PCMC,-,VLC014|VLC - Pimpri Chinchwad,₹0,-,Aashid Parwez,rejected,30-Dec-2025,₹0,,Dec-2025,-,OTHER,30-Dec-2025,-
+#req-3488,VIPL-ADM/2025-26/PO-733,05-Jan-2026,Additonal Venue Booking For Praveen Sir Event |PCMC|,MAA ENTERPRISES,VLC014|VLC - Pimpri Chinchwad,"₹65,951",-,Aashid Parwez,Scrutiny Successful,30-Dec-2025,"₹65,951",,Dec-2025,Jan-2026,OTHER,30-Dec-2025,46027
+#req-6123,VIPL-ADM/2025-26/PO-737,07-Jan-2026,VED AI rollout standies,Bharat Press,VLC063|Franchise - Lucknow,"₹10,284",-,Shubham,Scrutiny Successful,27-Dec-2025,"₹10,284",,Dec-2025,Jan-2026,OTHER,27-Dec-2025,46029
+#req-7171,VIPL-ADM/2025-26/PO-734,05-Jan-2026,Hiring of Poles to install Boards at the Center poles of the city,GO OUTDOOR,VLC017|VLC - Chhoti Baradari,"₹371,700",-,Ravinder ,Scrutiny Successful,26-Dec-2025,"₹371,700",,Dec-2025,Jan-2026,OTHER,26-Dec-2025,46027
+#req-9030,-,-,Request for Gift Chandrapur,-,VLC069|Franchise - Chandrapur,"₹6,375",-,Chandra Mohan,approved,26-Dec-2025,"₹6,375",,Dec-2025,-,OTHER,26-Dec-2025,-
+#req-8482,-,-,Request for flyers ,-,-,₹0,-,Deepak,rejected,25-Dec-2025,₹0,,Dec-2025,-,OTHER,25-Dec-2025,-
+#req-2824,-,-,VED AI Branding at Lucknow Centre,-,VLC063|Franchise - Lucknow,₹0,-,Shubham,rejected,25-Dec-2025,₹0,,Dec-2025,-,OTHER,25-Dec-2025,-
+#req-8110,VIPL-ADM/25-26/PO-715,23-Dec-2025,Feeder Activity for Khammam,Krushi Advertising,VLC068|VLC - Khammam,"₹52,805",-,Mohammed Anas,Scrutiny Successful,22-Dec-2025,"₹52,805",,Dec-2025,Dec-2025,OTHER,22-Dec-2025,46014
+#req-3404,VIPL-ADM/25-26/PO-718,23-Dec-2025,Feeder Activity for Himayatnagar,Krushi Advertising,VLC067|VLC - Himayatnagar,"₹52,097",-,Mohammed Anas,Scrutiny Successful,22-Dec-2025,"₹52,097",,Dec-2025,Dec-2025,OTHER,22-Dec-2025,46014
+#req-1574,VIPL-ADM/25-26/PO-716,23-Dec-2025,Feeder Activity for Warangal,Krushi Advertising,VLC040|VLC - Warangal,"₹52,805",-,Mohammed Anas,Scrutiny Successful,22-Dec-2025,"₹52,805",,Dec-2025,Dec-2025,OTHER,22-Dec-2025,46014
+#req-8453,VIPL-ADM/25-26/PO-717,23-Dec-2025,Feeder Activity for Adilabad,Krushi Advertising,VLC039|VLC - Adilabad,"₹52,805",-,Mohammed Anas,Scrutiny Successful,22-Dec-2025,"₹52,805",,Dec-2025,Dec-2025,OTHER,22-Dec-2025,46014
+#req-8768,VIPL-ADM/25-26/PO-719,23-Dec-2025,Feeder Activity for Nizampet,Krushi Advertising,VLC008|VLC - Nizampet,"₹52,805",-,Mohammed Anas,Scrutiny Successful,22-Dec-2025,"₹52,805",,Dec-2025,Dec-2025,OTHER,22-Dec-2025,46014
+#req-6245,VIPL-ADM/25-26/PO-720,23-Dec-2025,Feeder Activity for Dilsukhnagar,Krushi Advertising,VLC010|VLC - Dilsukhnagar,"₹52,805",-,Mohammed Anas,Scrutiny Successful,22-Dec-2025,"₹52,805",,Dec-2025,Dec-2025,OTHER,22-Dec-2025,46014
+#req-6492,VIPL-ADM/25-26/PO-721,23-Dec-2025,Feeder Activity for Madhapur,Krushi Advertising,VLC038|VLC - Madhapur,"₹52,805",-,Mohammed Anas,Scrutiny Successful,22-Dec-2025,"₹52,805",,Dec-2025,Dec-2025,OTHER,22-Dec-2025,46014
+#req-4379,VIPL-ADM/25-26/PO-722,23-Dec-2025,Feeder Activity for A S Rao Nagar,Krushi Advertising,VLC009|VLC - AS Rao Nagar,"₹52,805",-,Mohammed Anas,Scrutiny Successful,22-Dec-2025,"₹52,805",,Dec-2025,Dec-2025,OTHER,22-Dec-2025,46014
+#req-292,VIPL-ADM/25-26/PO-723,23-Dec-2025,Feeder Activity for Kukatpally,Krushi Advertising,VLC065|VLC - Kukatpally,"₹52,805",-,Mohammed Anas,Scrutiny Successful,22-Dec-2025,"₹52,805",,Dec-2025,Dec-2025,OTHER,22-Dec-2025,46014
+#req-6667,VIPL-ADM/25-26/PO-724,23-Dec-2025,Feeder Activity for Karimnagar,Krushi Advertising,VLC058|VLC - Karim Nagar,"₹52,805",-,Mohammed Anas,Scrutiny Successful,22-Dec-2025,"₹52,805",,Dec-2025,Dec-2025,OTHER,22-Dec-2025,46014
+#req-1101,-,-,Feeder Activity for Karimnagar,-,VLC058|VLC - Karim Nagar,₹0,-,Mohammed Anas,rejected,22-Dec-2025,₹0,,Dec-2025,-,OTHER,22-Dec-2025,-
+#req-5423,-,-,BTL Promotion |Karimnagar|Dec|2025,-,VLC058|VLC - Karim Nagar,₹0,-,Aashid Parwez,rejected,20-Dec-2025,₹0,,Dec-2025,-,BTL,20-Dec-2025,-
+#req-8115,-,-,BTL Promotion |Warangal|Dec|2025,-,VLC040|VLC - Warangal,₹0,-,Aashid Parwez,rejected,20-Dec-2025,₹0,,Dec-2025,-,BTL,20-Dec-2025,-
+#req-3145,-,-,BTL Promotion |Adilabad|Dec|2025,-,VLC039|VLC - Adilabad,₹0,-,Aashid Parwez,rejected,20-Dec-2025,₹0,,Dec-2025,-,BTL,20-Dec-2025,-
+#req-3689,-,-,BTL Promotion |Nizampet|Dec|2025,-,VLC008|VLC - Nizampet,₹0,-,Aashid Parwez,rejected,20-Dec-2025,₹0,,Dec-2025,-,BTL,20-Dec-2025,-
+#req-2109,-,-,BTL Promotion |Dilsukh Nagar |Dec|2025,-,VLC010|VLC - Dilsukhnagar,₹0,-,Aashid Parwez,rejected,20-Dec-2025,₹0,,Dec-2025,-,BTL,20-Dec-2025,-
+#req-5718,-,-,BTL Promotion |Madhapur|Dec 2025|,-,VLC038|VLC - Madhapur,₹0,-,Aashid Parwez,rejected,20-Dec-2025,₹0,,Dec-2025,-,BTL,20-Dec-2025,-
+#req-8836,-,-,BTL Promotion ||Dec|2025| As rao Nagar ,-,VLC009|VLC - AS Rao Nagar,₹0,-,Aashid Parwez,rejected,20-Dec-2025,₹0,,Dec-2025,-,BTL,20-Dec-2025,-
+#req-4189,-,-,Procurement of Christmas Guddies for Franchise Partners ,-,Admin|Vedantu - EBC Space,₹0,-,Aashid Parwez,rejected,20-Dec-2025,₹0,,Dec-2025,-,OTHER,20-Dec-2025,-
+#req-7631,-,-,BTL Promotion |Kukatpally|Dec|2025,-,VLC065|VLC - Kukatpally,₹0,-,Aashid Parwez,rejected,20-Dec-2025,₹0,,Dec-2025,-,BTL,20-Dec-2025,-
+#req-8287,-,-,Happay Card Recharge MCQ Ghilli - Dindigul event,-,VLC005|VLC - Chinna Chokkikulam,"₹7,000",-,Rishenath,approved,19-Dec-2025,"₹7,000",,Dec-2025,-,OTHER,19-Dec-2025,-
+#req-3967,-,-,Happay Card Recharge MCQ Ghilli - Dindigul event,-,VLC005|VLC - Chinna Chokkikulam,₹0,-,Rishenath,rejected,18-Dec-2025,₹0,,Dec-2025,-,OTHER,18-Dec-2025,-
+#req-7759,VIPL-ADM/25-26/PO-712,22-Dec-2025,Offline Marathon with Pravin Sir (Pune - PCMC),SUVIJAY.CAN,VLC014|VLC - Pimpri Chinchwad,"₹9,794",-,Rohan,Scrutiny Successful,18-Dec-2025,"₹9,794",,Dec-2025,Dec-2025,OTHER,18-Dec-2025,46013
+#req-2507,-,-,Happay Card Recharge MCQ Ghilli - Dindigul event ,-,VLC005|VLC - Chinna Chokkikulam,₹0,-,Rishenath,rejected,18-Dec-2025,₹0,,Dec-2025,-,OTHER,18-Dec-2025,-
+#req-949,-,-,Offline Marathon with Pravin Sir (Pune - PCMC),-,VLC064|VLC - Maharashtra - New Expansion,₹0,-,Rohan,rejected,18-Dec-2025,₹0,,Dec-2025,-,OTHER,18-Dec-2025,-
+#req-1237,VIPL-ADM/25-26/PO-709,20-Dec-2025,MCQ Ghilli 20 Dec | Dindigul,Cine video and studio,VLC005|VLC - Chinna Chokkikulam,"₹15,500",-,Rishenath,PO Countersigned,18-Dec-2025,"₹15,500",,Dec-2025,Dec-2025,OTHER,18-Dec-2025,46011
+#req-4497,VIPL-ADM/25-26/PO-708,19-Dec-2025,MCQ Ghilli by Shimon on 20th Nov - Dindigul,Vivera Grande,VLC005|VLC - Chinna Chokkikulam,"₹23,600",-,Rishenath,Scrutiny Successful,18-Dec-2025,"₹23,600",,Dec-2025,Dec-2025,OTHER,18-Dec-2025,46010
+#req-8820,VIPL-ADM/25-26/PO-696,18-Dec-2025,Printing of Brochure |Salem | New Center Expansion .,SJS Adds,VLC047|VLC - Salem,"₹22,243",-,Aashid Parwez,Scrutiny Successful,17-Dec-2025,"₹22,243",,Dec-2025,Dec-2025,OTHER,17-Dec-2025,46009
+#req-4629,VIPL-ADM/25-26/PO-695,18-Dec-2025,MCQ Ghilli Event (Kanchipuram) |DEC |2025|New Center Expansion|,New Thiripuram Printers,VLC052|VLC - Kanchipuram,"₹33,623",-,Aashid Parwez,Scrutiny Successful,17-Dec-2025,"₹33,623",,Dec-2025,Dec-2025,OTHER,17-Dec-2025,46009
+#req-6362,VIPL-ADM/25-26/PO-698,18-Dec-2025,MCQ Ghilli Event (Avadi) |DEC |2025 ,New Thiripuram Printers,VLC004|VLC - Avadi,"₹58,687",-,Aashid Parwez,Scrutiny Successful,17-Dec-2025,"₹58,687",,Dec-2025,Dec-2025,OTHER,17-Dec-2025,46009
+#req-573,VIPL-ADM/25-26/PO-684,12-Dec-2025,MCQ Gilli event _ Avadi _Venue ,RKM Paradise Convention Hall,VLC004|VLC - Avadi,"₹32,000",-,Sughashini,Scrutiny Successful,12-Dec-2025,"₹32,000",,Dec-2025,Dec-2025,OTHER,12-Dec-2025,46003
+#req-9938,VIPL-ADM/25-26/PO-693,16-Dec-2025,Procurement of Give Away for Kiran Sir Event (Kukatpally),VIJAY ART PRINTERS,VLC065|VLC - Kukatpally,"₹46,728",-,Aashid Parwez,Scrutiny Successful,12-Dec-2025,"₹46,728",,Dec-2025,Dec-2025,OTHER,12-Dec-2025,46007
+#req-2534,VIPL-HAP/25-26/PO-015,15-Dec-2025,MCQ GHILLI KANCHIPURAM-HAPPAY CARD,Happay Card,VLC052|VLC - Kanchipuram,"₹7,500",-,Fathima,po_raised,12-Dec-2025,"₹7,500",,Dec-2025,Dec-2025,OTHER,12-Dec-2025,46006
+#req-3473,VIPL-ADM/25-26/PO-683,12-Dec-2025,MCQ GHILLI KANCHEEPURAM-LED SETUP,JJ Events Planner,VLC052|VLC - Kanchipuram,"₹26,000",-,Fathima,Scrutiny Successful,11-Dec-2025,"₹26,000",,Dec-2025,Dec-2025,OTHER,11-Dec-2025,46003
+#req-9473,VIPL-ADM/25-26/PO-682,12-Dec-2025,MCQ GHILLI-KANCHEEPURAM,JBS,VLC052|VLC - Kanchipuram,"₹25,000",-,Fathima,Scrutiny Failed,11-Dec-2025,"₹25,000",,Dec-2025,Dec-2025,OTHER,11-Dec-2025,46003
+#req-1532,-,-,MCQ GHILLI-KANCHEEPURAM,-,-,₹0,-,Fathima,rejected,11-Dec-2025,₹0,,Dec-2025,-,OTHER,11-Dec-2025,-
+#req-8912,VIPL-ADM/25-26/PO-098,15-Dec-2025,Title - MCQ Ghilli Event | Avadi | Happay Card,Happay Card,VLC004|VLC - Avadi,"₹6,000",-,Sughashini,po_raised,11-Dec-2025,"₹6,000",,Dec-2025,Dec-2025,OTHER,11-Dec-2025,46006
+#req-4558,VIPL-ADM/2025-26/PO-678,20-Apr-2026,Procurement of standee & Banner as a temporary Branding setup |Nellore|,Radical Branding Solutions,VLC057|VLC - Nellore,"₹5,341",-,Aashid Parwez,po_raised,09-Dec-2025,"₹5,341",,Dec-2025,Apr-2026,OTHER,9-Dec-2025,46132
+#req-8926,VIPL-ADM/25-26/PO-677,11-Dec-2025,Request for BTL Promotion,ISHA ENTERPRISES,Admin|Vedantu - EBC Space,"₹300,900",-,Aashid Parwez,Scrutiny Failed,09-Dec-2025,"₹300,900",,Dec-2025,Dec-2025,BTL,9-Dec-2025,46002
+#req-1736,-,-,Request for BTL Promotion Payment ,-,Admin|Vedantu - EBC Space,₹0,-,Aashid Parwez,rejected,09-Dec-2025,₹0,,Dec-2025,-,BTL,9-Dec-2025,-
+#req-4590,-,-,Request for Lead Generation Activity ,-,Admin|Vedantu - EBC Space,₹0,-,Aashid Parwez,rejected,09-Dec-2025,₹0,,Dec-2025,-,OTHER,9-Dec-2025,-
+#req-470,VIPL-ADM/25-26/PO-679,12-Dec-2025,Procurement of standee & Banner as a temporary Branding setup |Tirunelveli|,Radical Branding Solutions,VLC051|VLC - Tirunelveli,"₹5,341",-,Aashid Parwez,Scrutiny Successful,09-Dec-2025,"₹5,341",,Dec-2025,Dec-2025,OTHER,9-Dec-2025,46003
+#req-7492,VIPL-ADM/2025-26/PO-680,20-Apr-2026,Procurement of standee & Banner as a temporary Branding setup |Kadapa|,Radical Branding Solutions,VLC062|VLC - Kadapa,"₹5,341",-,Aashid Parwez,po_raised,09-Dec-2025,"₹5,341",,Dec-2025,Apr-2026,OTHER,9-Dec-2025,46132
+#req-9225,-,-,Procurement of standee & Banner as a temporary Branding setup |Nellore|,-,VLC057|VLC - Nellore,₹0,-,Aashid Parwez,rejected,09-Dec-2025,₹0,,Dec-2025,-,OTHER,9-Dec-2025,-
+#req-1679,VIPL-ADM/25-26/PO-681,12-Dec-2025,Procurement of standee & Banner as a temporary Branding setup |Salem|,Radical Branding Solutions,VLC047|VLC - Salem,"₹5,340",-,Aashid Parwez,po_raised,09-Dec-2025,"₹5,340",,Dec-2025,Dec-2025,OTHER,9-Dec-2025,46003
+#req-7990,VIPL-ADM/25-26/PO-622,03-Dec-2025,Printing of 12 Page Brochure (Avadi),KRACKERZ 360 DEGREE SOLUTIONS PRIVATE LIMITED,VLC004|VLC - Avadi,"₹41,068",-,Aashid Parwez,Scrutiny Successful,01-Dec-2025,"₹41,068",,Dec-2025,Dec-2025,OTHER,1-Dec-2025,45994
+#req-876,VIPL-ADM/25-26/PO-623,03-Dec-2025,Printing of 12 Page Brochure (Annanagar ),KRACKERZ 360 DEGREE SOLUTIONS PRIVATE LIMITED,VLC001|VLC - Anna Nagar,"₹64,670",-,Aashid Parwez,Scrutiny Successful,01-Dec-2025,"₹64,670",,Dec-2025,Dec-2025,OTHER,1-Dec-2025,45994
+#req-6460,-,-,SST OMR,-,VLC001|VLC - Anna Nagar,₹0,-,Fathima,rejected,29-Nov-2025,₹0,,Nov-2025,-,OTHER,29-Nov-2025,-
+#req-5676,VIPL-HAP/25-26/PO-005,02-Dec-2025,MCQ GHILLI EVENT | VELACHERY | HAPPAY CARD,Happay Card,VLC002|VLC - Velachery,"₹64,500",-,Deepak R,po_raised,29-Nov-2025,"₹64,500",,Nov-2025,Dec-2025,OTHER,29-Nov-2025,45993
+#req-2038,VIPL-ADM/25-26/PO-607,02-Dec-2025,Pole Kiosks Flex Boards preparing and Printing,CHANDHOK ADVERTISING,VLC017|VLC - Chhoti Baradari,"₹865,436",-,Ravinder ,Scrutiny Successful,29-Nov-2025,"₹865,436",,Nov-2025,Dec-2025,OTHER,29-Nov-2025,45993
+#req-5683,VIPL-ADM/25-26/PO-604,30-Nov-2025,Procurement of Marcom Elements for- MCQ Ghilli Event (Coimbatore),SJS Adds,VLC006|VLC - RS Puram,"₹41,906",-,Aashid Parwez,Scrutiny Successful,28-Nov-2025,"₹41,906",,Nov-2025,Nov-2025,OTHER,28-Nov-2025,45991
+#req-1224,VIPL-ADM/25-26/PO-601,30-Nov-2025,Procurement of Marcom Elements for- MCQ Ghilli Event (Velacherry),SJS Adds,VLC002|VLC - Velachery,"₹38,572",-,Aashid Parwez,Scrutiny Successful,28-Nov-2025,"₹38,572",,Nov-2025,Nov-2025,OTHER,28-Nov-2025,45991
+#req-4643,-,-,MCQ Ghilli Event,-,VLC006|VLC - RS Puram,"₹243,050",-,Subair,approved,28-Nov-2025,"₹243,050",,Nov-2025,-,OTHER,28-Nov-2025,-
+#req-9991,-,-,MCQ Ghilli Event (Coimbatore),-,VLC006|VLC - RS Puram,₹0,-,Subair,rejected,28-Nov-2025,₹0,,Nov-2025,-,OTHER,28-Nov-2025,-
+#req-9531,-,-,Printing of Flex Kiosks and frames for Hanging these on the poles hired,-,VLC017|VLC - Chhoti Baradari,₹0,-,Ravinder ,rejected,27-Nov-2025,₹0,,Nov-2025,-,OTHER,27-Nov-2025,-
+#req-8184,-,-,MCQ Ghilli Event (Happy Card – Coimbatore),-,VLC006|VLC - RS Puram,₹0,-,Subair,rejected,27-Nov-2025,₹0,,Nov-2025,-,OTHER,27-Nov-2025,-
+#req-7998,-,-,MCQ Ghilli Event (Hapay Card – Coimbatore),-,VLC006|VLC - RS Puram,₹0,-,Subair,rejected,27-Nov-2025,₹0,,Nov-2025,-,OTHER,27-Nov-2025,-
+#req-8188,-,-,MCQ Ghilli Event (Hapay Card – Coimbatore),-,VLC006|VLC - RS Puram,₹0,-,Subair,rejected,27-Nov-2025,₹0,,Nov-2025,-,OTHER,27-Nov-2025,-
+#req-1597,-,-,MCQ Ghilli Event (Hapay Card – Coimbatore),-,VLC006|VLC - RS Puram,₹0,-,Subair,rejected,27-Nov-2025,₹0,,Nov-2025,-,OTHER,27-Nov-2025,-
+#req-4670,-,-,MCQ GHILLI EVENT | VELACHERY | HAPPAY CARD ,-,VLC002|VLC - Velachery,₹0,-,Deepak R,rejected,27-Nov-2025,₹0,,Nov-2025,-,OTHER,27-Nov-2025,-
+#req-9718,-,-,Request for Approval – BTL Marketing Activity at Vasudhara Enclave,-,VLC005|VLC - Chinna Chokkikulam,₹0,-,Rishenath,rejected,27-Nov-2025,₹0,,Nov-2025,-,BTL,27-Nov-2025,-
+#req-84,-,-,MCQ GHILLI 2025,-,VLC002|VLC - Velachery,₹0,-,Deepak R,rejected,27-Nov-2025,₹0,,Nov-2025,-,OTHER,27-Nov-2025,-
+#req-921,VIPL-ADM/25-26/PO-602,30-Nov-2025,GTM Event | Jalgaon | Maharashtra Expansion |,SUVIJAY.CAN,VLC064|VLC - Maharashtra - New Expansion,"₹97,786",-,Aashid Parwez,Scrutiny Successful,27-Nov-2025,"₹97,786",,Nov-2025,Nov-2025,OTHER,27-Nov-2025,45991
+#req-763,-,-,Request for Gift Lucknow,-,VLC063|Franchise - Lucknow,"₹12,750",-,Chandra Mohan,approved,27-Nov-2025,"₹12,750",,Nov-2025,-,OTHER,27-Nov-2025,-
+#req-9542,-,-,Request for Gift Lucknow,-,VLC063|Franchise - Lucknow,₹0,-,Chandra Mohan,rejected,26-Nov-2025,₹0,,Nov-2025,-,OTHER,26-Nov-2025,-
+#req-7903,VIPL-ADM/25-26/PO-603,30-Nov-2025,Procurement of Marcom Elements for- MCQ Ghilli Event (Tambaram),New Thiripuram Printers,VLC003|VLC - Tambaram,"₹25,700",-,Aashid Parwez,Scrutiny Successful,25-Nov-2025,"₹25,700",,Nov-2025,Nov-2025,OTHER,25-Nov-2025,45991
+#req-4552,VIPL-ADM/25-26/PO-599,26-Nov-2025,Apartment campaign,S V Ads,VLC038|VLC - Madhapur,"₹47,872",-,Talla Ramesh,Scrutiny Successful,25-Nov-2025,"₹47,872",,Nov-2025,Nov-2025,OTHER,25-Nov-2025,45987
+#req-9493,-,-,Apartment Campaign ,-,VLC038|VLC - Madhapur,₹0,-,Talla Ramesh,rejected,25-Nov-2025,₹0,,Nov-2025,-,OTHER,25-Nov-2025,-
+#req-4570,VIPL-ADM/25-26/PO-598,26-Nov-2025,Procurement of Marcom Elements for- MCQ Ghilli Event (Salem),New Thiripuram Printers,VLC047|VLC - Salem,"₹50,432",-,Aashid Parwez,Scrutiny Successful,25-Nov-2025,"₹50,432",,Nov-2025,Nov-2025,OTHER,25-Nov-2025,45987
+#req-6652,VIPL-ADM/25-26/PO-597,26-Nov-2025,Procurement of Marcom Elements for- MCQ Ghilli Event (Erode)	,New Thiripuram Printers,VLC048|VLC - Erode,"₹51,433",-,Aashid Parwez,Scrutiny Successful,25-Nov-2025,"₹51,433",,Nov-2025,Nov-2025,OTHER,25-Nov-2025,45987
+#req-4620,-,-,Procurement of Marcom Elements for- MCQ Ghilli Event (Tambaram) ,-,VLC003|VLC - Tambaram,₹0,-,Aashid Parwez,rejected,25-Nov-2025,₹0,,Nov-2025,-,OTHER,25-Nov-2025,-
+#req-9915,-,-,APARTMENTS CAMPAIGNS,-,VLC038|VLC - Madhapur,₹0,-,Talla Ramesh,rejected,25-Nov-2025,₹0,,Nov-2025,-,OTHER,25-Nov-2025,-
+#req-1495,VIPL-HAP/25-26/PO-001,26-Nov-2025,Rama Ma'am's GTM Event at Vijaywada (Happay Card recharge) -Video Shoot Rejected,Happay Card,VLC013|VLC - Benz Circle,"₹10,000",-,Naveen,po_raised,21-Nov-2025,"₹10,000",,Nov-2025,Nov-2025,OTHER,21-Nov-2025,45987
+#req-5110,-,-,Rama Ma'am's GTM Event at Vijaywada (Happay Card recharge) -Video Shoot,-,VLC013|VLC - Benz Circle,₹0,-,Naveen,rejected,21-Nov-2025,₹0,,Nov-2025,-,OTHER,21-Nov-2025,-
+#req-4154,-,-,Rama Ma'am's GTM Event at Vijaywada (Happay Card recharge) -Video Shoot,-,VLC013|VLC - Benz Circle,₹0,-,Naveen,rejected,21-Nov-2025,₹0,,Nov-2025,-,OTHER,21-Nov-2025,-
+#req-3642,VIPL-HAP/25-26/PO-002,26-Nov-2025,MCQ Gilli Event Tambaram Happay Card,Happay Card,VLC003|VLC - Tambaram,"₹10,000",-,Kalaimani,po_raised,21-Nov-2025,"₹10,000",,Nov-2025,Nov-2025,OTHER,21-Nov-2025,45987
+#req-2993,-,-,MCQ Gilli Event Tambaram Happay Card,-,VLC003|VLC - Tambaram,₹0,-,Kalaimani,rejected,21-Nov-2025,₹0,,Nov-2025,-,OTHER,21-Nov-2025,-
+#req-7152,-,-,MCQ Gilli Event Tambaram Happay Card,-,VLC003|VLC - Tambaram,₹0,-,Kalaimani,rejected,21-Nov-2025,₹0,,Nov-2025,-,OTHER,21-Nov-2025,-
+#req-1978,VIPL-HAP/25-26/PO-003,26-Nov-2025,Rama Ma'am's GTM Event at Vijaywada (Happay Card recharge),Happay Card,VLC041|VLC - Vijayawada Residential,"₹4,999",-,Naveen,po_raised,20-Nov-2025,"₹4,999",,Nov-2025,Nov-2025,OTHER,20-Nov-2025,45987
+#req-803,-,-,Rama Mam Event Happy card recharge Vijayawada,-,VLC041|VLC - Vijayawada Residential,₹0,-,Naveen,rejected,20-Nov-2025,₹0,,Nov-2025,-,OTHER,20-Nov-2025,-
+#req-1754,-,-,Rama Devi Madam Event,-,VLC041|VLC - Vijayawada Residential,₹0,-,Naveen,rejected,20-Nov-2025,₹0,,Nov-2025,-,OTHER,20-Nov-2025,-
+#req-3295,-,-,APARTMENT CAMPAIGNS,-,VLC038|VLC - Madhapur,₹0,-,Talla Ramesh,rejected,20-Nov-2025,₹0,,Nov-2025,-,OTHER,20-Nov-2025,-
+#req-8325,VIPL-ADM/25-26/PO-595,24-Nov-2025,Offline GTM Event (Nasik),SUVIJAY.CAN,VLC064|VLC - Maharashtra - New Expansion,"₹111,710",-,Aashid Parwez,Scrutiny Successful,20-Nov-2025,"₹111,710",,Nov-2025,Nov-2025,OTHER,20-Nov-2025,45985
+#req-4049,VIPL-ADM/25-26/PO-596,24-Nov-2025,Offline GTM Event (Ahilyanagar),SUVIJAY.CAN,VLC064|VLC - Maharashtra - New Expansion,"₹115,545",-,Aashid Parwez,Scrutiny Successful,20-Nov-2025,"₹115,545",,Nov-2025,Nov-2025,OTHER,20-Nov-2025,45985
+#req-5506,-,-,Rama Mam Event Happy card recharge Vijayawada,-,VLC013|VLC - Benz Circle,₹0,-,Naveen,rejected,20-Nov-2025,₹0,,Nov-2025,-,OTHER,20-Nov-2025,-
+#req-2231,VIPL-HAP/25-26/PO-004,26-Nov-2025,ERODE MCQ GHILLI EVENT - HAPPY CARD RECHARGE BY COIMBATORE ,Happay Card,VLC048|VLC - Erode,"₹40,000",-,Rajkumar Murugan,po_raised,20-Nov-2025,"₹40,000",,Nov-2025,Nov-2025,OTHER,20-Nov-2025,45987
+#req-4611,VIPL-HAP/25-26/PO-009,04-Dec-2025,ERODE MCQ GHILLI EVENT SCHOOL OUTREACH ACTIVITY - HAPPY CARD RECHARGE FOR COIMBATORE,Happay Card,VLC048|VLC - Erode,"₹4,500",-,Rajkumar Murugan,po_raised,19-Nov-2025,"₹4,500",,Nov-2025,Dec-2025,OTHER,19-Nov-2025,45995
+#req-3031,-,-,MCQ Gilli Happay Card Recharge Salem,-,VLC047|VLC - Salem,"₹44,000",-,Tamilarasan,approved,19-Nov-2025,"₹44,000",,Nov-2025,-,OTHER,19-Nov-2025,-
+#req-1361,-,-,MCQ GHILLI EVENT - ERODE,-,VLC048|VLC - Erode,₹0,-,Rajkumar Murugan,rejected,19-Nov-2025,₹0,,Nov-2025,-,OTHER,19-Nov-2025,-
+#req-6769,-,-,MCQ  GHILLI EVENT ERODE ,-,VLC048|VLC - Erode,₹0,-,Rajkumar Murugan,rejected,19-Nov-2025,₹0,,Nov-2025,-,OTHER,19-Nov-2025,-
+#req-4693,VIPL-ADM/25-26/PO-592,21-Nov-2025,GSB Board Rectification (Avadi),Shoba Adds,VLC004|VLC - Avadi,"₹40,120",-,Aashid Parwez,Scrutiny Successful,18-Nov-2025,"₹40,120",,Nov-2025,Nov-2025,OTHER,18-Nov-2025,45982
+#req-1079,VIPL-ADM/25-26/PO-591,20-Nov-2025,Procurement of Marcom Elements (Anna Nagar) - MCQ Ghilli  Event ,SJS Adds,VLC001|VLC - Anna Nagar,"₹112,205",-,Aashid Parwez,Scrutiny Successful,18-Nov-2025,"₹112,205",,Nov-2025,Nov-2025,OTHER,18-Nov-2025,45981
+#req-9916,-,-,MCQ Ghilli Event by Shimon sir ,-,-,₹0,-,Syed Ahamed,rejected,16-Nov-2025,₹0,,Nov-2025,-,OTHER,16-Nov-2025,-
+#req-9174,-,-,MCQ Ghilli Event by Shimon sir ,-,-,₹0,-,Syed Ahamed,rejected,15-Nov-2025,₹0,,Nov-2025,-,OTHER,15-Nov-2025,-
+#req-7014,-,-,MCQ Ghilli Event by Shimon sir ,-,VLC007|VLC - Thillai Nagar,₹0,-,Syed Ahamed,rejected,15-Nov-2025,₹0,,Nov-2025,-,OTHER,15-Nov-2025,-
+#req-4059,-,-,MCQ Ghilli Event by Shimon sir,-,VLC007|VLC - Thillai Nagar,₹0,-,Syed Ahamed,rejected,14-Nov-2025,₹0,,Nov-2025,-,OTHER,14-Nov-2025,-
+#req-8089,-,-,Procurement of Brochure ( Chandrapur ) - Franchise,-,VLC064|VLC - Maharashtra - New Expansion,₹0,-,Chandra Mohan,vendor_selection,13-Nov-2025,₹0,,Nov-2025,-,OTHER,13-Nov-2025,-
+#req-1977,-,-,Marketing Brouchers/CBSE & State Board books/Give aways & Gifts,-,-,₹0,-,Vijay,rejected,13-Nov-2025,₹0,,Nov-2025,-,OTHER,13-Nov-2025,-
+#req-8631,-,-,MCQ Ghilli Event,-,VLC001|VLC - Anna Nagar,"₹150,000",-,Fathima,approved,13-Nov-2025,"₹150,000",,Nov-2025,-,OTHER,13-Nov-2025,-
+#req-5929,-,-,MCQ GHILLI-2026,-,VLC001|VLC - Anna Nagar,₹0,-,Fathima,rejected,13-Nov-2025,₹0,,Nov-2025,-,OTHER,13-Nov-2025,-
+#req-3148,VIPL-ADM/25-26/PO-558,13-Nov-2025,GTM Event (Jalgaon) ,SUVIJAY.CAN,VLC064|VLC - Maharashtra - New Expansion,"₹97,786",-,Aashid Parwez,Scrutiny Successful,12-Nov-2025,"₹97,786",,Nov-2025,Nov-2025,OTHER,12-Nov-2025,45974
+#req-9097,-,-,Required Childrens day creatives.,-,VLC038|VLC - Madhapur,"₹2,460",-,Talla Ramesh,vendor_selection,12-Nov-2025,"₹2,460",,Nov-2025,-,OTHER,12-Nov-2025,-
+#req-3130,VIPL-ADM/25-26/PO-583,18-Nov-2025,Hiring of Poles in the Patiala City to hang the Kiosks on it both side.,GO OUTDOOR,VLC017|VLC - Chhoti Baradari,"₹371,700",-,Ravinder ,Scrutiny Successful,12-Nov-2025,"₹371,700",,Nov-2025,Nov-2025,OTHER,12-Nov-2025,45979
+#req-560,-,-,MCQ Ghilli by Shimon on 16th Nov,-,VLC005|VLC - Chinna Chokkikulam,"₹8,000",-,Rishenath,approved,12-Nov-2025,"₹8,000",,Nov-2025,-,OTHER,12-Nov-2025,-
+#req-2151,VIPL-ADM/25-26/PO-567,19-Nov-2025,MVSAT Felicitation (Coimbatore),New Thiripuram Printers,VLC006|VLC - RS Puram,"₹5,841",-,Aashid Parwez,Scrutiny Successful,11-Nov-2025,"₹5,841",,Nov-2025,Nov-2025,OTHER,11-Nov-2025,45980
+#req-9303,VIPL-ADM/25-26/PO-564,14-Nov-2025,MVSAT Felicitation (Tirupati),ARUNAGIRI ADS,VLC042|VLC - Tirupati,"₹13,185",-,Aashid Parwez,Scrutiny Successful,08-Nov-2025,"₹13,185",,Nov-2025,Nov-2025,OTHER,8-Nov-2025,45975
+#req-1414,VIPL-ADM/25-26/PO-663,06-Dec-2025,MVSAT Felicitation (Muzaffarpur),MAA ENTERPRISES,VLC018|VLC - Mithanpura,"₹8,115",-,Aashid Parwez,Scrutiny Successful,06-Nov-2025,"₹8,115",,Nov-2025,Dec-2025,OTHER,6-Nov-2025,45997
+#req-4941,VIPL-ADM/25-26/PO-559,13-Nov-2025,MVSAT Felicitation (Patna),MAA ENTERPRISES,VLC026|VLC - Boring Road,"₹7,338",-,Aashid Parwez,Scrutiny Successful,06-Nov-2025,"₹7,338",,Nov-2025,Nov-2025,OTHER,6-Nov-2025,45974
+#req-5728,-,-,MVSAT Felicitation (MZF),-,VLC018|VLC - Mithanpura,₹0,-,Aashid Parwez,rejected,06-Nov-2025,₹0,,Nov-2025,-,OTHER,6-Nov-2025,-
+#req-221,VIPL-ADM/25-26/PO-549,07-Nov-2025,GTM VENUE BOOKING (NAGPUR),Swagstay Private Limited,VLC064|VLC - Maharashtra - New Expansion,"₹106,440",-,Mohammed Anas,Scrutiny Successful,06-Nov-2025,"₹106,440",,Nov-2025,Nov-2025,OTHER,6-Nov-2025,45968
+#req-1728,VIPL-ADM/25-26/PO-550,07-Nov-2025,GTM Event (Nagpur),SUVIJAY.CAN,VLC064|VLC - Maharashtra - New Expansion,"₹59,059",-,Aashid Parwez,Scrutiny Successful,05-Nov-2025,"₹59,059",,Nov-2025,Nov-2025,OTHER,5-Nov-2025,45968
+#req-9062,-,-,MVSAT Marketing Campaign  (Nagpur),-,VLC064|VLC - Maharashtra - New Expansion,₹0,-,Aashid Parwez,rejected,05-Nov-2025,₹0,,Nov-2025,-,OTHER,5-Nov-2025,-
+#req-8997,-,-,GTM VENUE BOOKING (NAGPUR),-,VLC064|VLC - Maharashtra - New Expansion,₹0,-,Nilesh,rejected,05-Nov-2025,₹0,,Nov-2025,-,OTHER,5-Nov-2025,-
+#req-2417,-,-,GTM EVENT VENUE BOOKING ( NAGPUR ),-,VLC064|VLC - Maharashtra - New Expansion,₹0,-,Chandra Mohan,rejected,05-Nov-2025,₹0,,Nov-2025,-,OTHER,5-Nov-2025,-
+#req-4699,VIPL-ADM/25-26/PO-547,05-Nov-2025,MVSAT Give Away (Asilmetta),ARUNAGIRI ADS,VLC035|VLC - Asilmetta,"₹67,577",-,Aashid Parwez,Scrutiny Successful,03-Nov-2025,"₹67,577",,Nov-2025,Nov-2025,OTHER,3-Nov-2025,45966
+#req-7787,VIPL-ADM/25-26/PO-551,07-Nov-2025,MVSAT Give Away (Patiala),Leonard Printers,VLC017|VLC - Chhoti Baradari,"₹37,878",-,Aashid Parwez,Scrutiny Successful,03-Nov-2025,"₹37,878",,Nov-2025,Nov-2025,OTHER,3-Nov-2025,45968
+#req-9752,VIPL-ADM/25-26/PO-543,03-Nov-2025,Marketing Campaign (Lucknow),Big Eye Creatives,VLC063|Franchise - Lucknow,"₹123,340",-,Aashid Parwez,completed,30-Oct-2025,"₹65,100",,Oct-2025,Nov-2025,OTHER,30-Oct-2025,45964
+#req-7775,VIPL-ADM/25-26/PO-540,03-Nov-2025,Marketing Campaign (Lucknow),Stuti Media,VLC063|Franchise - Lucknow,"₹13,308",-,Aashid Parwez,Scrutiny Successful,30-Oct-2025,"₹13,308",,Oct-2025,Nov-2025,OTHER,30-Oct-2025,45964
+#req-9320,VIPL-ADM/25-26/PO-541,03-Nov-2025,Marketing Campaign (Lucknow),Stuti Media,VLC063|Franchise - Lucknow,"₹118,860",-,Aashid Parwez,Scrutiny Successful,30-Oct-2025,"₹118,860",,Oct-2025,Nov-2025,OTHER,30-Oct-2025,45964
+#req-3249,VIPL-ADM/25-26/PO-532,31-Oct-2025,MVSAT Give Away (Tirunelveli),SJS Adds,VLC051|VLC - Tirunelveli,"₹161,351",-,Aashid Parwez,Scrutiny Successful,30-Oct-2025,"₹161,351",,Oct-2025,Oct-2025,OTHER,30-Oct-2025,45961
+#req-9055,VIPL-ADM/25-26/PO-533,31-Oct-2025,MVSAT Give Away (Kanchipuram),SJS Adds,VLC052|VLC - Kanchipuram,"₹139,359",-,Aashid Parwez,Scrutiny Successful,30-Oct-2025,"₹139,359",,Oct-2025,Oct-2025,OTHER,30-Oct-2025,45961
+#req-5651,VIPL-ADM/25-26/PO-535,31-Oct-2025,MVSAT Give Away (Pondicherry),SJS Adds,VLC059|VLC - Pondicherry,"₹151,586",-,Aashid Parwez,Scrutiny Successful,30-Oct-2025,"₹151,586",,Oct-2025,Oct-2025,OTHER,30-Oct-2025,45961
+#req-7270,-,-,MVSAT Give Away (Tirunalvalli),-,VLC051|VLC - Tirunelveli,₹0,-,Aashid Parwez,rejected,30-Oct-2025,₹0,,Oct-2025,-,OTHER,30-Oct-2025,-
+#req-5410,VIPL-ADM/25-26/PO-536,31-Oct-2025,MVSAT Give Away (Salem),SJS Adds,VLC047|VLC - Salem,"₹137,069",-,Aashid Parwez,Scrutiny Successful,30-Oct-2025,"₹137,069",,Oct-2025,Oct-2025,OTHER,30-Oct-2025,45961
+#req-3659,VIPL-ADM/25-26/PO-529,31-Oct-2025,MVSAT Give Away (Tirupur),SJS Adds,VLC049|VLC - Tirupur,"₹152,878",-,Aashid Parwez,Scrutiny Successful,30-Oct-2025,"₹152,878",,Oct-2025,Oct-2025,OTHER,30-Oct-2025,45961
+#req-9681,VIPL-ADM/25-26/PO-537,31-Oct-2025,MVSAT Give Away (Erode),SJS Adds,VLC048|VLC - Erode,"₹141,645",-,Aashid Parwez,Scrutiny Successful,30-Oct-2025,"₹141,645",,Oct-2025,Oct-2025,OTHER,30-Oct-2025,45961
+#req-778,VIPL-ADM/25-26/PO-538,31-Oct-2025,MVSAT Give Away (Thanjavur),SJS Adds,VLC050|VLC - Thanjavur,"₹56,076",-,Aashid Parwez,Scrutiny Successful,30-Oct-2025,"₹56,076",,Oct-2025,Oct-2025,OTHER,30-Oct-2025,45961
+#req-9939,VIPL-ADM/25-26/PO-534,31-Oct-2025,SST QP (Avadi),SJS Adds,VLC004|VLC - Avadi,"₹99,525",-,Aashid Parwez,Scrutiny Successful,30-Oct-2025,"₹99,525",,Oct-2025,Oct-2025,OTHER,30-Oct-2025,45961
+#req-1476,VIPL-ADM/25-26/PO-099,03-Nov-2025,MVSAT Material (Kurnool),AKSHAYA GROUPS,VLC060|VLC - Kurnool,"₹10,500",-,Raghu,Scrutiny Successful,30-Oct-2025,"₹10,500",,Oct-2025,Nov-2025,OTHER,30-Oct-2025,45964
+#req-2625,VIPL-ADM/25-26/PO-100,03-Nov-2025,MVSAT Material (Rajahmandry),AKSHAYA GROUPS,VLC056|VLC - Rajmundhary,"₹10,500",-,Raghu,Scrutiny Successful,30-Oct-2025,"₹10,500",,Oct-2025,Nov-2025,OTHER,30-Oct-2025,45964
+#req-5931,VIPL-ADM/25-26/PO-545,03-Nov-2025,MVSAT Campaign (Madhapur),S V Ads,VLC038|VLC - Madhapur,"₹74,522",-,Aashid Parwez,Scrutiny Successful,27-Oct-2025,"₹74,522",,Oct-2025,Nov-2025,OTHER,27-Oct-2025,45964
+#req-4175,-,-,Question Paper Printing Charges for New Centers Inbox Summary,-,VLC060|VLC - Kurnool,₹0,-,Raghu,rejected,27-Oct-2025,₹0,,Oct-2025,-,OTHER,27-Oct-2025,-
+#req-3591,-,-,Question Paper Printing Charges for New Centers AP 1,-,VLC056|VLC - Rajmundhary,₹0,-,Raghu,rejected,27-Oct-2025,₹0,,Oct-2025,-,OTHER,27-Oct-2025,-
+#req-2874,VIPL-ADM/25-26/PO-520,30-Oct-2025,Hiring of the Poles to hang Kiosks on it,GO OUTDOOR,VLC017|VLC - Chhoti Baradari,"₹297,360",-,Ravinder ,Scrutiny Successful,25-Oct-2025,"₹297,360",,Oct-2025,Oct-2025,OTHER,25-Oct-2025,45960
+#req-4278,-,-,Procurement of Pocket Diary (Lucknow),-,VLC063|VLC - Lucknow,₹0,-,Aashid Parwez,rejected,25-Oct-2025,₹0,,Oct-2025,-,OTHER,25-Oct-2025,-
+#req-8426,VIPL-ADM/25-26/PO-386,25-Aug-2025,MVSAT Gift Phase 2 (Anna Nagar),ISHA ENTERPRISES,VLC001|VLC - Anna Nagar,"₹26,698",-,Mohammed Anas,Scrutiny Successful,19-Aug-2025,"₹26,698",,Aug-2025,Aug-2025,OTHER,19-Aug-2025,45894
+#req-2519,VIPL-ADM/25-26/PO-377,25-Aug-2025,MVSAT Kit for Dilsukh Nagar,Krushi Advertising,VLC010|VLC - Dilsukhnagar,"₹8,614",-,Mohammed Anas,Scrutiny Successful,14-Aug-2025,"₹8,614",,Aug-2025,Aug-2025,OTHER,14-Aug-2025,45894
+#req-4683,VIPL-ADM/25-26/PO-378,25-Aug-2025,MVSAT Kit for A S Rao Nagar,Krushi Advertising,VLC009|VLC - AS Rao Nagar,"₹8,614",-,Mohammed Anas,Scrutiny Successful,14-Aug-2025,"₹8,614",,Aug-2025,Aug-2025,OTHER,14-Aug-2025,45894
+#req-1238,VIPL-ADM/25-26/PO-379,25-Aug-2025,MVSAT Kit for Nizampet,Krushi Advertising,VLC008|VLC - Nizampet,"₹8,614",-,Mohammed Anas,Scrutiny Successful,14-Aug-2025,"₹8,614",,Aug-2025,Aug-2025,OTHER,14-Aug-2025,45894
+#req-9546,VIPL-ADM/25-26/PO-380,25-Aug-2025,MVSAT Kit for Madhapur,Krushi Advertising,VLC038|VLC - Madhapur,"₹8,614",-,Mohammed Anas,Scrutiny Successful,14-Aug-2025,"₹8,614",,Aug-2025,Aug-2025,OTHER,14-Aug-2025,45894
+#req-2631,VIPL-ADM/25-26/PO-381,25-Aug-2025,MVSAT Kit for Adilabad,Krushi Advertising,VLC039|VLC - Adilabad,"₹4,484",-,Mohammed Anas,Scrutiny Successful,14-Aug-2025,"₹4,484",,Aug-2025,Aug-2025,OTHER,14-Aug-2025,45894
+#req-4057,VIPL-ADM/25-26/PO-376,26-Aug-2025,MVSAT Kit for TS ,Krushi Advertising,VLC040|VLC - Warangal,"₹4,484",-,Mohammed Anas,Scrutiny Successful,14-Aug-2025,"₹4,484",,Aug-2025,Aug-2025,OTHER,14-Aug-2025,45895
